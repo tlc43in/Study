@@ -35,17 +35,17 @@ window.ENG8_DATA.exercises = [
   {
     id: "eex-03", topicKey: "vocab-phonetics", chapter: "Unit 1–2: Phonetics & Vocab",
     level: "Thông hiểu", type: "Trắc nghiệm",
-    question: "Choose the word with a different stress pattern: A. communication  B. pollution  C. information  D. volunteer",
-    options: ["D. volunteer", "A. communication", "B. pollution", "C. information"],
+    question: "Choose the word with a different stress pattern: A. pollution  B. tradition  C. relation  D. volunteer",
+    options: ["D. volunteer", "A. pollution", "B. tradition", "C. relation"],
     answer: 0,
     hints: [
-      "Xác định yêu cầu: Trọng âm từ nhiều âm tiết.",
-      "Nhận diện đuôi -tion: communi'cation, pol'lution, infor'mation → nhấn ngay trước -tion.",
-      "Nhận diện đuôi -eer: volun'teer → nhấn chính âm cuối (-eer).",
-      "Kiểm tra: volunteer nhấn âm cuối, 3 từ kia nhấn âm áp chót.",
+      "Xác định yêu cầu: Trọng âm từ có 3 âm tiết.",
+      "Nhận diện đuôi -tion: pol'lution, tra'dition, re'lation → đều nhấn âm tiết thứ 2.",
+      "Nhận diện đuôi -eer: volun'teer → nhấn âm tiết thứ 3 (âm cuối).",
+      "Kiểm tra: volunteer nhấn âm 3, ba từ còn lại nhấn âm 2.",
       "Kết luận: D. volunteer."
     ],
-    solution: "'volunteer' (/ˌvɒlənˈtɪə(r)/) nhấn âm cuối; các từ đuôi -tion nhấn âm liền trước."
+    solution: "'volunteer' (/ˌvɒlənˈtɪə(r)/) nhấn âm 3; 'pollution', 'tradition', 'relation' đều nhấn âm 2."
   },
   {
     id: "eex-04", topicKey: "vocab-phonetics", chapter: "Unit 1–2: Phonetics & Vocab",

@@ -481,44 +481,32 @@ window.GDCD8_DATA.exercises = [
     solution: "Học tập tốt, rèn kỹ năng và lao động vừa sức là cách thực hiện nghĩa vụ lao động ở tuổi lớp 8."
   },
   {
-    id: "gex-27", topicKey: "phap-luat", chapter: "Chương 4: Pháp luật & Kỷ luật",
-    level: "Thông hiểu", type: "Nối khái niệm – biểu hiện – ý nghĩa",
-    question: "Điểm giống nhau giữa <strong>Pháp luật</strong> và <strong>Kỷ luật</strong> là gì?",
+    id: "gex-27", topicKey: "ky-nang-song", chapter: "Chương 4: Mục tiêu, Chi tiêu & Phòng ngừa tai nạn",
+    level: "Thông hiểu", type: "Trắc nghiệm",
+    question: "Theo nguyên tắc SMART khi xác định <strong>mục tiêu cá nhân</strong> (Bài 6), chữ <strong>M (Measurable)</strong> có nghĩa là gì?",
     options: [
-      "Đều là những quy tắc chung nhằm giữ gìn trật tự, kỷ cương và bảo vệ lợi ích của cộng đồng/tập thể",
-      "Đều chỉ áp dụng riêng cho học sinh lớp 8",
-      "Đều do lớp trưởng ban hành",
-      "Đều có hình phạt tù giam"
+      "Đo lường được (có con số hoặc tiêu chí cụ thể để kiểm tra kết quả)",
+      "Làm theo cảm hứng nhất thời",
+      "Không cần đặt thời hạn hoàn thành",
+      "Chỉ đặt mục tiêu thật cao không cần thực tế"
     ],
     answer: 0,
-    hints: [
-      "Xác định vấn đề: So sánh Pháp luật và Kỷ luật.",
-      "Nhận diện chuẩn mực: Đều là quy tắc chuẩn mực buộc mọi người trong phạm vi áp dụng phải tuân theo.",
-      "Phân tích: Pháp luật do Nhà nước ban hành; Kỷ luật do tập thể ban hành.",
-      "Chọn đáp án: Đáp án 1.",
-      "Rút ra bài học: Tự giác chấp hành cả nội quy và pháp luật."
-    ],
-    solution: "Cả pháp luật và kỷ luật đều là hệ thống quy tắc xử sự chung giúp duy trì trật tự, an toàn và công bằng."
+    hints: ["Xác định mục tiêu cá nhân rõ ràng.", "Measurable = Đo lường được."],
+    solution: "Mục tiêu cá nhân cần đo lường được (VD: đạt 8.5 điểm Toán) để dễ theo dõi tiến độ."
   },
   {
-    id: "gex-28", topicKey: "phap-luat", chapter: "Chương 4: Pháp luật & Kỷ luật",
-    level: "Nhận biết", type: "Trắc nghiệm",
-    question: "Hành vi nào sau đây là <strong>vi phạm pháp luật</strong> (không chỉ là vi phạm kỷ luật trường học)?",
+    id: "gex-28", topicKey: "ky-nang-song", chapter: "Chương 4: Mục tiêu, Chi tiêu & Phòng ngừa tai nạn",
+    level: "Thông hiểu", type: "Trắc nghiệm",
+    question: "Khi <strong>lập kế hoạch chi tiêu</strong> (Bài 8), học sinh nên sắp xếp thứ tự ưu tiên như thế nào?",
     options: [
-      "Chở 3 người trên xe máy, không đội mũ bảo hiểm và vượt đèn đỏ",
-      "Quên đeo khăn quàng đỏ khi đến lớp",
-      "Chưa làm bài tập về nhà",
-      "Nói chuyện riêng trong giờ sinh hoạt lớp"
+      "Ưu tiên các khoản chi thiết yếu cho học tập, sinh hoạt trước rồi mới đến sở thích, đồng thời trích phần tiết kiệm",
+      "Mua đồ chơi và ăn vặt trước, thiếu tiền học thì vay bạn",
+      "Không cần ghi chép thu chi",
+      "Tiêu hết toàn bộ tiền trong một ngày"
     ],
     answer: 0,
-    hints: [
-      "Xác định vấn đề: Phân biệt vi phạm kỷ luật trường và vi phạm pháp luật Nhà nước.",
-      "Nhận diện chuẩn mực: Luật Giao thông đường bộ áp dụng với mọi công dân.",
-      "Phân tích: Vượt đèn đỏ, không đội mũ bảo hiểm là vi phạm pháp luật giao thông.",
-      "Chọn đáp án: Đáp án 1.",
-      "Rút ra bài học: Tuân thủ luật giao thông bảo vệ tính mạng."
-    ],
-    solution: "Vượt đèn đỏ, không đội mũ bảo hiểm vi phạm Luật Giao thông đường bộ; 3 hành vi kia vi phạm kỷ luật lớp/trường."
+    hints: ["Cân đối thu – chi hợp lí.", "Ưu tiên nhu cầu thiết yếu và tiết kiệm."],
+    solution: "Kế hoạch chi tiêu hợp lí luôn ưu tiên nhu cầu thiết yếu trước mong muốn và có khoản tiết kiệm."
   },
   {
     id: "gex-29", topicKey: "phap-luat", chapter: "Chương 2: Quyền sở hữu & Tín ngưỡng",
@@ -541,19 +529,18 @@ window.GDCD8_DATA.exercises = [
     solution: "Bố mẹ giao xe cho An sử dụng đi học; việc tự ý bán tài sản khi chưa được phép là sai cả về đạo đức lẫn quy định dân sự."
   },
   {
-    id: "gex-30", topicKey: "phap-luat", chapter: "Chương 4: Pháp luật & Kỷ luật",
-    level: "Đúng/sai", type: "Đúng/sai",
-    question: "Công dân chỉ cần đòi hỏi quyền lợi của mình, còn nghĩa vụ thì không cần thực hiện. Đúng hay sai?",
-    options: ["Đúng", "Sai"],
-    answer: 1,
-    hints: [
-      "Xác định vấn đề: Mối quan hệ giữa quyền và nghĩa vụ.",
-      "Nhận diện chuẩn mực: Quyền và nghĩa vụ luôn đi đôi với nhau.",
-      "Phân tích: Không ai có thể chỉ hưởng quyền mà trốn tránh nghĩa vụ.",
-      "Chọn đáp án: Sai.",
-      "Rút ra bài học: Sống có trách nhiệm với cộng đồng."
+    id: "gex-30", topicKey: "ky-nang-song", chapter: "Chương 4: Mục tiêu, Chi tiêu & Phòng ngừa tai nạn",
+    level: "Nhận biết", type: "Trắc nghiệm",
+    question: "Hành vi nào sau đây VI PHẠM quy định về <strong>phòng ngừa tai nạn vũ khí, cháy, nổ và chất độc hại</strong> (Bài 9)?",
+    options: [
+      "Tìm công thức trên mạng để tự chế tạo pháo nổ tại nhà",
+      "Tham gia diễn tập phòng cháy chữa cháy ở trường",
+      "Kiểm tra khóa van bình gas sau khi nấu ăn",
+      "Báo công an khi phát hiện vật liệu nổ còn sót lại"
     ],
-    solution: "Sai. Quyền của công dân không tách rời nghĩa vụ của công dân."
+    answer: 0,
+    hints: ["Pháo tự chế cực kì nguy hiểm và bị pháp luật nghiêm cấm.", "Chế tạo pháo nổ."],
+    solution: "Tự chế tạo pháo nổ vi phạm pháp luật và có nguy cơ gây thương tích, cháy nổ nghiêm trọng."
   },
   {
     id: "gex-31", topicKey: "phap-luat", chapter: "Chương 3: Gia đình, Lao động & Chống bạo lực",
@@ -612,24 +599,18 @@ window.GDCD8_DATA.exercises = [
     solution: "<strong>Đoạn văn tham khảo:</strong> Để góp phần xây dựng gia đình hạnh phúc, mỗi thành viên cần biết yêu thương, tôn trọng và lắng nghe nhau. Là học sinh lớp 8, em luôn giữ thái độ lễ phép, chia sẻ công việc nhà vừa sức như nấu cơm, quét dọn để bố mẹ đỡ vất vả. Khi có chuyện buồn hay bất đồng ý kiến, em cố gắng bình tĩnh tâm sự nhẹ nhàng thay vì cáu gắt hay im lặng bỏ đi. Sự quan tâm chân thành mỗi ngày chính là cách tốt nhất để ngăn ngừa xung đột và giữ gìn mái ấm gia đình."
   },
   {
-    id: "gex-34", topicKey: "phap-luat", chapter: "Chương 4: Pháp luật & Kỷ luật",
+    id: "gex-34", topicKey: "ky-nang-song", chapter: "Chương 4: Mục tiêu, Chi tiêu & Phòng ngừa tai nạn",
     level: "Vận dụng", type: "Trắc nghiệm",
-    question: "Quyền nào sau đây là quyền cơ bản của công dân trong lĩnh vực giáo dục?",
+    question: "Khi xảy ra sự cố cháy nhỏ trong phòng học có nhiều khói, em cần làm gì để thoát nạn an toàn?",
     options: [
-      "Quyền được học tập không phân biệt đối xử và phát triển năng khiếu",
-      "Quyền tự ý nghỉ học không cần lý do",
-      "Quyền từ chối mọi nội quy lớp học",
-      "Quyền chép bài của bạn"
+      "Hô hoán báo động, cúi thấp người men theo tường ra lối thoát hiểm và gọi số 114",
+      "Chạy lên tầng thượng đóng kín cửa",
+      "Đứng quay video đăng mạng xã hội",
+      "Nấp vào trong tủ quần áo"
     ],
     answer: 0,
-    hints: [
-      "Xác định vấn đề: Quyền học tập của công dân.",
-      "Nhận diện chuẩn mực: Mọi công dân đều có quyền và nghĩa vụ học tập.",
-      "Phân tích: Đi đôi với quyền học là nghĩa vụ tuân thủ nội quy.",
-      "Chọn đáp án: Đáp án 1.",
-      "Rút ra bài học: Trân trọng cơ hội được đến trường."
-    ],
-    solution: "Công dân có quyền được học tập, tiếp cận tri thức bình đẳng và phát triển năng lực bản thân."
+    hints: ["Khói độc bốc lên cao nên phải cúi thấp.", "Thoát ra ngoài và gọi 114."],
+    solution: "Cúi thấp người tránh hít khói độc, thoát theo lối an toàn và gọi 114."
   },
   {
     id: "gex-35", topicKey: "phap-luat", chapter: "Chương 2: Quyền sở hữu & Tín ngưỡng",
@@ -915,24 +896,18 @@ window.GDCD8_DATA.exercises = [
     solution: "Thăm hỏi người có công, chăm sóc di tích và hiếu thảo với ông bà là biểu hiện thiết thực của 'Uống nước nhớ nguồn'."
   },
   {
-    id: "gex-50", topicKey: "phap-luat", chapter: "Chương 4: Pháp luật & Kỷ luật",
+    id: "gex-50", topicKey: "ky-nang-song", chapter: "Chương 4: Mục tiêu, Chi tiêu & Phòng ngừa tai nạn",
     level: "Vận dụng", type: "Trắc nghiệm",
-    question: "Trong giờ thực hành phòng máy, nội quy yêu cầu không mang nước uống vào phòng. Việc em chấp hành nghiêm chỉnh quy định này thể hiện điều gì?",
+    question: "Bạn Lan đặt mục tiêu cải thiện điểm Tiếng Anh trong 2 tháng bằng cách học 10 từ vựng mỗi tối. Việc làm này thể hiện điều gì?",
     options: [
-      "Tính kỷ luật và ý thức bảo vệ tài sản chung của nhà trường",
-      "Sự sợ hãi vô lý",
-      "Không liên quan đến GDCD",
-      "Làm mất quyền tự do cá nhân"
+      "Biết xác định mục tiêu cá nhân cụ thể và lập kế hoạch thực hiện khả thi",
+      "Học đối phó không có kế hoạch",
+      "Lãng phí thời gian",
+      "Đặt mục tiêu mơ hồ không đo lường được"
     ],
     answer: 0,
-    hints: [
-      "Xác định vấn đề: Ý thức kỷ luật và bảo vệ tài sản công.",
-      "Nhận diện chuẩn mực: Chấp hành nội quy tập thể.",
-      "Phân tích: Nước đổ vào máy tính gây hỏng hóc tài sản chung.",
-      "Chọn đáp án: Đáp án 1.",
-      "Rút ra bài học: Kỷ luật giúp bảo vệ an toàn và tài sản."
-    ],
-    solution: "Tuân thủ nội quy phòng máy thể hiện tính kỷ luật và trách nhiệm giữ gìn tài sản chung."
+    hints: ["Bài 6: Xác định mục tiêu cá nhân.", "Mục tiêu cụ thể, có kế hoạch rõ ràng."],
+    solution: "Lan đã xác định mục tiêu rõ ràng (2 tháng) và có hành động cụ thể (10 từ/tối)."
   },
   {
     id: "gex-51", topicKey: "ky-nang-song", chapter: "Chương 4: Kỹ năng sống",

@@ -197,62 +197,67 @@ window.GDCD8_DATA.curriculum = [
   {
     id: "g-ch4",
     week: "Tuần 26 – 35",
-    title: "Chương 4: Pháp luật, Kỷ luật & Kỹ năng sống",
+    title: "Chương 4: Mục tiêu cá nhân, Chi tiêu & Phòng ngừa tai nạn (KNTT)",
     topicKey: "ky-nang-song",
-    description: "Phân biệt pháp luật và kỷ luật, quyền – nghĩa vụ công dân và kỹ năng giao tiếp, giải quyết xung đột, bảo vệ bản thân.",
+    description: "Bài 6 (Xác định mục tiêu cá nhân), Bài 8 (Lập kế hoạch chi tiêu) và Bài 9 (Phòng ngừa tai nạn vũ khí, cháy, nổ và các chất độc hại).",
     lessons: [
       {
         id: "g-ch4-b1",
-        title: "Bài 7: Pháp luật và Kỷ luật; Quyền & Nghĩa vụ công dân",
+        title: "Bài 6 & 8: Xác định mục tiêu cá nhân & Lập kế hoạch chi tiêu",
         objectives: [
-          "Phân biệt được điểm giống và khác nhau giữa Pháp luật (của Nhà nước) và Kỷ luật (của tập thể, nhà trường).",
-          "Hiểu mối quan hệ giữa quyền và nghĩa vụ của công dân trong các lĩnh vực đời sống."
+          "Biết cách xác định mục tiêu cá nhân ngắn hạn, dài hạn và lập kế hoạch thực hiện.",
+          "Biết lập kế hoạch chi tiêu hợp lí, cân đối giữa thu – chi và tiết kiệm."
         ],
         coreKnowledge: [
-          "<strong>Pháp luật:</strong> quy tắc xử sự chung có tính bắt buộc do Nhà nước ban hành và bảo đảm thực hiện bằng quyền lực nhà nước (áp dụng với mọi công dân).",
-          "<strong>Kỷ luật:</strong> quy định, nội quy của một tập thể (trường học, cơ quan) nhằm tạo sự thống nhất hành động.",
-          "<strong>Quyền luôn đi đôi với Nghĩa vụ:</strong> Công dân được hưởng quyền (học tập, đi lại, bảo vệ sức khỏe) đồng thời phải thực hiện nghĩa vụ (nộp thuế, tuân thủ luật giao thông, bảo vệ Tổ quốc)."
+          "<strong>Bài 6 – Mục tiêu cá nhân:</strong> Xác định mục tiêu rõ ràng, cụ thể, đo lường được và phù hợp khả năng (học tập, rèn luyện sức khỏe, kỹ năng).",
+          "<strong>Bài 8 – Lập kế hoạch chi tiêu:</strong> Xác định nguồn tiền hiện có $\\rightarrow$ Liệt kê khoản cần chi (ưu tiên nhu cầu thiết yếu trước mong muốn) $\\rightarrow$ Dành một phần tiết kiệm $\\rightarrow$ Ghi chép và điều chỉnh."
         ],
-        conceptManifestMeaning: "<strong>Biểu hiện:</strong> Đi học đúng giờ, mặc đồng phục (kỷ luật); đội mũ bảo hiểm khi ngồi xe máy, đi đúng phần đường (pháp luật). <strong>Ý nghĩa:</strong> Bảo vệ an toàn cho chính mình và cộng đồng.",
-        storyExample: "Bạn Tuấn luôn đi học đúng 7h00 theo nội quy trường (kỷ luật) và khi bố chở đi học bằng xe máy luôn đội mũ bảo hiểm cài quai đúng quy cách (pháp luật giao thông).",
-        connections: "<strong>Gia đình:</strong> Tuân thủ nề nếp gia đình. <strong>Nhà trường:</strong> Chấp hành nội quy học sinh. <strong>Cộng đồng:</strong> Sống và làm việc theo Hiến pháp và pháp luật.",
-        safetyNote: "Không bao giờ tham gia đua xe, vượt đèn đỏ hay tụ tập vi phạm nội quy vì có thể gây tai nạn nguy hiểm và chịu xử phạt.",
-        simpleExplain: "Kỷ luật là nội quy riêng của lớp, của trường; còn Pháp luật là luật chung của cả nước. Cả hai đều giúp mọi người sống an toàn, công bằng!",
-        advancedAnalysis: "Kỷ luật của một tổ chức không được trái với quy định của Pháp luật; người có tính kỷ luật tốt thường chấp hành pháp luật rất tự giác.",
+        conceptManifestMeaning: "<strong>Biểu hiện:</strong> Đặt mục tiêu điểm số từng học kì và lập sổ ghi chép tiền tiêu vặt. <strong>Ý nghĩa:</strong> Giúp chủ động, có động lực phấn đấu và tránh lãng phí.",
+        storyExample: "Bạn Minh đặt mục tiêu học kì II đạt 8.5 môn Toán (Bài 6) và tiết kiệm 30% tiền mừng tuổi mỗi tháng để mua sách tham khảo (Bài 8).",
+        connections: "<strong>Gia đình:</strong> Bàn bạc chi tiêu tiết kiệm cùng bố mẹ. <strong>Nhà trường:</strong> Lập kế hoạch học tập nhóm.",
+        safetyNote: "Không vay mượn tiền qua các ứng dụng lạ hoặc chạy theo mua sắm lãng phí vượt khả năng.",
+        simpleExplain: "Đặt mục tiêu giống như chọn đích đến trên bản đồ, còn lập kế hoạch chi tiêu giúp bạn không bị 'cháy túi' trước khi tới đích!",
+        advancedAnalysis: "Áp dụng nguyên tắc SMART khi đặt mục tiêu cá nhân (Cụ thể, Đo lường được, Khả thi, Thực tế, Có thời hạn).",
         quickCheck: {
-          question: "Quy định 'Học sinh không được đi học muộn' thuộc loại quy tắc nào?",
-          options: ["Kỷ luật (nội quy nhà trường)", "Luật hình sự", "Quyền sở hữu", "Tín ngưỡng"],
+          question: "Bước quan trọng khi lập kế hoạch chi tiêu cá nhân hợp lí là gì?",
+          options: [
+            "Ưu tiên các khoản chi thiết yếu trước mong muốn và dành phần tiết kiệm",
+            "Chi hết toàn bộ số tiền ngay khi mới có",
+            "Không cần ghi chép lại các khoản đã chi",
+            "Vay mượn bạn bè để mua đồ đắt tiền"
+          ],
           answerIndex: 0,
-          explain: "Nội quy của trường học là quy định kỷ luật của tập thể."
+          explain: "Lập kế hoạch chi tiêu cần ưu tiên nhu cầu thiết yếu và trích khoản tiết kiệm."
         }
       },
       {
         id: "g-ch4-b2",
-        title: "Bài 8: Kỹ năng sống – Giao tiếp, Giải quyết xung đột & Bảo vệ bản thân",
+        title: "Bài 9: Phòng ngừa tai nạn vũ khí, cháy, nổ và các chất độc hại",
         objectives: [
-          "Thực hành giao tiếp lịch sự, lắng nghe thấu cảm và kiểm soát cảm xúc khi có bất đồng.",
-          "Nắm vững các bước giải quyết xung đột hòa bình và kỹ năng tự bảo vệ bản thân nơi công cộng/mạng."
+          "Nhận diện được nguy cơ từ vũ khí, vật liệu nổ, cháy nổ và các chất độc hại.",
+          "Thực hiện đúng quy định phòng ngừa và biết cách xử lí an toàn khi xảy ra sự cố."
         ],
         coreKnowledge: [
-          "<strong>Giải quyết xung đột:</strong> (1) Dừng lại hít thở sâu giữ bình tĩnh → (2) Lắng nghe quan điểm của nhau → (3) Nói rõ cảm xúc bằng thông điệp 'Tôi cảm thấy...' thay vì buộc tội → (4) Cùng tìm giải pháp đôi bên cùng có lợi.",
-          "<strong>Bảo vệ bản thân:</strong> Biết nói 'KHÔNG' kiên quyết trước rủ rê xấu (thuốc lá điện tử, chất kích thích, gặp người lạ quen qua mạng); luôn báo vị trí cho gia đình."
+          "<strong>Nguyên nhân phổ biến:</strong> Tò mò nghịch pháo nổ tự chế, bom mìn còn sót lại, sử dụng điện/gas bất cẩn, tiếp xúc hóa chất độc hại không nhãn mác.",
+          "<strong>Phòng ngừa:</strong> Tuyệt đối không tàng trữ, chế tạo pháo/vũ khí; kiểm tra tắt bếp gas, rút thiết bị điện sinh nhiệt khi không dùng; không ngửi hoặc nếm chất lỏng lạ.",
+          "<strong>Xử lí khi có cháy:</strong> Hô hoán báo động, ngắt cầu dao điện, cúi thấp người thoát hiểm theo lối thoát nạn và gọi ngay <strong>114</strong>."
         ],
-        conceptManifestMeaning: "<strong>Biểu hiện:</strong> Giải quyết hiểu lầm bằng đối thoại, từ chối khéo léo lời rủ rê nguy hiểm. <strong>Ý nghĩa:</strong> Giữ gìn tình bạn bền lâu và bảo vệ an toàn tính mạng, sức khỏe.",
-        storyExample: "Hai bạn Hùng và Duy cãi nhau vì nhầm lẫn trong giờ thể dục. Thay vì đánh nhau, cả hai ngồi lại nói rõ hiểu lầm sau giờ học và bắt tay làm hòa. Khi có người lạ trên mạng rủ đi chơi riêng, bạn Mai kiên quyết từ chối và chặn tài khoản.",
-        connections: "<strong>Gia đình:</strong> Tâm sự với bố mẹ khi gặp rắc rối. <strong>Nhà trường:</strong> Xây dựng tình bạn đẹp. <strong>Cộng đồng:</strong> Tham gia câu lạc bộ kỹ năng sống.",
-        safetyNote: "Kỹ năng tự bảo vệ: Không nhận quà từ người lạ, không đi một mình vào nơi vắng vẻ và không gặp gỡ trực tiếp người mới quen qua mạng xã hội khi chưa có sự đồng ý và đi cùng của cha mẹ.",
-        simpleExplain: "Khi tức giận, hãy đếm từ 1 đến 10 rồi mới nói! Và khi có ai rủ làm điều nguy hiểm hoặc khiến bạn thấy bất an, hãy dứt khoát nói KHÔNG và tìm ngay người lớn tin cậy.",
-        advancedAnalysis: "Kỹ năng 'giao tiếp phi bạo lực' (Nonviolent Communication) giúp chuyển hóa mâu thuẫn thành cơ hội hiểu nhau hơn.",
+        conceptManifestMeaning: "<strong>Biểu hiện:</strong> Nói không với pháo nổ tự chế, biết sử dụng bình chữa cháy cơ bản và số khẩn cấp 114. <strong>Ý nghĩa:</strong> Bảo vệ tính mạng bản thân, gia đình và cộng đồng.",
+        storyExample: "Thấy bạn rủ xem công thức chế tạo pháo trên mạng, bạn Hùng kiên quyết từ chối và khuyên bạn dừng lại vì rất dễ gây nổ thương tật suốt đời.",
+        connections: "<strong>Gia đình:</strong> Kiểm tra an toàn điện, gas cùng bố mẹ. <strong>Nhà trường:</strong> Tham gia diễn tập PCCC.",
+        safetyNote: "Ghi nhớ đường dây nóng: 114 (Cảnh sát PCCC & Cứu nạn cứu hộ), 113 (Công an), 115 (Cấp cứu y tế).",
+        simpleExplain: "Tuyệt đối tránh xa pháo tự chế, vật liệu nổ và chất độc hại; khi có cháy nổ hãy cúi thấp người thoát ra ngoài và gọi ngay 114!",
+        advancedAnalysis: "Pháp luật nghiêm cấm hành vi sản xuất, tàng trữ, vận chuyển và sử dụng trái phép vũ khí, vật liệu nổ và pháo nổ.",
         quickCheck: {
-          question: "Khi đang nóng giận vì hiểu lầm với bạn thân, bước đầu tiên em nên làm là gì?",
+          question: "Khi phát hiện vật nghi là bom, mìn hoặc đầu đạn chưa nổ còn sót lại, em cần làm gì?",
           options: [
-            "Hít thở sâu, tạm dừng tranh cãi để giữ bình tĩnh rồi mới trao đổi nhẹ nhàng",
-            "Quát to hơn để áp đảo bạn",
-            "Đăng bài nói xấu bạn lên mạng",
-            "Động tay chân để giải quyết"
+            "Tránh xa khu vực đó, đặt cảnh báo từ xa và báo ngay cho người lớn hoặc công an địa phương",
+            "Lại gần nhặt lên xem thử",
+            "Dùng gậy gõ vào xem còn nổ không",
+            "Mang về nhà cất giữ"
           ],
           answerIndex: 0,
-          explain: "Giữ bình tĩnh giúp ta suy nghĩ sáng suốt và tránh lời nói/hành động gây tổn thương."
+          explain: "Phải giữ khoảng cách an toàn tuyệt đối và báo ngay cho cơ quan chức năng xử lí."
         }
       }
     ]

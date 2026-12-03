@@ -295,51 +295,50 @@ window.MATH8_DATA.curriculum = [
   {
     id: "ch4",
     week: "Tuần 13 – 15",
-    title: "Chương 4: Bất phương trình bậc nhất một ẩn",
-    topicKey: "bat-phuong-trinh",
-    description: "Liên hệ giữa thứ tự và phép cộng/nhân, giải bất phương trình bậc nhất một ẩn và biểu diễn tập nghiệm trên trục số.",
+    title: "Chương 4: Hàm số bậc nhất y = ax + b (Chương 7 SGK KNTT)",
+    topicKey: "ham-so-bac-nhat",
+    description: "Khái niệm hàm số, mặt phẳng tọa độ Oxy, đồ thị hàm số bậc nhất y = ax + b (a ≠ 0), hệ số góc và vị trí tương đối hai đường thẳng.",
     lessons: [
       {
         id: "ch4-b1",
-        title: "Bài 7: Bất đẳng thức & Bất phương trình bậc nhất một ẩn",
+        title: "Bài 7: Hàm số bậc nhất y = ax + b & Hệ số góc của đường thẳng",
         objectives: [
-          "Nắm vững tính chất liên hệ giữa thứ tự với phép cộng và phép nhân (đặc biệt khi nhân/chia số âm).",
-          "Giải bất phương trình bậc nhất một ẩn $ax + b > 0$ (hoặc $<, \\ge, \\le$) và biểu diễn trên trục số."
+          "Nhận biết hàm số bậc nhất $y = ax + b$ ($a \\neq 0$), tính giá trị hàm số và vẽ đồ thị trên mặt phẳng tọa độ $Oxy$.",
+          "Xác định hệ số góc $a$ và điều kiện hai đường thẳng song song, cắt nhau, trùng nhau."
         ],
         coreKnowledge: [
-          "Khi cộng cùng một số vào cả hai vế của bất đẳng thức, chiều bất đẳng thức không đổi.",
-          "Khi nhân (hoặc chia) cả hai vế với một số DƯƠNG, chiều không đổi; khi nhân (hoặc chia) với một số ÂM, phải ĐỔI CHIỀU bất đẳng thức."
+          "<strong>Hàm số bậc nhất:</strong> Có dạng $y = ax + b$ với $a, b$ là các số cho trước và $a \\neq 0$.",
+          "<strong>Đồ thị:</strong> Là một đường thẳng cắt trục tung tại điểm $(0; b)$ và cắt trục hoành tại $(-\\frac{b}{a}; 0)$.",
+          "<strong>Vị trí tương đối của $(d): y = ax + b$ và $(d'): y = a'x + b'$:</strong> Song song khi $a = a', b \\neq b'$; Trùng nhau khi $a = a', b = b'$; Cắt nhau khi $a \\neq a'$."
         ],
         formulas: [
-          { name: "Nhân với số âm", expr: "$$a < b \\text{ và } c < 0 \\Rightarrow ac > bc$$", cond: "$c < 0$" },
-          { name: "Giải BPT cơ bản", expr: "$$ax + b > 0 \\Leftrightarrow \\begin{cases} x > -\\frac{b}{a} & \\text{nếu } a > 0 \\\\ x < -\\frac{b}{a} & \\text{nếu } a < 0 \\end{cases}$$", cond: "$a \\neq 0$" }
+          { name: "Hàm số bậc nhất", expr: "$$y = ax + b$$", cond: "$a \\neq 0$" },
+          { name: "Hai đường thẳng song song", expr: "$$a = a' \\text{ và } b \\neq b'$$", cond: "$a, a' \\neq 0$" }
         ],
         svgDiagram: `<svg viewBox="0 0 380 90" width="360" height="85" xmlns="http://www.w3.org/2000/svg">
-          <line x1="30" y1="45" x2="350" y2="45" stroke="#334155" stroke-width="2"/>
-          <polygon points="350,45 340,40 340,50" fill="#334155"/>
-          <line x1="140" y1="38" x2="140" y2="52" stroke="#334155" stroke-width="2"/>
-          <text x="140" y="70" text-anchor="middle" font-size="13">0</text>
-          <circle cx="230" cy="45" r="5" fill="#ffffff" stroke="#2563eb" stroke-width="2.5"/>
-          <line x1="235" y1="45" x2="340" y2="45" stroke="#2563eb" stroke-width="4"/>
-          <text x="230" y="70" text-anchor="middle" font-size="13" font-weight="bold" fill="#2563eb">3</text>
-          <text x="190" y="20" text-anchor="middle" font-size="13" fill="#2563eb" font-weight="bold">Biểu diễn nghiệm x &gt; 3 (ngoặc tròn / chấm rỗng)</text>
+          <line x1="40" y1="75" x2="340" y2="75" stroke="#334155" stroke-width="1.5"/>
+          <line x1="160" y1="10" x2="160" y2="85" stroke="#334155" stroke-width="1.5"/>
+          <line x1="80" y1="70" x2="290" y2="18" stroke="#2563eb" stroke-width="2.5"/>
+          <circle cx="160" cy="50" r="4" fill="#dc2626"/>
+          <text x="172" y="54" font-size="11" fill="#dc2626">(0; b)</text>
+          <text x="275" y="16" font-size="12" font-weight="bold" fill="#2563eb">y = ax + b</text>
         </svg>`,
         example: {
-          problem: "Giải bất phương trình: $-3x + 7 \\le 1$.",
+          problem: "Tìm giá trị của $m$ để đường thẳng $y = (m - 1)x + 3$ song song với đường thẳng $y = 2x - 5$.",
           steps: [
-            "Bước 1: Chuyển vế: $-3x \\le 1 - 7 \\Leftrightarrow -3x \\le -6$.",
-            "Bước 2: Chia cả hai vế cho $-3 < 0$ (ĐỔI CHIỀU): $x \\ge 2$.",
-            "Bước 3: Kết luận tập nghiệm $\\{x \\mid x \\ge 2\\}$."
+            "Bước 1: Điều kiện hàm số bậc nhất: $m - 1 \\neq 0 \\Leftrightarrow m \\neq 1$.",
+            "Bước 2: Hai đường thẳng song song khi $a = a'$ và $b \\neq b'$, tức là $m - 1 = 2$ (và $3 \\neq -5$, luôn đúng).",
+            "Bước 3: Giải ra $m = 3$ (thỏa mãn $m \\neq 1$)."
           ]
         },
-        realLife: "Bạn An có $200\\,000$ đồng mua vở giá $12\\,000$ đồng/quyển và 1 hộp bút $32\\,000$ đồng. Số quyển vở $x$ nhiều nhất mua được thỏa mãn $12000x + 32000 \\le 200000 \\Leftrightarrow x \\le 14$. Vậy mua tối đa 14 quyển.",
-        simpleExplain: "Nhớ khẩu quyết: 'Nhân chia số âm thì ĐỔI CHIỀU ngay lập tức!'. Còn dấu ngoặc tròn `(` hoặc chấm rỗng dùng cho `<, >`; ngoặc vuông `[` hoặc chấm đặc dùng cho `≤, ≥`.",
-        advancedAnalysis: "Đây là nền tảng cho chuyên đề Bất đẳng thức (Cauchy, Bunhiacopxki) và cực trị ở phần Toán nâng cao.",
+        realLife: "Cước taxi gồm $12\\,000$ đồng mở cửa cộng $14\\,000$ đồng mỗi km: tổng tiền $y = 14\\,000x + 12\\,000$ là một hàm số bậc nhất theo quãng đường $x$.",
+        simpleExplain: "Trong hàm số $y = ax + b$, số $a$ quyết định độ dốc (hệ số góc) của đường thẳng: cùng độ dốc $a = a'$ và khác điểm cắt $b \\neq b'$ thì hai đường thẳng song song!",
+        advancedAnalysis: "Khi $a > 0$, hàm số đồng biến (đồ thị đi lên từ trái sang phải); khi $a < 0$, hàm số nghịch biến (đồ thị đi xuống).",
         quickCheck: {
-          question: "Tập nghiệm của bất phương trình $5 - 2x > 1$ là:",
-          options: ["$x < 2$", "$x > 2$", "$x < -2$", "$x > -2$"],
+          question: "Đường thẳng $y = 3x - 2$ song song với đường thẳng nào sau đây?",
+          options: ["$y = 3x + 5$", "$y = -3x - 2$", "$y = 2x - 2$", "$y = 3x - 2$"],
           answerIndex: 0,
-          explain: "$-2x > -4 \\Leftrightarrow x < 2$ (chia cho $-2$ phải đổi chiều)."
+          explain: "Hai đường thẳng $y = 3x - 2$ và $y = 3x + 5$ có cùng hệ số góc $a = 3$ và tung độ gốc khác nhau ($-2 \\neq 5$) nên song song."
         }
       }
     ]

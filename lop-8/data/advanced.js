@@ -166,10 +166,10 @@ window.MATH8_DATA.advanced = {
     {
       id: "adv-ptdt-13", topicId: "ptdt", level: 5,
       title: "Chứng minh tính chất số học từ phân tích đa thức",
-      question: "Phân tích $A = n^4 + 4n^3 + 6n^2 + 4n$ và chứng minh $A$ luôn chia hết cho $24$ với mọi $n$ nguyên chẵn.",
-      hint: "Thêm $1$ và bớt $1$: $A = (n+1)^4 - 1$.",
-      solution: "$A = (n+1)^4 - 1 = [(n+1)^2 - 1][(n+1)^2 + 1] = n(n+2)(n^2+2n+2)$. Nếu $n = 2k$, $A = 2k(2k+2)(4k^2+4k+2) = 8k(k+1)(2k^2+2k+1)$ chia hết cho $16$ và kiểm tra mod $3$: nếu $n=2k$ thì $n(n+2)$ hoặc $n^2+2n+2$ chia hết $3$? Thực tế thử $n=2 \\Rightarrow A = 16+32+24+8 = 80$ không chia hết $24$! Lưu ý: $n$ chẵn chỉ chia hết $16$; muốn chia hết $24$ cần thêm $+4n$ thành $n^4+6n^3+11n^2+6n = n(n+1)(n+2)(n+3)$ chia hết $24$ với mọi $n \\in \\mathbb{Z}$!",
-      techniqueNote: "Luôn thử giá trị nhỏ để kiểm chứng giả thiết; tích 4 số nguyên liên tiếp $n(n+1)(n+2)(n+3)$ luôn chia hết cho $24$."
+      question: "Phân tích $A = n^4 + 6n^3 + 11n^2 + 6n$ thành nhân tử và chứng minh $A$ luôn chia hết cho $24$ với mọi số nguyên $n$.",
+      hint: "Đặt $n$ làm nhân tử chung: $A = n(n^3 + 6n^2 + 11n + 6)$, rồi nhẩm nghiệm $n = -1$ để tách tiếp.",
+      solution: "$A = n(n^3 + 6n^2 + 11n + 6) = n(n+1)(n^2 + 5n + 6) = n(n+1)(n+2)(n+3)$. Đây là tích của $4$ số nguyên liên tiếp nên luôn có ít nhất một số chia hết cho $3$, một số chia hết cho $4$ và một số chẵn khác nữa, suy ra $A$ luôn chia hết cho $3 \\times 8 = 24$ với mọi $n \\in \\mathbb{Z}$.",
+      techniqueNote: "Tích $4$ số nguyên liên tiếp $n(n+1)(n+2)(n+3)$ luôn chia hết cho $4! = 24$."
     },
 
     // === 2. BIẾN ĐỔI BIỂU THỨC HỮU TỈ & RÚT GỌN NÂNG CAO (13 bài) ===

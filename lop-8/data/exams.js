@@ -48,7 +48,7 @@ window.MATH8_DATA.exams = {
     },
     {
       id: "exam-45p",
-      title: "Kiểm tra 45 phút – Phương trình, BPT & Hình học",
+      title: "Kiểm tra 45 phút – Phương trình, Hàm số & Hình học",
       mode: "45p",
       durationMin: 45,
       level: "Trung bình - Khá",
@@ -314,7 +314,7 @@ window.MATH8_DATA.exams = {
         },
         {
           id: "h3-4", points: 7, topic: "Hình học phẳng",
-          question: "Cho hình vuông $ABCD$, $M$ trên $BC$, $N$ trên $CD$ sao cho $\\widehat{MAN}=45^\\circ$. Đường chéo $BD$ cắt $AM, AN$ tại $P, Q$. Chứng minh $S_{APQ} = S_{BMQD}$? (Chứng minh $MN = BM + DN$ và chu vi $\\triangle CMN = 2AB$).",
+          question: "Cho hình vuông $ABCD$, $M$ trên $BC$, $N$ trên $CD$ sao cho $\\widehat{MAN}=45^\\circ$. Chứng minh $MN = BM + DN$ và chu vi $\\triangle CMN = 2AB$.",
           solution: "Trên tia đối $CB$ lấy $E$ sao cho $BE = DN$. Chứng minh $\\triangle ABE = \\triangle ADN$ (c.g.c) $\\Rightarrow AE = AN$, $\\widehat{EAM} = 45^\\circ = \\widehat{MAN} \\Rightarrow \\triangle AEM = \\triangle ANM$ (c.g.c) $\\Rightarrow MN = EM = BM + DN$. Chu vi $\\triangle CMN = CM + CN + MN = CM + BM + CN + DN = 2AB$.",
           techniqueNote: "Mô hình hình vuông góc $45^\\circ$ xuất hiện cực nhiều trong đề HSG Quận/Huyện."
         }

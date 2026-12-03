@@ -3,125 +3,76 @@ window.VAN8_DATA = window.VAN8_DATA || {};
 window.VAN8_DATA.exercises = [
   // === NHẬN BIẾT (14 bài) ===
   {
-    id: "vex-01", topicKey: "doc-hieu", chapter: "Chương 1: Truyện hiện đại",
-    level: "Nhận biết", type: "Trắc nghiệm đọc hiểu",
-    question: "Tác giả của truyện ngắn <em>Tôi đi học</em> là ai?",
-    options: ["Thanh Tịnh", "Nguyên Hồng", "Nam Cao", "Ngô Tất Tố"],
+    id: "vex-01", topicKey: "doc-hieu", chapter: "Chương 1: Câu chuyện lịch sử & Truyện (KNTT)",
+    level: "Nhận biết", type: "Trắc nghiệm",
+    question: "Tác giả của tiểu thuyết lịch sử <em>Lá cờ thêu sáu chữ vàng</em> là ai?",
+    options: ["Nguyễn Huy Tưởng", "Ngô Tất Tố", "Nam Cao", "Tô Hoài"],
     answer: 0,
-    hints: [
-      "Xác định yêu cầu: Tìm tên tác giả truyện ngắn 'Tôi đi học'.",
-      "Tìm dẫn chứng: Nhớ lại phần giới thiệu tác giả – tác phẩm Bài 1.",
-      "Chọn ý chính: Tác giả nổi tiếng với tập truyện ngắn 'Quê mẹ' (1941).",
-      "Diễn đạt: Thanh Tịnh là tác giả của 'Tôi đi học'.",
-      "Kiểm tra lại: Nguyên Hồng viết 'Trong lòng mẹ', Nam Cao viết 'Lão Hạc', Ngô Tất Tố viết 'Tắt đèn'."
-    ],
-    solution: "Thanh Tịnh là tác giả của truyện ngắn <em>Tôi đi học</em> (in trong tập <em>Quê mẹ</em>, 1941).",
-    similarGroup: "author-match"
+    hints: ["Nhà văn nổi tiếng viết truyện lịch sử về thiếu niên anh hùng Trần Quốc Toản.", "Nguyễn Huy Tưởng."],
+    solution: "Nguyễn Huy Tưởng là tác giả của tác phẩm lịch sử <em>Lá cờ thêu sáu chữ vàng</em>."
   },
   {
-    id: "vex-02", topicKey: "doc-hieu", chapter: "Chương 1: Truyện hiện đại",
-    level: "Nhận biết", type: "Trắc nghiệm đọc hiểu",
-    question: "Đoạn trích <em>Trong lòng mẹ</em> được rút ra từ tác phẩm nào của Nguyên Hồng?",
-    options: ["Hồi ký <em>Những ngày thơ ấu</em>", "Tiểu thuyết <em>Tắt đèn</em>", "Truyện ngắn <em>Lão Hạc</em>", "Tập thơ <em>Từ ấy</em>"],
+    id: "vex-02", topicKey: "doc-hieu", chapter: "Chương 1: Câu chuyện lịch sử & Truyện (KNTT)",
+    level: "Nhận biết", type: "Trắc nghiệm",
+    question: "Đoạn trích <em>Quang Trung đại phá quân Thanh</em> được rút ra từ tác phẩm nào?",
+    options: ["Hoàng Lê nhất thống chí (Ngô gia văn phái)", "Truyện Kiều", "Dế Mèn phiêu lưu ký", "Bình Ngô đại cáo"],
     answer: 0,
-    hints: [
-      "Xác định yêu cầu: Tìm xuất xứ đoạn trích 'Trong lòng mẹ'.",
-      "Tìm dẫn chứng: Chương IV tác phẩm hồi ký viết năm 1938.",
-      "Chọn ý chính: 'Những ngày thơ ấu'.",
-      "Diễn đạt: Đoạn trích nằm ở chương IV hồi ký 'Những ngày thơ ấu'.",
-      "Kiểm tra lại: Khớp hoàn toàn với tiểu sử văn bản."
-    ],
-    solution: "<em>Trong lòng mẹ</em> trích chương IV hồi ký <em>Những ngày thơ ấu</em> của Nguyên Hồng."
+    hints: ["Tiểu thuyết lịch sử viết bằng chữ Hán vào cuối thời Lê.", "Hoàng Lê nhất thống chí."],
+    solution: "<em>Quang Trung đại phá quân Thanh</em> trích hồi 14 tác phẩm <em>Hoàng Lê nhất thống chí</em>."
   },
   {
-    id: "vex-03", topicKey: "doc-hieu", chapter: "Chương 1: Truyện hiện đại",
+    id: "vex-03", topicKey: "doc-hieu", chapter: "Chương 1: Câu chuyện lịch sử & Truyện (KNTT)",
     level: "Nhận biết", type: "Đúng/sai",
-    question: "Khẳng định sau đúng hay sai? Nhân vật chị Dậu trong đoạn trích <em>Tức nước vỡ bờ</em> từ đầu đến cuối chỉ biết nhẫn nhục chịu đựng, không hề phản kháng.",
+    question: "Khẳng định sau đúng hay sai? Trong truyện ngắn <em>Chiếc lá cuối cùng</em> (O. Hen-ri), chiếc lá thường xuân cuối cùng trên tường là chiếc lá thật còn sót lại qua đêm bão.",
     options: ["Đúng", "Sai"],
     answer: 1,
-    hints: [
-      "Xác định yêu cầu: Kiểm tra diễn biến tâm lý, hành động của chị Dậu.",
-      "Tìm dẫn chứng: Đoạn chị Dậu quát 'Mày trói ngay chồng bà đi, bà cho mày xem!' và quật ngã tên cai lệ.",
-      "Chọn ý chính: Chị Dậu có sự chuyển biến từ nhẫn nhục sang vùng lên phản kháng mạnh mẽ.",
-      "Diễn đạt: Khẳng định trên là Sai.",
-      "Kiểm tra lại: Tên đoạn trích 'Tức nước vỡ bờ' cũng nói lên sự phản kháng tất yếu."
-    ],
-    solution: "Sai. Ban đầu chị Dậu nhẫn nhục van xin, nhưng khi cai lệ xông vào đánh trói anh Dậu, chị đã vùng lên đánh ngã cả cai lệ và người nhà lí trưởng."
+    hints: ["Cụ họa sĩ già Bơ-men đã làm gì trong đêm mưa tuyết?", "Đó là chiếc lá do cụ Bơ-men vẽ lên tường."],
+    solution: "Sai. Chiếc lá cuối cùng đó là bức vẽ tuyệt tác của cụ Bơ-men nhằm giữ lại hi vọng sống cho Giôn-xi."
   },
   {
-    id: "vex-04", topicKey: "doc-hieu", chapter: "Chương 1: Truyện hiện đại",
-    level: "Nhận biết", type: "Điền vào chỗ trống",
-    question: "Trong truyện ngắn <em>Lão Hạc</em>, con chó mà lão Hạc hết mực yêu quý nhưng đành phải bán đi tên là ____.",
-    answerText: "cậu vàng",
-    accepts: ["cậu vàng", "vàng", "con vàng"],
-    hints: [
-      "Xác định yêu cầu: Tên chú chó của Lão Hạc.",
-      "Tìm dẫn chứng: Lão Hạc gọi nó thân mật như con cháu trong nhà.",
-      "Chọn ý chính: Cậu Vàng.",
-      "Diễn đạt: Điền 'Cậu Vàng'.",
-      "Kiểm tra lại: Chính xác theo văn bản Nam Cao."
-    ],
-    solution: "Lão Hạc gọi chú chó là <strong>Cậu Vàng</strong> (kỷ vật của người con trai đi đồn điền cao su để lại)."
+    id: "vex-04", topicKey: "doc-hieu", chapter: "Chương 1: Câu chuyện lịch sử & Truyện (KNTT)",
+    level: "Thông hiểu", type: "Điền vào chỗ trống",
+    question: "Trong tác phẩm <em>Mắt sói</em> (Đa-ni-en Pen-nắc), cậu bé có ánh nhìn đồng cảm sâu sắc với con sói Lam tên là ____.",
+    answerText: "Phi Châu",
+    accepts: ["Phi Châu", "phi châu"],
+    hints: ["Tên cậu bé trùng với tên một châu lục.", "Phi Châu."],
+    solution: "Cậu bé tên là <strong>Phi Châu</strong>."
   },
   {
-    id: "vex-05", topicKey: "doc-hieu", chapter: "Chương 2: Thơ trữ tình",
-    level: "Nhận biết", type: "Trắc nghiệm đọc hiểu",
-    question: "Bài thơ <em>Đập đá ở Côn Lôn</em> của Phan Châu Trinh được viết theo thể thơ nào?",
-    options: ["Thất ngôn bát cú Đường luật", "Lục bát", "Ngũ ngôn", "Thơ 8 chữ"],
+    id: "vex-05", topicKey: "tho-ca", chapter: "Chương 2: Thơ Đường luật & Hiện đại (KNTT)",
+    level: "Nhận biết", type: "Trắc nghiệm",
+    question: "Bài thơ <em>Thu điếu</em> của Nguyễn Khuyến và <em>Qua Đèo Ngang</em> của Bà Huyện Thanh Quan được viết theo thể thơ nào?",
+    options: ["Thất ngôn bát cú Đường luật", "Lục bát", "Song thất lục bát", "Thơ tự do"],
     answer: 0,
-    hints: [
-      "Xác định yêu cầu: Xác định thể thơ bài 'Đập đá ở Côn Lôn'.",
-      "Tìm dẫn chứng: Đếm số câu (8 câu) và số chữ mỗi câu (7 chữ).",
-      "Chọn ý chính: Thất ngôn bát cú Đường luật.",
-      "Diễn đạt: Thể thất ngôn bát cú Đường luật.",
-      "Kiểm tra lại: Bài thơ có cấu trúc Đề – Thực – Luận – Kết chuẩn Đường luật."
-    ],
-    solution: "Bài thơ gồm 8 câu, mỗi câu 7 chữ theo niêm luật Đường luật → Thể thất ngôn bát cú Đường luật."
+    hints: ["Mỗi bài gồm 8 câu, mỗi câu 7 chữ.", "Thất ngôn bát cú Đường luật."],
+    solution: "Cả hai bài thơ đều viết theo thể thất ngôn bát cú Đường luật."
   },
   {
-    id: "vex-06", topicKey: "doc-hieu", chapter: "Chương 2: Thơ trữ tình",
-    level: "Nhận biết", type: "Trắc nghiệm đọc hiểu",
-    question: "Bài thơ <em>Ông đồ</em> của Vũ Đình Liên gắn liền với hình ảnh mùa nào trong năm?",
-    options: ["Mùa xuân (mỗi độ hoa đào nở, dịp Tết)", "Mùa hạ (tiếng ve kêu)", "Mùa thu (trăng rằm)", "Mùa đông giá rét"],
+    id: "vex-06", topicKey: "tho-ca", chapter: "Chương 2: Thơ Đường luật & Hiện đại (KNTT)",
+    level: "Nhận biết", type: "Trắc nghiệm",
+    question: "Bài thơ <em>Bếp lửa</em> của Bằng Việt gắn liền với tình cảm sâu nặng giữa nhân vật 'cháu' với ai?",
+    options: ["Người bà tần tảo, giàu đức hi sinh", "Người bạn cùng lớp", "Người lính biên phòng", "Người thầy giáo cũ"],
     answer: 0,
-    hints: [
-      "Xác định yêu cầu: Tìm thời điểm xuất hiện của ông đồ.",
-      "Tìm dẫn chứng: Câu mở đầu 'Mỗi năm hoa đào nở / Lại thấy ông đồ già'.",
-      "Chọn ý chính: Mùa xuân (dịp Tết cổ truyền).",
-      "Diễn đạt: Hoa đào nở báo hiệu mùa xuân.",
-      "Kiểm tra lại: Rõ ràng theo hai câu thơ đầu."
-    ],
-    solution: "Hình ảnh 'hoa đào nở' gợi không khí mùa xuân, dịp Tết cổ truyền."
+    hints: ["'Nhóm bếp lửa nghĩ thương bà khó nhọc...'", "Người bà."],
+    solution: "<em>Bếp lửa</em> ca ngợi tình bà cháu thiêng liêng và đức hi sinh thầm lặng của người bà."
   },
   {
-    id: "vex-07", topicKey: "doc-hieu", chapter: "Chương 3: Nghị luận & Thông tin",
-    level: "Nhận biết", type: "Trắc nghiệm đọc hiểu",
-    question: "<em>Chiếu dời đô</em> được Lý Công Uẩn ban hành vào năm nào để dời đô từ Hoa Lư về thành Đại La?",
-    options: ["Năm 1010", "Năm 1077", "Năm 1285", "Năm 1428"],
+    id: "vex-07", topicKey: "nghi-luan-thong-tin", chapter: "Chương 3: Nghị luận & Thông tin (KNTT)",
+    level: "Nhận biết", type: "Trắc nghiệm",
+    question: "Tác phẩm <em>Hịch tướng sĩ</em> do danh tướng nào soạn thảo trước cuộc kháng chiến chống quân Nguyên Mông lần thứ hai (1285)?",
+    options: ["Trần Quốc Tuấn (Trần Hưng Đạo)", "Lý Thường Kiệt", "Nguyễn Trãi", "Lê Lợi"],
     answer: 0,
-    hints: [
-      "Xác định yêu cầu: Năm ban hành Chiếu dời đô.",
-      "Tìm dẫn chứng: Sự kiện dời đô về Thăng Long (Hà Nội) đầu thời Lý.",
-      "Chọn ý chính: Năm 1010.",
-      "Diễn đạt: Năm 1010 (Canh Tuất).",
-      "Kiểm tra lại: 1428 là năm của Bình Ngô đại cáo."
-    ],
-    solution: "Năm 1010, vua Lý Thái Tổ (Lý Công Uẩn) ban hành <em>Chiếu dời đô</em>."
+    hints: ["Vị Quốc công tiết chế chỉ huy quân dân nhà Trần.", "Trần Quốc Tuấn."],
+    solution: "Trần Quốc Tuấn (Hưng Đạo Vương) viết <em>Hịch tướng sĩ</em> để khích lệ tinh thần tướng sĩ."
   },
   {
-    id: "vex-08", topicKey: "doc-hieu", chapter: "Chương 3: Nghị luận & Thông tin",
+    id: "vex-08", topicKey: "nghi-luan-thong-tin", chapter: "Chương 3: Nghị luận & Thông tin (KNTT)",
     level: "Nhận biết", type: "Đúng/sai",
-    question: "Văn bản <em>Thông tin về Ngày Trái Đất năm 2000</em> chủ yếu kêu gọi mọi người hạn chế sử dụng bao bì ni-lông. Đúng hay sai?",
+    question: "Văn bản thông tin <em>Sao băng</em> giải thích sao băng là một ngôi sao thật bị rơi xuống Trái Đất. Đúng hay sai?",
     options: ["Đúng", "Sai"],
-    answer: 0,
-    hints: [
-      "Xác định yêu cầu: Kiểm tra nội dung chính của văn bản thông tin.",
-      "Tìm dẫn chứng: Thông điệp 'Một ngày không sử dụng bao bì ni-lông'.",
-      "Chọn ý chính: Đúng.",
-      "Diễn đạt: Đúng trọng tâm văn bản.",
-      "Kiểm tra lại: Chính xác."
-    ],
-    solution: "Đúng. Văn bản phân tích tác hại của bao bì ni-lông và kêu gọi giảm sử dụng để bảo vệ môi trường."
+    answer: 1,
+    hints: ["Theo khoa học thiên văn, sao băng là thiên thạch nhỏ bốc cháy trong khí quyển.", "Sai."],
+    solution: "Sai. Sao băng thực chất là các mảnh thiên thạch nhỏ bay vào khí quyển và bốc cháy do ma sát."
   },
   {
     id: "vex-09", topicKey: "tieng-viet", chapter: "Chương 4: Tiếng Việt",
@@ -246,14 +197,14 @@ window.VAN8_DATA.exercises = [
     question: "Cặp nối nào sau đây ĐÚNG về tác giả và tác phẩm?",
     options: [
       "Tế Hanh – <em>Quê hương</em>",
-      "Vũ Đình Liên – <em>Khi con tu hú</em>",
-      "Tố Hữu – <em>Ông đồ</em>",
-      "Phan Bội Châu – <em>Đập đá ở Côn Lôn</em>"
+      "Vũ Đình Liên – <em>Bếp lửa</em>",
+      "Tố Hữu – <em>Thu điếu</em>",
+      "Phan Bội Châu – <em>Qua Đèo Ngang</em>"
     ],
     answer: 0,
     hints: [
       "Xác định yêu cầu: Kiểm tra từng cặp Tác giả – Tác phẩm.",
-      "Tìm dẫn chứng: 'Quê hương' của Tế Hanh; 'Ông đồ' của Vũ Đình Liên; 'Khi con tu hú' của Tố Hữu; 'Đập đá ở Côn Lôn' của Phan Châu Trinh.",
+      "Tìm dẫn chứng: 'Quê hương' của Tế Hanh; 'Thu điếu' của Vũ Đình Liên; 'Bếp lửa' của Tố Hữu; 'Qua Đèo Ngang' của Phan Châu Trinh.",
       "Chọn ý chính: Tế Hanh – Quê hương.",
       "Diễn đạt: Các đáp án còn lại bị tráo tên tác giả.",
       "Kiểm tra lại: Chính xác."
@@ -373,7 +324,7 @@ window.VAN8_DATA.exercises = [
   {
     id: "vex-23", topicKey: "doc-hieu", chapter: "Chương 1: Truyện hiện đại",
     level: "Thông hiểu", type: "Trắc nghiệm đọc hiểu",
-    question: "Vì sao bà cô trong <em>Trong lòng mẹ</em> lại cười hỏi bé Hồng: <em>'Mày có muốn vào Thanh Hóa chơi với mẹ mày không?'</em>",
+    question: "Vì sao bà cô trong <em>Chiếc lá cuối cùng</em> lại cười hỏi bé Hồng: <em>'Mày có muốn vào Thanh Hóa chơi với mẹ mày không?'</em>",
     options: [
       "Vì bà cô giả nhân giả nghĩa, cố tình khơi gợi nỗi đau để làm tổn thương bé Hồng",
       "Vì bà cô thực sự thương bé Hồng và muốn mua vé tàu cho cháu",
@@ -393,16 +344,16 @@ window.VAN8_DATA.exercises = [
   {
     id: "vex-24", topicKey: "doc-hieu", chapter: "Chương 2: Thơ trữ tình",
     level: "Thông hiểu", type: "Trắc nghiệm đọc hiểu",
-    question: "Sự thay đổi ở cuối bài thơ <em>Ông đồ</em> ('Năm nay đào lại nở / Không thấy ông đồ xưa') nói lên điều gì?",
+    question: "Sự thay đổi ở cuối bài thơ <em>Thu điếu</em> ('Năm nay đào lại nở / Không thấy ông đồ xưa') nói lên điều gì?",
     options: [
       "Nỗi xót xa trước sự mai một của chữ Nho và một nét đẹp văn hóa truyền thống",
-      "Ông đồ đã chuyển sang nghề bán hoa đào",
+      "Thu điếu đã chuyển sang nghề bán hoa đào",
       "Người dân không còn tổ chức Tết nữa",
       "Hoa đào năm nay nở muộn hơn mọi năm"
     ],
     answer: 0,
     hints: [
-      "Xác định yêu cầu: Hiểu ý nghĩa hai khổ cuối bài thơ 'Ông đồ'.",
+      "Xác định yêu cầu: Hiểu ý nghĩa hai khổ cuối bài thơ 'Thu điếu'.",
       "Tìm dẫn chứng: Cảnh thiên nhiên vẫn tuần hoàn ('đào lại nở') nhưng con người vắng bóng ('không thấy ông đồ xưa').",
       "Chọn ý chính: Nỗi ngậm ngùi trước sự tàn phai của giá trị văn hóa cũ.",
       "Diễn đạt: Kết cấu đầu cuối tương ứng làm nổi bật sự đối lập.",
@@ -413,7 +364,7 @@ window.VAN8_DATA.exercises = [
   {
     id: "vex-25", topicKey: "doc-hieu", chapter: "Chương 3: Nghị luận & Thông tin",
     level: "Thông hiểu", type: "Trắc nghiệm đọc hiểu",
-    question: "Trong <em>Chiếu dời đô</em>, Lý Công Uẩn nêu hai triều đại nhà Thương, nhà Chu ở Trung Quốc làm gì?",
+    question: "Trong <em>Hịch tướng sĩ</em>, Lý Công Uẩn nêu hai triều đại nhà Thương, nhà Chu ở Trung Quốc làm gì?",
     options: [
       "Làm tiền lệ lịch sử chứng minh việc dời đô là hợp quy luật để mưu tính nghiệp lớn",
       "Để khoe kiến thức lịch sử với thần dân",
@@ -513,7 +464,7 @@ window.VAN8_DATA.exercises = [
   {
     id: "vex-30", topicKey: "doc-hieu", chapter: "Chương 2: Thơ trữ tình",
     level: "Thông hiểu", type: "Trắc nghiệm đọc hiểu",
-    question: "Bài thơ <em>Khi con tu hú</em> của Tố Hữu được chia làm 2 phần rõ rệt: 6 câu đầu và 4 câu cuối. Sự chuyển biến giữa hai phần là gì?",
+    question: "Bài thơ <em>Bếp lửa</em> của Tố Hữu được chia làm 2 phần rõ rệt: 6 câu đầu và 4 câu cuối. Sự chuyển biến giữa hai phần là gì?",
     options: [
       "Từ bức tranh mùa hè rực rỡ, tràn đầy sức sống ngoài trời sang tâm trạng uất ức, khao khát tự do trong phòng giam",
       "Từ mùa đông sang mùa xuân",
@@ -522,7 +473,7 @@ window.VAN8_DATA.exercises = [
     ],
     answer: 0,
     hints: [
-      "Xác định yêu cầu: Nắm mạch cảm xúc bài thơ 'Khi con tu hú'.",
+      "Xác định yêu cầu: Nắm mạch cảm xúc bài thơ 'Bếp lửa'.",
       "Tìm dẫn chứng: 6 câu đầu tả lúa chiêm, ve ngân, diều sáo; 4 câu cuối 'Ta nghe hè dậy bên lòng / Mà chân muốn đạp tan phòng, hè ôi!'.",
       "Chọn ý chính: Ngoại cảnh tự do đối lập nội tâm tù túng.",
       "Diễn đạt: Càng cảm nhận thiên nhiên đẹp, người tù càng khao khát tự do.",
@@ -537,20 +488,20 @@ window.VAN8_DATA.exercises = [
     level: "Vận dụng", type: "Trắc nghiệm đọc hiểu",
     question: "Câu nào dưới đây mắc lỗi <strong>thiếu chủ ngữ</strong>?",
     options: [
-      "Qua tác phẩm <em>Lão Hạc</em>, đã cho ta thấy tấm lòng nhân hậu của người nông dân.",
-      "Tác phẩm <em>Lão Hạc</em> đã cho ta thấy tấm lòng nhân hậu của người nông dân.",
-      "Qua tác phẩm <em>Lão Hạc</em>, Nam Cao đã khắc họa tấm lòng nhân hậu của người nông dân.",
-      "Người nông dân trong <em>Lão Hạc</em> rất giàu lòng tự trọng."
+      "Qua tác phẩm <em>Mắt sói</em>, đã cho ta thấy tấm lòng nhân hậu của người nông dân.",
+      "Tác phẩm <em>Mắt sói</em> đã cho ta thấy tấm lòng nhân hậu của người nông dân.",
+      "Qua tác phẩm <em>Mắt sói</em>, Nam Cao đã khắc họa tấm lòng nhân hậu của người nông dân.",
+      "Người nông dân trong <em>Mắt sói</em> rất giàu lòng tự trọng."
     ],
     answer: 0,
     hints: [
       "Xác định yêu cầu: Tìm câu sai ngữ pháp do thiếu Chủ ngữ.",
-      "Tìm dẫn chứng: 'Qua tác phẩm Lão Hạc' là trạng ngữ, phần sau bắt đầu ngay bằng động từ 'đã cho ta thấy' (thiếu ai/cái gì làm chủ ngữ).",
+      "Tìm dẫn chứng: 'Qua tác phẩm Mắt sói' là trạng ngữ, phần sau bắt đầu ngay bằng động từ 'đã cho ta thấy' (thiếu ai/cái gì làm chủ ngữ).",
       "Chọn ý chính: Câu 1.",
       "Diễn đạt: Sửa bằng cách bỏ 'Qua' hoặc thêm chủ ngữ 'tác giả'.",
       "Kiểm tra lại: Ba câu còn lại đều đủ C–V."
     ],
-    solution: "Câu 1 thiếu chủ ngữ vì 'Qua tác phẩm Lão Hạc' là trạng ngữ, phía sau chưa có chủ ngữ."
+    solution: "Câu 1 thiếu chủ ngữ vì 'Qua tác phẩm Mắt sói' là trạng ngữ, phía sau chưa có chủ ngữ."
   },
   {
     id: "vex-32", topicKey: "tieng-viet", chapter: "Chương 4: Tiếng Việt",
@@ -572,7 +523,7 @@ window.VAN8_DATA.exercises = [
     level: "Vận dụng", type: "Xác định biện pháp tu từ và tác dụng",
     question: "Tìm và nêu tác dụng của từ tượng hình trong câu: <em>'Mặt lão đột nhiên co rúm lại. Những vết nhăn xô lại với nhau, ép cho nước mắt chảy ra.'</em> (Nam Cao)",
     options: [
-      "Từ 'co rúm' gợi tả sinh động khuôn mặt đau đớn tột cùng của Lão Hạc khi phải bán cậu Vàng",
+      "Từ 'co rúm' gợi tả sinh động khuôn mặt đau đớn tột cùng của Mắt sói khi phải bán cậu Vàng",
       "Từ 'nước mắt' là từ tượng thanh",
       "Từ 'đột nhiên' là từ tượng hình",
       "Không có từ tượng hình nào trong câu"
@@ -581,11 +532,11 @@ window.VAN8_DATA.exercises = [
     hints: [
       "Xác định yêu cầu: Nhận diện từ tượng hình và tác dụng biểu cảm.",
       "Tìm dẫn chứng: 'co rúm' tả hình dáng khuôn mặt nhăn nhúm lại.",
-      "Chọn ý chính: Khắc họa nỗi đau xót nghẹn ngào của Lão Hạc.",
+      "Chọn ý chính: Khắc họa nỗi đau xót nghẹn ngào của Mắt sói.",
       "Diễn đạt: Gợi hình ảnh cụ thể và lay động lòng người đọc.",
       "Kiểm tra lại: Chính xác."
     ],
-    solution: "Từ tượng hình <strong>co rúm</strong> khắc họa chân thực nỗi đau đớn, dằn vặt của Lão Hạc khi bán chú chó yêu quý."
+    solution: "Từ tượng hình <strong>co rúm</strong> khắc họa chân thực nỗi đau đớn, dằn vặt của Mắt sói khi bán chú chó yêu quý."
   },
   {
     id: "vex-34", topicKey: "viet", chapter: "Chương 5: Thực hành viết",
@@ -630,7 +581,7 @@ window.VAN8_DATA.exercises = [
   {
     id: "vex-36", topicKey: "viet", chapter: "Chương 5: Thực hành viết",
     level: "Vận dụng", type: "Viết đoạn văn ngắn",
-    question: "Viết đoạn văn (5–7 câu) trình bày cảm nhận của em về chi tiết <strong>bé Hồng sà vào lòng mẹ</strong> trong <em>Trong lòng mẹ</em> (Nguyên Hồng). Gợi ý: Chú ý nêu câu chủ đề, dẫn chứng hình ảnh/cảm giác và ý nghĩa tình mẫu tử.",
+    question: "Viết đoạn văn (5–7 câu) trình bày cảm nhận của em về chi tiết <strong>bé Hồng sà vào lòng mẹ</strong> trong <em>Chiếc lá cuối cùng</em> (Nguyên Hồng). Gợi ý: Chú ý nêu câu chủ đề, dẫn chứng hình ảnh/cảm giác và ý nghĩa tình mẫu tử.",
     typeWriteCheck: true,
     answerText: "tình mẫu tử",
     accepts: ["tình mẫu tử", "mẹ", "hạnh phúc", "hồng"],
@@ -641,12 +592,12 @@ window.VAN8_DATA.exercises = [
       "Diễn đạt: Mở đoạn bằng câu chủ đề → phân tích chi tiết → kết đoạn khẳng định giá trị tình mẫu tử.",
       "Kiểm tra lại: Đọc lại chính tả và dấu câu."
     ],
-    solution: "<strong>Đoạn văn tham khảo:</strong> Khoảnh khắc bé Hồng được sà vào lòng mẹ trong đoạn trích <em>Trong lòng mẹ</em> thật xúc động và thiêng liêng. Sau bao ngày tháng xa cách và chịu đựng lời nói cay nghiệt của người cô, vừa thoáng thấy bóng mẹ, Hồng đã chạy theo với tất cả nỗi khao khát cháy bỏng. Khi được ngồi bên mẹ, áp mặt vào bầu sữa nóng, cảm nhận hơi ấm và mùi thơm quen thuộc, mọi tủi hờn trong em bỗng tan biến hết. Ngòi bút tinh tế của Nguyên Hồng đã diễn tả trọn vẹn niềm hạnh phúc ngây ngất của đứa trẻ thiếu thốn tình thương. Qua đó, đoạn trích khẳng định sức mạnh kỳ diệu của tình mẫu tử – thứ tình cảm thiêng liêng không gì có thể chia cắt."
+    solution: "<strong>Đoạn văn tham khảo:</strong> Khoảnh khắc bé Hồng được sà vào lòng mẹ trong đoạn trích <em>Chiếc lá cuối cùng</em> thật xúc động và thiêng liêng. Sau bao ngày tháng xa cách và chịu đựng lời nói cay nghiệt của người cô, vừa thoáng thấy bóng mẹ, Hồng đã chạy theo với tất cả nỗi khao khát cháy bỏng. Khi được ngồi bên mẹ, áp mặt vào bầu sữa nóng, cảm nhận hơi ấm và mùi thơm quen thuộc, mọi tủi hờn trong em bỗng tan biến hết. Ngòi bút tinh tế của Nguyên Hồng đã diễn tả trọn vẹn niềm hạnh phúc ngây ngất của đứa trẻ thiếu thốn tình thương. Qua đó, đoạn trích khẳng định sức mạnh kỳ diệu của tình mẫu tử – thứ tình cảm thiêng liêng không gì có thể chia cắt."
   },
   {
     id: "vex-37", topicKey: "doc-hieu", chapter: "Chương 3: Nghị luận & Thông tin",
     level: "Vận dụng", type: "Bài tập thực tiễn đời sống",
-    question: "Từ văn bản <em>Thông tin về Ngày Trái Đất năm 2000</em>, hành động nào dưới đây thiết thực nhất mà học sinh lớp 8 có thể làm ngay tại trường?",
+    question: "Từ văn bản <em>Sao băng</em>, hành động nào dưới đây thiết thực nhất mà học sinh lớp 8 có thể làm ngay tại trường?",
     options: [
       "Dùng bình nước cá nhân, hộp đựng thức ăn tái sử dụng và phân loại rác nhựa tại lớp",
       "Chỉ đọc thuộc lòng số liệu trong sách rồi thôi",
@@ -681,7 +632,7 @@ window.VAN8_DATA.exercises = [
   {
     id: "vex-39", topicKey: "doc-hieu", chapter: "Chương 2: Thơ trữ tình",
     level: "Vận dụng", type: "Trắc nghiệm đọc hiểu",
-    question: "Trong bài thơ <em>Vào nhà ngục Quảng Đông cảm tác</em>, câu <em>'Vẫn là hào kiệt, vẫn phong lưu / Chạy mỏi chân thì hãy ở tù'</em> thể hiện thái độ gì của Phan Bội Châu?",
+    question: "Trong bài thơ <em>Qua Đèo Ngang</em>, câu <em>'Vẫn là hào kiệt, vẫn phong lưu / Chạy mỏi chân thì hãy ở tù'</em> thể hiện thái độ gì của Phan Bội Châu?",
     options: [
       "Thái độ ung dung, lạc quan, xem nhà tù như chốn nghỉ chân của bậc anh hùng",
       "Sự sợ hãi, tuyệt vọng khi bị bắt giam",
@@ -723,17 +674,17 @@ window.VAN8_DATA.exercises = [
   {
     id: "vex-41", topicKey: "cam-thu", chapter: "Chương 1: Truyện hiện đại",
     level: "Cảm thụ và phân tích văn học", type: "Trắc nghiệm đọc hiểu",
-    question: "Tại sao Nam Cao lại để nhân vật 'tôi' (ông giáo) là người kể chuyện trong <em>Lão Hạc</em>?",
+    question: "Tại sao Nam Cao lại để nhân vật 'tôi' (ông giáo) là người kể chuyện trong <em>Mắt sói</em>?",
     options: [
       "Để tạo điểm nhìn khách quan mà vẫn giàu lòng trắc ẩn, giúp nhân vật ông giáo thấu hiểu và chiêm nghiệm về nhân phẩm con người",
       "Vì ông giáo là người giàu nhất làng",
-      "Vì Lão Hạc không biết nói chuyện",
+      "Vì Mắt sói không biết nói chuyện",
       "Để làm câu chuyện ngắn lại"
     ],
     answer: 0,
     hints: [
       "Xác định yêu cầu: Phân tích vai trò ngôi kể thứ nhất (ông giáo).",
-      "Tìm dẫn chứng: Ông giáo vừa là người chứng kiến, vừa là tri âm duy nhất của Lão Hạc.",
+      "Tìm dẫn chứng: Ông giáo vừa là người chứng kiến, vừa là tri âm duy nhất của Mắt sói.",
       "Chọn ý chính: Kết nối hiện thực đau xót với triết lý nhân sinh sâu sắc.",
       "Diễn đạt: Câu nói 'Chao ôi! Đối với những người ở quanh ta...'.",
       "Kiểm tra lại: Chính xác."
@@ -748,7 +699,7 @@ window.VAN8_DATA.exercises = [
       "Nỗi buồn dường như thấm vào cả đồ vật vô tri, tô đậm sự cô đơn và hiu hắt của ông đồ",
       "Chất lượng giấy và mực năm đó không tốt",
       "Trời mưa nên mực bị loãng",
-      "Ông đồ thích dùng mực màu tối"
+      "Thu điếu thích dùng mực màu tối"
     ],
     answer: 0,
     hints: [
@@ -783,7 +734,7 @@ window.VAN8_DATA.exercises = [
   {
     id: "vex-44", topicKey: "cam-thu", chapter: "Chương 1: Truyện hiện đại",
     level: "Vận dụng cao", type: "Đúng/sai",
-    question: "Trong <em>Tức nước vỡ bờ</em>, chi tiết chị Dậu xưng 'cháu – ông' rồi chuyển sang 'bà – mày' cho thấy sự thay đổi đột ngột về vị thế và tâm lý từ nhẫn nhục sang phản kháng quyết liệt. Đúng hay sai?",
+    question: "Trong <em>Quang Trung đại phá quân Thanh</em>, chi tiết chị Dậu xưng 'cháu – ông' rồi chuyển sang 'bà – mày' cho thấy sự thay đổi đột ngột về vị thế và tâm lý từ nhẫn nhục sang phản kháng quyết liệt. Đúng hay sai?",
     options: ["Đúng", "Sai"],
     answer: 0,
     hints: [
@@ -868,18 +819,18 @@ window.VAN8_DATA.exercises = [
   {
     id: "vex-49", topicKey: "viet", chapter: "Chương 5: Thực hành viết",
     level: "Vận dụng", type: "Viết đoạn văn ngắn",
-    question: "Viết đoạn văn ngắn (5–6 câu) nêu suy nghĩ của em về <strong>lòng tự trọng</strong> qua nhân vật Lão Hạc. (Nhập bài viết của bạn để kiểm tra gợi ý).",
+    question: "Viết đoạn văn ngắn (5–6 câu) nêu suy nghĩ của em về <strong>lòng tự trọng</strong> qua nhân vật Mắt sói. (Nhập bài viết của bạn để kiểm tra gợi ý).",
     typeWriteCheck: true,
     answerText: "tự trọng",
     accepts: ["tự trọng", "lão hạc", "ông giáo", "nhân phẩm"],
     hints: [
-      "Xác định yêu cầu: Nêu suy nghĩ về lòng tự trọng gắn với dẫn chứng Lão Hạc.",
-      "Tìm dẫn chứng: Lão Hạc từ chối sự giúp đỡ của ông giáo, gửi tiền lo ma chay cho mình.",
+      "Xác định yêu cầu: Nêu suy nghĩ về lòng tự trọng gắn với dẫn chứng Mắt sói.",
+      "Tìm dẫn chứng: Mắt sói từ chối sự giúp đỡ của ông giáo, gửi tiền lo ma chay cho mình.",
       "Chọn ý chính: Nghèo khó về vật chất nhưng không đánh mất nhân cách.",
-      "Diễn đạt: Diễn dịch (nêu khái niệm → dẫn chứng Lão Hạc → bài học cho bản thân).",
+      "Diễn đạt: Diễn dịch (nêu khái niệm → dẫn chứng Mắt sói → bài học cho bản thân).",
       "Kiểm tra lại: Đủ 5–6 câu, liên kết mạch lạc."
     ],
-    solution: "<strong>Đoạn văn tham khảo:</strong> Nhân vật Lão Hạc của Nam Cao là biểu tượng đẹp đẽ về lòng tự trọng. Dù cuộc sống cùng quẫn đến mức phải ăn củ chuối, sung luộc, lão vẫn nhất quyết từ chối sự giúp đỡ của ông giáo vì sợ phiền người khác. Thậm chí trước lúc ra đi, lão còn gửi lại 30 đồng bạc để lo ma chay cho chính mình. Hành động ấy cho thấy dù nghèo đói bủa vây, người nông dân vẫn giữ gìn nhân phẩm trong sạch. Là học sinh, em hiểu rằng lòng tự trọng giúp ta sống ngay thẳng, biết tự lập và đáng tin cậy."
+    solution: "<strong>Đoạn văn tham khảo:</strong> Nhân vật Mắt sói của Nam Cao là biểu tượng đẹp đẽ về lòng tự trọng. Dù cuộc sống cùng quẫn đến mức phải ăn củ chuối, sung luộc, lão vẫn nhất quyết từ chối sự giúp đỡ của ông giáo vì sợ phiền người khác. Thậm chí trước lúc ra đi, lão còn gửi lại 30 đồng bạc để lo ma chay cho chính mình. Hành động ấy cho thấy dù nghèo đói bủa vây, người nông dân vẫn giữ gìn nhân phẩm trong sạch. Là học sinh, em hiểu rằng lòng tự trọng giúp ta sống ngay thẳng, biết tự lập và đáng tin cậy."
   },
   {
     id: "vex-50", topicKey: "cam-thu", chapter: "Chương 1: Truyện hiện đại",
@@ -1019,7 +970,7 @@ window.VAN8_DATA.exercises = [
   {
     id: "vex-57", topicKey: "doc-hieu", chapter: "Chương 1: Truyện hiện đại",
     level: "Thông hiểu", type: "Trắc nghiệm đọc hiểu",
-    question: "Cụm từ <em>'Mấy cành hoa tươi mỉm cười giữa bầu trời quang đãng'</em> trong <em>Tôi đi học</em> diễn tả tâm trạng gì của nhân vật 'tôi'?",
+    question: "Cụm từ <em>'Mấy cành hoa tươi mỉm cười giữa bầu trời quang đãng'</em> trong <em>Lá cờ thêu sáu chữ vàng</em> diễn tả tâm trạng gì của nhân vật 'tôi'?",
     options: [
       "Niềm vui trong sáng, hân hoan, náo nức khi cảm nhận sự đổi mới của buổi tựu trường",
       "Nỗi sợ hãi khi phải rời xa mẹ",
@@ -1028,7 +979,7 @@ window.VAN8_DATA.exercises = [
     ],
     answer: 0,
     hints: [
-      "Xác định yêu cầu: Hiểu ý nghĩa hình ảnh so sánh trong bài 'Tôi đi học'.",
+      "Xác định yêu cầu: Hiểu ý nghĩa hình ảnh so sánh trong bài 'Lá cờ thêu sáu chữ vàng'.",
       "Tìm dẫn chứng: 'Những cảm giác ấy nảy nở trong lòng tôi như mấy cành hoa tươi...'.",
       "Chọn ý chính: Niềm vui tươi mới, trong trẻo.",
       "Diễn đạt: Cảm xúc bỡ ngỡ nhưng đầy hứng khởi.",
@@ -1079,7 +1030,7 @@ window.VAN8_DATA.exercises = [
   {
     id: "vex-60", topicKey: "cam-thu", chapter: "Chương 1: Truyện hiện đại",
     level: "Cảm thụ và phân tích văn học", type: "Viết đoạn văn ngắn",
-    question: "Viết đoạn văn ngắn (4–6 câu) nêu bài học em rút ra từ bài thơ <em>Đập đá ở Côn Lôn</em> (Phan Châu Trinh).",
+    question: "Viết đoạn văn ngắn (4–6 câu) nêu bài học em rút ra từ bài thơ <em>Qua Đèo Ngang</em> (Phan Châu Trinh).",
     typeWriteCheck: true,
     answerText: "ý chí",
     accepts: ["ý chí", "kiên cường", "khó khăn", "vượt khó", "bản lĩnh"],
@@ -1090,7 +1041,7 @@ window.VAN8_DATA.exercises = [
       "Diễn đạt: Gắn với việc học tập và rèn luyện của học sinh lớp 8.",
       "Kiểm tra lại: Diễn đạt gãy gọn, tích cực."
     ],
-    solution: "<strong>Đoạn văn tham khảo:</strong> Bài thơ <em>Đập đá ở Côn Lôn</em> của Phan Châu Trinh để lại cho em bài học sâu sắc về bản lĩnh và ý chí vượt khó. Dù bị giam cầm và phải lao động khổ sai, người chí sĩ vẫn giữ tư thế hiên ngang, coi gian nan chỉ là 'việc con con'. Khí phách ấy nhắc nhở thế hệ trẻ chúng em không được nản lòng trước những thất bại nhỏ trong học tập hay cuộc sống. Khi gặp bài toán khó hay thử thách mới, sự kiên trì và tinh thần lạc quan sẽ giúp ta từng bước chinh phục mục tiêu."
+    solution: "<strong>Đoạn văn tham khảo:</strong> Bài thơ <em>Qua Đèo Ngang</em> của Phan Châu Trinh để lại cho em bài học sâu sắc về bản lĩnh và ý chí vượt khó. Dù bị giam cầm và phải lao động khổ sai, người chí sĩ vẫn giữ tư thế hiên ngang, coi gian nan chỉ là 'việc con con'. Khí phách ấy nhắc nhở thế hệ trẻ chúng em không được nản lòng trước những thất bại nhỏ trong học tập hay cuộc sống. Khi gặp bài toán khó hay thử thách mới, sự kiên trì và tinh thần lạc quan sẽ giúp ta từng bước chinh phục mục tiêu."
   },
   {
     id: "vex-61", topicKey: "tieng-viet", chapter: "Chương 4: Tiếng Việt",
@@ -1110,7 +1061,7 @@ window.VAN8_DATA.exercises = [
   {
     id: "vex-62", topicKey: "noi-nghe", chapter: "Chương 6: Nói & Nghe",
     level: "Vận dụng cao", type: "Bài tập thực tiễn đời sống",
-    question: "Khi kể lại một câu chuyện văn học (như <em>Lão Hạc</em>) bằng lời của mình, điều gì giúp phần trình bày truyền cảm nhất?",
+    question: "Khi kể lại một câu chuyện văn học (như <em>Mắt sói</em>) bằng lời của mình, điều gì giúp phần trình bày truyền cảm nhất?",
     options: [
       "Thay đổi ngữ điệu phù hợp với lời dẫn và lời thoại nhân vật, nhấn giọng ở các chi tiết cao trào",
       "Đọc thật nhanh một mạch cho xong",
