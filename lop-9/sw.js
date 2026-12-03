@@ -1,5 +1,5 @@
 /* Service worker do AppBuilder sinh – tên bộ nhớ đệm và danh sách file được build.js điền tự động. */
-const CACHE_NAME = "studyai-lop9-kntt-1.1.0-5d298e1a";
+const CACHE_NAME = "studyai-lop9-kntt-1.1.0-c1b98b07";
 const ASSETS = [
   "./",
   "./data/pack.js",

@@ -39,12 +39,37 @@ window.APP_PACK = {
                 "question": "Lúc 6 giờ đúng, kim giờ và kim phút trên đồng hồ tạo thành góc gì?",
                 "options": [
                   "Góc nhọn",
-                  "Góc vuông",
                   "Góc bẹt",
+                  "Góc vuông",
                   "Góc tù"
                 ],
-                "answerIndex": 2,
+                "answerIndex": 1,
                 "explain": "Lúc 6 giờ đúng, hai kim thẳng hàng nhau tạo thành góc bẹt ($180^\\circ$)."
+              }
+            },
+            {
+              "id": "t4-b4",
+              "title": "Bài 4: Hai đường thẳng vuông góc, song song & Thế kỉ",
+              "objectives": [
+                "Nhận biết hai đường thẳng vuông góc, song song và tính thế kỉ của một năm."
+              ],
+              "coreKnowledge": [
+                "<strong>Vuông góc & Song song:</strong> Hai đường thẳng vuông góc tạo góc $90^\\circ$; hai đường thẳng song song không bao giờ cắt nhau.",
+                "<strong>Thế kỉ:</strong> $1\\text{ thế kỉ} = 100\\text{ năm}$. Năm 2026 thuộc thế kỉ XXI (21)."
+              ],
+              "realLife": "Hai mép đối diện của quyển vở song song với nhau; hai cạnh góc bàn vuông góc với nhau.",
+              "simpleExplain": "Muốn biết năm nào thuộc thế kỉ mấy: nếu không tròn trăm thì lấy số trăm cộng thêm 1 (VD: 2026 -> 20 + 1 = 21).",
+              "advancedAnalysis": "Năm 2000 là năm cuối cùng của thế kỉ XX (20); từ 2001 bắt đầu thế kỉ XXI.",
+              "quickCheck": {
+                "question": "Chiến thắng Bạch Đằng năm 938 thuộc thế kỉ thứ mấy?",
+                "options": [
+                  "Thế kỉ IX",
+                  "Thế kỉ VIII",
+                  "Thế kỉ XI",
+                  "Thế kỉ X"
+                ],
+                "answerIndex": 3,
+                "explain": "Năm 938 thuộc thế kỉ X ($9 + 1 = 10$)."
               }
             }
           ]
@@ -74,11 +99,11 @@ window.APP_PACK = {
                 "question": "Tổng của hai số là $48$, hiệu của hai số là $12$. Số lớn là:",
                 "options": [
                   "18",
-                  "30",
                   "36",
+                  "30",
                   "24"
                 ],
-                "answerIndex": 1,
+                "answerIndex": 2,
                 "explain": "$\\text{Số lớn} = (48 + 12) : 2 = 60 : 2 = 30$."
               }
             },
@@ -100,12 +125,12 @@ window.APP_PACK = {
               "quickCheck": {
                 "question": "Kết quả của phép tính $\\frac{2}{3} : \\frac{4}{5}$ sau khi rút gọn là:",
                 "options": [
-                  "$\\frac{8}{15}$",
-                  "$\\frac{6}{7}$",
                   "$\\frac{5}{6}$",
+                  "$\\frac{6}{7}$",
+                  "$\\frac{8}{15}$",
                   "$\\frac{10}{12}$"
                 ],
-                "answerIndex": 2,
+                "answerIndex": 0,
                 "explain": "$\\frac{2}{3} \\times \\frac{5}{4} = \\frac{10}{12} = \\frac{5}{6}$."
               }
             }
@@ -210,6 +235,44 @@ window.APP_PACK = {
             "Cộng hai tử số: $3 + 2 = 5$."
           ],
           "solution": "$\\frac{1}{2} + \\frac{1}{3} = \\frac{3}{6} + \\frac{2}{6} = \\frac{5}{6}$."
+        },
+        {
+          "id": "t4-ex4",
+          "topicKey": "so-lon-do-luong-4",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Năm 1010 (Lý Thái Tổ dời đô ra Thăng Long) thuộc thế kỉ nào?",
+          "options": [
+            "Thế kỉ X",
+            "Thế kỉ IX",
+            "Thế kỉ XII",
+            "Thế kỉ XI"
+          ],
+          "answer": 3,
+          "hints": [
+            "$10 + 1 = 11$.",
+            "Thế kỉ XI."
+          ],
+          "solution": "Năm 1010 thuộc thế kỉ XI (11)."
+        },
+        {
+          "id": "t4-ex5",
+          "topicKey": "tbc-tong-hieu-phan-so",
+          "level": "Vận dụng",
+          "type": "Trắc nghiệm",
+          "question": "Rút gọn phân số $\\frac{18}{24}$ về phân số tối giản được:",
+          "options": [
+            "$\\frac{3}{4}$",
+            "$\\frac{9}{12}$",
+            "$\\frac{6}{8}$",
+            "$\\frac{2}{3}$"
+          ],
+          "answer": 0,
+          "hints": [
+            "Chia cả tử và mẫu cho 6.",
+            "$18:6 = 3$, $24:6 = 4$."
+          ],
+          "solution": "$\\frac{18}{24} = \\frac{18:6}{24:6} = \\frac{3}{4}$."
         }
       ],
       "exams": [
@@ -222,7 +285,8 @@ window.APP_PACK = {
             "t4-ex1",
             "t4-ex2",
             "t4-ex3",
-            "t4-adv1"
+            "t4-ex4",
+            "t4-ex5"
           ]
         }
       ],
@@ -237,11 +301,11 @@ window.APP_PACK = {
             "question": "Tuổi mẹ và tuổi con cộng lại là $42$ tuổi. Mẹ hơn con $26$ tuổi. Hỏi hiện nay con bao nhiêu tuổi?",
             "options": [
               "16 tuổi",
-              "34 tuổi",
               "8 tuổi",
+              "34 tuổi",
               "10 tuổi"
             ],
-            "answer": 2,
+            "answer": 1,
             "hints": [
               "Bài toán Tổng – Hiệu: Tổng $= 42$, Hiệu $= 26$.",
               "Tuổi con (số bé) $= (42 - 26) : 2$."
@@ -301,12 +365,63 @@ window.APP_PACK = {
                 "question": "Trong câu 'Chị gió nhẹ nhàng lay động những cành tre', sự vật 'gió' được nhân hóa bằng cách nào?",
                 "options": [
                   "Dùng từ ngữ miêu tả tính chất của gió",
-                  "Gọi bằng từ gọi người ('Chị') và tả bằng từ chỉ hoạt động của người",
+                  "Nói quá về sức gió",
                   "So sánh gió với cành tre",
-                  "Nói quá về sức gió"
+                  "Gọi bằng từ gọi người ('Chị') và tả bằng từ chỉ hoạt động của người"
                 ],
-                "answerIndex": 1,
+                "answerIndex": 3,
                 "explain": "Gọi gió là 'Chị' (từ gọi người) giúp câu văn sinh động bằng biện pháp nhân hóa."
+              }
+            },
+            {
+              "id": "tv4-b2",
+              "title": "Bài 2: Trạng ngữ trong câu & Văn miêu tả cây cối",
+              "objectives": [
+                "Nhận biết trạng ngữ chỉ thời gian, nơi chốn, nguyên nhân.",
+                "Nắm cấu tạo 3 phần bài văn tả cây cối."
+              ],
+              "coreKnowledge": [
+                "<strong>Trạng ngữ:</strong> Thành phần phụ nêu thời gian, nơi chốn, nguyên nhân, mục đích (thường đứng đầu câu, ngăn cách bằng dấu phẩy).",
+                "<strong>Tả cây cối:</strong> Mở bài (giới thiệu cây) $\\rightarrow$ Thân bài (tả bao quát, tả từng bộ phận) $\\rightarrow$ Kết bài (lợi ích và tình cảm)."
+              ],
+              "realLife": "Dùng trạng ngữ 'Mùa xuân về,' giúp câu văn tả cây cối rõ thời gian hơn.",
+              "simpleExplain": "Trạng ngữ trả lời câu hỏi Khi nào? Ở đâu? Vì sao? Để làm gì?",
+              "advancedAnalysis": "Có thể tả cây theo trình tự từng bộ phận hoặc theo sự phát triển từng mùa.",
+              "quickCheck": {
+                "question": "Bộ phận in đậm trong câu '<strong>Sáng sớm</strong>, giọt sương long lanh trên lá' là trạng ngữ chỉ gì?",
+                "options": [
+                  "Nơi chốn",
+                  "Nguyên nhân",
+                  "Thời gian",
+                  "Phương tiện"
+                ],
+                "answerIndex": 2,
+                "explain": "'Sáng sớm' trả lời câu hỏi 'Khi nào?' -> trạng ngữ chỉ thời gian."
+              }
+            },
+            {
+              "id": "tv4-b3",
+              "title": "Bài 3: Sử dụng Từ điển & Dấu ngoặc kép, Dấu gạch ngang",
+              "objectives": [
+                "Biết công dụng của dấu gạch ngang và dấu ngoặc kép."
+              ],
+              "coreKnowledge": [
+                "<strong>Dấu gạch ngang (-):</strong> Đánh dấu lời nói trực tiếp, liệt kê hoặc phần chú thích.",
+                "<strong>Dấu ngoặc kép (\"...\"):</strong> Dẫn lời nói trực tiếp hoặc tên tác phẩm."
+              ],
+              "realLife": "Tra từ điển Tiếng Việt để hiểu nghĩa đúng của từ mới.",
+              "simpleExplain": "Dấu gạch ngang dùng khi liệt kê các ý hoặc mở đầu lời thoại nhân vật.",
+              "advancedAnalysis": "Cần phân biệt dấu gạch ngang với dấu gạch nối.",
+              "quickCheck": {
+                "question": "Dấu câu nào dùng để đánh dấu các ý liệt kê thành từng dòng?",
+                "options": [
+                  "Dấu gạch ngang",
+                  "Dấu chấm hỏi",
+                  "Dấu chấm than",
+                  "Dấu ba chấm"
+                ],
+                "answerIndex": 0,
+                "explain": "Dấu gạch ngang dùng để đánh dấu các ý trong danh sách liệt kê."
               }
             }
           ]
@@ -358,6 +473,82 @@ window.APP_PACK = {
             "Loại các dòng có danh từ (cây cối) hoặc tính từ (xanh biếc)."
           ],
           "solution": "'bảo vệ, chăm sóc, lắng nghe' đều là động từ."
+        },
+        {
+          "id": "tv4-ex2",
+          "topicKey": "tu-loai-nhan-hoa-4",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "Dòng nào gồm toàn các DANH TỪ?",
+          "options": [
+            "chạy nhảy, ca hát, học tập",
+            "bàn ghế, dòng sông, học sinh",
+            "xanh tươi, rực rỡ, cao lớn",
+            "đang, đã, sẽ"
+          ],
+          "answer": 1,
+          "hints": [
+            "Chỉ người, vật, hiện tượng.",
+            "bàn ghế, dòng sông, học sinh."
+          ],
+          "solution": "Tất cả đều là danh từ chỉ người và sự vật."
+        },
+        {
+          "id": "tv4-ex3",
+          "topicKey": "tu-loai-nhan-hoa-4",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Dòng nào gồm toàn các TÍNH TỪ?",
+          "options": [
+            "quyển vở, cây bút",
+            "cô giáo, bạn bè",
+            "đọc sách, viết bài",
+            "hiền hậu, thông minh, rực rỡ"
+          ],
+          "answer": 3,
+          "hints": [
+            "Chỉ tính chất, màu sắc, phẩm chất.",
+            "hiền hậu, thông minh, rực rỡ."
+          ],
+          "solution": "'hiền hậu, thông minh, rực rỡ' đều là tính từ."
+        },
+        {
+          "id": "tv4-ex4",
+          "topicKey": "tu-loai-nhan-hoa-4",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Tên riêng nào viết ĐÚNG quy tắc viết hoa địa danh Việt Nam?",
+          "options": [
+            "Thành phố Hồ Chí Minh",
+            "thành phố hồ chí minh",
+            "Thành Phố hồ chí minh",
+            "Thành phố Hồ chí Minh"
+          ],
+          "answer": 0,
+          "hints": [
+            "Danh từ chung 'Thành phố' viết hoa chữ đầu, tên riêng 'Hồ Chí Minh' viết hoa cả 3 tiếng.",
+            "Thành phố Hồ Chí Minh."
+          ],
+          "solution": "Cách viết chuẩn là 'Thành phố Hồ Chí Minh'."
+        },
+        {
+          "id": "tv4-ex5",
+          "topicKey": "tu-loai-nhan-hoa-4",
+          "level": "Vận dụng",
+          "type": "Trắc nghiệm",
+          "question": "Trong câu 'Vì trời mưa to, đường đến trường bị ngập', bộ phận 'Vì trời mưa to' là trạng ngữ chỉ gì?",
+          "options": [
+            "Thời gian",
+            "Nguyên nhân",
+            "Nơi chốn",
+            "Mục đích"
+          ],
+          "answer": 1,
+          "hints": [
+            "Bắt đầu bằng từ 'Vì...'.",
+            "Trả lời câu hỏi 'Vì sao?'."
+          ],
+          "solution": "Cụm từ bắt đầu bằng 'Vì' là trạng ngữ chỉ nguyên nhân."
         }
       ],
       "exams": [
@@ -367,7 +558,11 @@ window.APP_PACK = {
           "mode": "15 phút",
           "durationMin": 15,
           "questions": [
-            "tv4-ex1"
+            "tv4-ex1",
+            "tv4-ex2",
+            "tv4-ex3",
+            "tv4-ex4",
+            "tv4-ex5"
           ]
         }
       ]
@@ -407,11 +602,60 @@ window.APP_PACK = {
                 "options": [
                   "was",
                   "are",
-                  "were",
-                  "is"
+                  "is",
+                  "were"
+                ],
+                "answerIndex": 3,
+                "explain": "Chủ ngữ 'you' ở thì quá khứ ('yesterday') đi với 'were'."
+              }
+            },
+            {
+              "id": "e4-b2",
+              "title": "Lesson 2: Days of the Week & Abilities (Can / Can't)",
+              "objectives": [
+                "Nói về thứ trong tuần và khả năng làm việc gì với 'can / can't'."
+              ],
+              "coreKnowledge": [
+                "<strong>Khả năng:</strong> <em>Can you swim?</em> $\\rightarrow$ <em>Yes, I can. / No, I can't.</em>",
+                "<strong>Thứ trong tuần:</strong> <em>on Monday, on Sunday</em>."
+              ],
+              "realLife": "Hỏi bạn bè có biết chơi cầu lông hay bơi lội không.",
+              "simpleExplain": "Sau 'can' và 'can't' luôn là động từ nguyên mẫu không 'to'!",
+              "advancedAnalysis": "Trước thứ trong tuần luôn dùng giới từ 'on'.",
+              "quickCheck": {
+                "question": "'Can she ______ the guitar?' – 'Yes, she can.'",
+                "options": [
+                  "plays",
+                  "playing",
+                  "play",
+                  "to play"
                 ],
                 "answerIndex": 2,
-                "explain": "Chủ ngữ 'you' ở thì quá khứ ('yesterday') đi với 'were'."
+                "explain": "Sau 'can' dùng động từ nguyên thể 'play'."
+              }
+            },
+            {
+              "id": "e4-b3",
+              "title": "Lesson 3: Jobs & Places of Work",
+              "objectives": [
+                "Hỏi nghề nghiệp và nơi làm việc: 'Where does a doctor work?'."
+              ],
+              "coreKnowledge": [
+                "<strong>Nghề nghiệp & nơi làm việc:</strong> <em>doctor – hospital, teacher – school, farmer – farm</em>."
+              ],
+              "realLife": "Giới thiệu nghề nghiệp của bố mẹ bằng Tiếng Anh.",
+              "simpleExplain": "Số ít ngôi 3 dùng 'does' trong câu hỏi và động từ thêm '-s' trong câu kể.",
+              "advancedAnalysis": "'a nurse works in a hospital'.",
+              "quickCheck": {
+                "question": "Where does a farmer work?",
+                "options": [
+                  "On a farm",
+                  "In a hospital",
+                  "At a school",
+                  "In a factory"
+                ],
+                "answerIndex": 0,
+                "explain": "Nông dân (farmer) làm việc trên nông trại (on a farm)."
               }
             }
           ]
@@ -451,15 +695,91 @@ window.APP_PACK = {
           "options": [
             "in",
             "on",
-            "under",
-            "at"
+            "at",
+            "under"
           ],
-          "answer": 3,
+          "answer": 2,
           "hints": [
             "Trước giờ giấc cụ thể dùng giới từ nào?",
             "at + giờ."
           ],
           "solution": "Trước giờ cụ thể (seven o'clock) dùng giới từ 'at'."
+        },
+        {
+          "id": "e4-ex2",
+          "topicKey": "english-4",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "'Where are you from?' – 'I'm from ______.'",
+          "options": [
+            "Vietnamese",
+            "Viet Nam",
+            "Japanese",
+            "English"
+          ],
+          "answer": 1,
+          "hints": [
+            "Sau 'from' là tên đất nước (không phải quốc tịch).",
+            "Viet Nam."
+          ],
+          "solution": "'I'm from Viet Nam.' (còn Vietnamese là quốc tịch)."
+        },
+        {
+          "id": "e4-ex3",
+          "topicKey": "english-4",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "'Can you play the piano?' – 'No, I ______.'",
+          "options": [
+            "can",
+            "am not",
+            "don't",
+            "can't"
+          ],
+          "answer": 3,
+          "hints": [
+            "Câu trả lời phủ định với 'Can'.",
+            "No, I can't."
+          ],
+          "solution": "Trả lời phủ định cho 'Can you...?' là 'No, I can't.'."
+        },
+        {
+          "id": "e4-ex4",
+          "topicKey": "english-4",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "We have English ______ Mondays and Fridays.",
+          "options": [
+            "on",
+            "at",
+            "in",
+            "to"
+          ],
+          "answer": 0,
+          "hints": [
+            "Trước thứ trong tuần dùng giới từ gì?",
+            "on."
+          ],
+          "solution": "Trước ngày/thứ trong tuần dùng giới từ 'on'."
+        },
+        {
+          "id": "e4-ex5",
+          "topicKey": "english-4",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "'Where ______ your brother yesterday morning?' – 'He was at home.'",
+          "options": [
+            "were",
+            "was",
+            "is",
+            "are"
+          ],
+          "answer": 1,
+          "hints": [
+            "'your brother' số ít và có 'yesterday'.",
+            "was."
+          ],
+          "solution": "'your brother' (ngôi 3 số ít) ở quá khứ dùng 'was'."
         }
       ],
       "exams": [
@@ -469,7 +789,11 @@ window.APP_PACK = {
           "mode": "15 phút",
           "durationMin": 15,
           "questions": [
-            "e4-ex1"
+            "e4-ex1",
+            "e4-ex2",
+            "e4-ex3",
+            "e4-ex4",
+            "e4-ex5"
           ]
         }
       ]
@@ -508,11 +832,60 @@ window.APP_PACK = {
                 "options": [
                   "$0^\\circ\\text{C}$",
                   "$50^\\circ\\text{C}$",
-                  "$100^\\circ\\text{C}$",
-                  "$37^\\circ\\text{C}$"
+                  "$37^\\circ\\text{C}$",
+                  "$100^\\circ\\text{C}$"
+                ],
+                "answerIndex": 3,
+                "explain": "Ở điều kiện bình thường, nước sôi ở $100^\\circ\\text{C}$ và đông đặc ở $0^\\circ\\text{C}$."
+              }
+            },
+            {
+              "id": "kh4-b2",
+              "title": "Bài 2: Âm thanh, Ánh sáng & Nhiệt độ",
+              "objectives": [
+                "Biết nguồn phát âm thanh, vật cho ánh sáng truyền qua và cách phòng tránh tiếng ồn."
+              ],
+              "coreKnowledge": [
+                "<strong>Âm thanh:</strong> Phát ra khi vật rung động; truyền qua chất rắn, lỏng, khí.",
+                "<strong>Ánh sáng:</strong> Truyền thẳng trong không khí; vật chắn sáng tạo ra bóng tối."
+              ],
+              "realLife": "Không nghe nhạc quá lớn và đóng cửa sổ giảm tiếng ồn khi học bài.",
+              "simpleExplain": "Mọi âm thanh đều sinh ra từ sự rung động (như dây đàn rung).",
+              "advancedAnalysis": "Vật màu tối hấp thụ nhiệt mạnh hơn vật màu sáng.",
+              "quickCheck": {
+                "question": "Khi gõ vào mặt trống, mặt trống phát ra âm thanh vì sao?",
+                "options": [
+                  "Vì mặt trống đứng yên",
+                  "Vì mặt trống lạnh đi",
+                  "Vì mặt trống rung động",
+                  "Vì mặt trống đổi màu"
                 ],
                 "answerIndex": 2,
-                "explain": "Ở điều kiện bình thường, nước sôi ở $100^\\circ\\text{C}$ và đông đặc ở $0^\\circ\\text{C}$."
+                "explain": "Vật phát ra âm thanh đều do sự rung động."
+              }
+            },
+            {
+              "id": "kh4-b3",
+              "title": "Bài 3: Chuỗi thức ăn trong tự nhiên",
+              "objectives": [
+                "Xác định được mối quan hệ thức ăn giữa thực vật và động vật."
+              ],
+              "coreKnowledge": [
+                "<strong>Chuỗi thức ăn:</strong> Bắt đầu từ thực vật (sinh vật sản xuất) $\\rightarrow$ động vật ăn thực vật $\\rightarrow$ động vật ăn thịt. VD: <em>Cỏ $\\rightarrow$ Thỏ $\\rightarrow$ Cáo</em>."
+              ],
+              "realLife": "Bảo vệ chim sâu và ếch đồng giúp tiêu diệt sâu bọ bảo vệ mùa màng.",
+              "simpleExplain": "Mũi tên trong chuỗi thức ăn chỉ chiều 'làm thức ăn cho con đứng sau'.",
+              "advancedAnalysis": "Mất đi một mắt xích sẽ ảnh hưởng đến toàn bộ chuỗi thức ăn.",
+              "quickCheck": {
+                "question": "Trong chuỗi thức ăn: Lúa → Chuột → Rắn → Đại bàng, sinh vật nào tự tạo ra chất dinh dưỡng nhờ ánh sáng mặt trời?",
+                "options": [
+                  "Lúa",
+                  "Chuột",
+                  "Rắn",
+                  "Đại bàng"
+                ],
+                "answerIndex": 0,
+                "explain": "Cây lúa (thực vật) quang hợp tạo chất hữu cơ là mắt xích đầu tiên."
               }
             }
           ]
@@ -553,17 +926,93 @@ window.APP_PACK = {
           "type": "Trắc nghiệm",
           "question": "Thành phần nào trong không khí rất cần thiết cho sự hô hấp của con người và động vật?",
           "options": [
-            "Khí ô-xi",
-            "Khí ni-tơ",
             "Khí các-bô-níc",
+            "Khí ni-tơ",
+            "Khí ô-xi",
             "Bụi mịn"
           ],
-          "answer": 0,
+          "answer": 2,
           "hints": [
             "Chiếm khoảng 21% thể tích không khí.",
             "Duy trì sự sống và sự cháy."
           ],
           "solution": "Khí ô-xi rất cần thiết cho hô hấp và sự cháy."
+        },
+        {
+          "id": "kh4-ex2",
+          "topicKey": "khoa-hoc-4",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "Nước ở thể RẮN gọi là gì và tạo thành ở nhiệt độ nào?",
+          "options": [
+            "Hơi nước, 100°C",
+            "Nước đá, 0°C",
+            "Nước mưa, 25°C",
+            "Sương mù, 50°C"
+          ],
+          "answer": 1,
+          "hints": [
+            "Đông đặc trong ngăn đá tủ lạnh.",
+            "Nước đá, 0°C."
+          ],
+          "solution": "Nước đông đặc thành nước đá (thể rắn) ở $0^\\circ\\text{C}$."
+        },
+        {
+          "id": "kh4-ex3",
+          "topicKey": "khoa-hoc-4",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Âm thanh KHÔNG thể truyền qua môi trường nào?",
+          "options": [
+            "Chất khí (không khí)",
+            "Chất lỏng (nước)",
+            "Chất rắn (gỗ, sắt)",
+            "Chân không (khoảng không vũ trụ)"
+          ],
+          "answer": 3,
+          "hints": [
+            "Âm thanh cần có các hạt vật chất để truyền rung động.",
+            "Chân không."
+          ],
+          "solution": "Âm thanh không truyền được qua chân không."
+        },
+        {
+          "id": "kh4-ex4",
+          "topicKey": "khoa-hoc-4",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Vật nào sau đây cho ánh sáng truyền qua gần như hoàn toàn?",
+          "options": [
+            "Tấm kính thủy tinh trong suốt",
+            "Quyển sách bìa cứng",
+            "Tấm gỗ dày",
+            "Bức tường gạch"
+          ],
+          "answer": 0,
+          "hints": [
+            "Nhìn xuyên qua được.",
+            "Tấm kính trong suốt."
+          ],
+          "solution": "Kính thủy tinh trong suốt cho ánh sáng truyền qua."
+        },
+        {
+          "id": "kh4-ex5",
+          "topicKey": "khoa-hoc-4",
+          "level": "Vận dụng",
+          "type": "Trắc nghiệm",
+          "question": "Trong chuỗi thức ăn 'Cỏ → Châu chấu → Ếch → Rắn', mắt xích nào ăn trực tiếp thực vật?",
+          "options": [
+            "Cỏ",
+            "Châu chấu",
+            "Ếch",
+            "Rắn"
+          ],
+          "answer": 1,
+          "hints": [
+            "Đứng ngay sau Cỏ.",
+            "Châu chấu."
+          ],
+          "solution": "Châu chấu ăn cỏ (thực vật)."
         }
       ],
       "exams": [
@@ -573,7 +1022,11 @@ window.APP_PACK = {
           "mode": "15 phút",
           "durationMin": 15,
           "questions": [
-            "kh4-ex1"
+            "kh4-ex1",
+            "kh4-ex2",
+            "kh4-ex3",
+            "kh4-ex4",
+            "kh4-ex5"
           ]
         }
       ]
@@ -611,12 +1064,38 @@ window.APP_PACK = {
                 "question": "Vua Lý Thái Tổ dời đô từ Hoa Lư ra Thăng Long vào năm nào?",
                 "options": [
                   "Năm 938",
-                  "Năm 1010",
+                  "Năm 1428",
                   "Năm 1288",
-                  "Năm 1428"
+                  "Năm 1010"
                 ],
-                "answerIndex": 1,
+                "answerIndex": 3,
                 "explain": "Năm 1010, Lý Thái Tổ dời đô ra Đại La và đặt tên là Thăng Long."
+              }
+            },
+            {
+              "id": "ld4-b2",
+              "title": "Bài 2: Các vùng miền Việt Nam (Bắc Bộ, Trung Bộ, Tây Nguyên, Nam Bộ)",
+              "objectives": [
+                "Nêu được nét đặc trưng thiên nhiên và con người các vùng miền."
+              ],
+              "coreKnowledge": [
+                "<strong>Đồng bằng Bắc Bộ:</strong> Đắp đê sông Hồng, văn hóa quan họ.",
+                "<strong>Tây Nguyên:</strong> Đất đỏ badan, trồng cà phê, cồng chiêng.",
+                "<strong>Nam Bộ:</strong> Hệ thống sông Cửu Long, chợ nổi trên sông."
+              ],
+              "realLife": "Tìm hiểu đặc sản và lễ hội truyền thống từng vùng trên đất nước.",
+              "simpleExplain": "Mỗi vùng miền Việt Nam đều có thiên nhiên và nét văn hóa đặc sắc riêng.",
+              "advancedAnalysis": "Dãy Hoàng Liên Sơn ở Bắc Bộ có đỉnh Phan-xi-păng cao nhất nước ta.",
+              "quickCheck": {
+                "question": "Lễ hội Cồng chiêng và đất đỏ badan trồng cà phê là đặc trưng của vùng nào?",
+                "options": [
+                  "Đồng bằng Bắc Bộ",
+                  "Duyên hải miền Trung",
+                  "Tây Nguyên",
+                  "Đồng bằng sông Cửu Long"
+                ],
+                "answerIndex": 2,
+                "explain": "Tây Nguyên nổi tiếng với Không gian văn hóa Cồng chiêng và cây công nghiệp trên đất badan."
               }
             }
           ]
@@ -646,17 +1125,93 @@ window.APP_PACK = {
           "type": "Trắc nghiệm",
           "question": "Vùng nào ở nước ta nổi tiếng với nghề trồng cây công nghiệp lâu năm (cà phê, cao su, hồ tiêu) trên đất đỏ badan?",
           "options": [
-            "Đồng bằng sông Hồng",
             "Tây Nguyên",
+            "Đồng bằng sông Hồng",
             "Duyên hải miền Trung",
             "Trung du Bắc Bộ"
           ],
-          "answer": 1,
+          "answer": 0,
           "hints": [
             "Vùng cao nguyên rộng lớn có đất đỏ badan màu mỡ.",
             "Nổi tiếng với lễ hội Cồng chiêng và cà phê."
           ],
           "solution": "Tây Nguyên có đất đỏ badan rất thích hợp trồng cà phê, hồ tiêu, cao su."
+        },
+        {
+          "id": "ld4-ex2",
+          "topicKey": "su-dia-4",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "Ai là người ban 'Chiếu dời đô' đưa kinh đô từ Hoa Lư ra Thăng Long năm 1010?",
+          "options": [
+            "Đinh Bộ Lĩnh",
+            "Trần Hưng Đạo",
+            "Lý Thái Tổ (Lý Công Uẩn)",
+            "Ngô Quyền"
+          ],
+          "answer": 2,
+          "hints": [
+            "Vị vua mở đầu triều Lý.",
+            "Lý Thái Tổ."
+          ],
+          "solution": "Vua Lý Thái Tổ ban Chiếu dời đô năm 1010."
+        },
+        {
+          "id": "ld4-ex3",
+          "topicKey": "su-dia-4",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Đỉnh núi Phan-xi-păng cao nhất Việt Nam nằm trên dãy núi nào?",
+          "options": [
+            "Trường Sơn",
+            "Hoàng Liên Sơn",
+            "Bạch Mã",
+            "Tam Đảo"
+          ],
+          "answer": 1,
+          "hints": [
+            "Ở vùng Tây Bắc.",
+            "Hoàng Liên Sơn."
+          ],
+          "solution": "Đỉnh Phan-xi-păng nằm trên dãy Hoàng Liên Sơn."
+        },
+        {
+          "id": "ld4-ex4",
+          "topicKey": "su-dia-4",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Hội nghị Diên Hồng thể hiện tinh thần đoàn kết quyết tâm chống giặc nào thời Trần?",
+          "options": [
+            "Giặc Tống",
+            "Giặc Thanh",
+            "Giặc Minh",
+            "Giặc Mông – Nguyên"
+          ],
+          "answer": 3,
+          "hints": [
+            "Vua Trần mời các bô lão về họp bàn đánh giặc.",
+            "Mông – Nguyên."
+          ],
+          "solution": "Hội nghị Diên Hồng diễn ra trước cuộc kháng chiến chống quân Mông – Nguyên lần 2."
+        },
+        {
+          "id": "ld4-ex5",
+          "topicKey": "su-dia-4",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "Vùng nào ở nước ta nổi tiếng với chợ nổi trên sông và hệ thống kênh rạch chằng chịt?",
+          "options": [
+            "Đồng bằng sông Cửu Long (Nam Bộ)",
+            "Tây Nguyên",
+            "Trung du Bắc Bộ",
+            "Đông Bắc"
+          ],
+          "answer": 0,
+          "hints": [
+            "Miền Tây Nam Bộ.",
+            "Đồng bằng sông Cửu Long."
+          ],
+          "solution": "Chợ nổi (Cái Răng, Phong Điền...) là nét văn hóa đặc trưng của Đồng bằng sông Cửu Long."
         }
       ],
       "exams": [
@@ -666,7 +1221,11 @@ window.APP_PACK = {
           "mode": "15 phút",
           "durationMin": 15,
           "questions": [
-            "ld4-ex1"
+            "ld4-ex1",
+            "ld4-ex2",
+            "ld4-ex3",
+            "ld4-ex4",
+            "ld4-ex5"
           ]
         }
       ]
@@ -704,12 +1263,36 @@ window.APP_PACK = {
                 "question": "Hành động nào thể hiện ý thức bảo vệ của công?",
                 "options": [
                   "Khắc tên lên bàn học mới",
-                  "Hái hoa trong công viên mang về",
                   "Tắt quạt, tắt đèn khi lớp học ra về và không vẽ lên tường",
+                  "Hái hoa trong công viên mang về",
                   "Vứt rác xuống hồ nước"
                 ],
-                "answerIndex": 2,
+                "answerIndex": 1,
                 "explain": "Giữ gìn bàn ghế, tường lớp và tiết kiệm điện nước là bảo vệ của công."
+              }
+            },
+            {
+              "id": "dd4-b2",
+              "title": "Bài 2: Thiết lập và duy trì tình bạn đẹp",
+              "objectives": [
+                "Biết cách lắng nghe, tôn trọng và giữ gìn tình bạn."
+              ],
+              "coreKnowledge": [
+                "<strong>Tình bạn đẹp:</strong> Chân thành, tôn trọng lẫn nhau, cùng tiến bộ trong học tập."
+              ],
+              "realLife": "Lắng nghe khi bạn chia sẻ và không nói xấu sau lưng bạn.",
+              "simpleExplain": "Biết lắng nghe và giúp đỡ thật lòng sẽ có nhiều bạn tốt.",
+              "advancedAnalysis": "Biết góp ý xây dựng giúp bạn tiến bộ mới là bạn tốt thực sự.",
+              "quickCheck": {
+                "question": "Yếu tố nào giúp tình bạn bền vững nhất?",
+                "options": [
+                  "Bao che mọi lỗi lầm cho nhau",
+                  "Thường xuyên cãi cọ",
+                  "Chỉ chơi với bạn giàu có",
+                  "Chân thành, tôn trọng và cùng nhau tiến bộ"
+                ],
+                "answerIndex": 3,
+                "explain": "Sự chân thành, tôn trọng và cùng tiến bộ giúp tình bạn bền lâu."
               }
             }
           ]
@@ -751,16 +1334,92 @@ window.APP_PACK = {
           "question": "Khi thấy bạn trong lớp bị ốm phải nghỉ học nhiều ngày, em nên làm gì?",
           "options": [
             "Mặc kệ vì không phải việc của mình",
-            "Hỏi thăm và chép bài giúp bạn để bạn theo kịp lớp",
             "Trêu chọc bạn",
+            "Hỏi thăm và chép bài giúp bạn để bạn theo kịp lớp",
             "Giấu vở không cho bạn mượn"
           ],
-          "answer": 1,
+          "answer": 2,
           "hints": [
             "Thể hiện sự cảm thông và tình bạn đẹp.",
             "Giúp đỡ bạn khi khó khăn."
           ],
           "solution": "Hỏi thăm và hỗ trợ bài vở giúp bạn thể hiện sự cảm thông, sẻ chia."
+        },
+        {
+          "id": "dd4-ex2",
+          "topicKey": "dao-duc-4",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "Hành động nào thể hiện lòng biết ơn người lao động?",
+          "options": [
+            "Ăn hết phần cơm, không lãng phí thức ăn và đồ dùng",
+            "Chê bai nghề lao công",
+            "Xả rác bừa bãi cho người khác dọn",
+            "Giẫm lên bàn ghế"
+          ],
+          "answer": 0,
+          "hints": [
+            "Trân trọng thành quả lao động.",
+            "Không lãng phí thức ăn."
+          ],
+          "solution": "Không lãng phí đồ ăn, đồ dùng là trân trọng công sức người lao động."
+        },
+        {
+          "id": "dd4-ex3",
+          "topicKey": "dao-duc-4",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Khi muốn mượn bút của bạn, em cần làm gì?",
+          "options": [
+            "Tự ý lấy trong hộp bút của bạn",
+            "Dùng xong vứt đi",
+            "Hỏi mượn lịch sự và trả lại đúng hẹn, giữ gìn cẩn thận",
+            "Đòi bạn phải cho luôn"
+          ],
+          "answer": 2,
+          "hints": [
+            "Tôn trọng tài sản của người khác.",
+            "Hỏi mượn lịch sự."
+          ],
+          "solution": "Hỏi mượn lịch sự và giữ gìn là tôn trọng tài sản của bạn."
+        },
+        {
+          "id": "dd4-ex4",
+          "topicKey": "dao-duc-4",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Tài sản nào sau đây là CỦA CÔNG cần được mọi người giữ gìn?",
+          "options": [
+            "Cặp sách của em",
+            "Bàn ghế lớp học, cây xanh công viên và sách thư viện trường",
+            "Áo đồng phục của em",
+            "Chiếc xe đạp riêng"
+          ],
+          "answer": 1,
+          "hints": [
+            "Tài sản chung phục vụ nhiều người.",
+            "Bàn ghế lớp học, công viên, thư viện."
+          ],
+          "solution": "Bàn ghế lớp, công viên, thư viện là tài sản công cộng."
+        },
+        {
+          "id": "dd4-ex5",
+          "topicKey": "dao-duc-4",
+          "level": "Vận dụng",
+          "type": "Trắc nghiệm",
+          "question": "Nếu thấy bạn có hoàn cảnh khó khăn bị bạn khác trêu chọc, em nên làm gì?",
+          "options": [
+            "Cười theo cho vui",
+            "Tránh chơi với bạn đó",
+            "Làm ngơ",
+            "Đứng ra bênh vực bạn, an ủi bạn và báo thầy cô nếu cần"
+          ],
+          "answer": 3,
+          "hints": [
+            "Cảm thông và bảo vệ bạn.",
+            "Bênh vực và an ủi bạn."
+          ],
+          "solution": "Cảm thông, bênh vực và giúp đỡ bạn thể hiện lòng nhân ái."
         }
       ],
       "exams": [
@@ -770,7 +1429,11 @@ window.APP_PACK = {
           "mode": "15 phút",
           "durationMin": 15,
           "questions": [
-            "dd4-ex1"
+            "dd4-ex1",
+            "dd4-ex2",
+            "dd4-ex3",
+            "dd4-ex4",
+            "dd4-ex5"
           ]
         }
       ]
@@ -807,13 +1470,38 @@ window.APP_PACK = {
               "quickCheck": {
                 "question": "Mục nào dưới đây là PHẦN MỀM máy tính?",
                 "options": [
-                  "Chuột không dây",
-                  "Bàn phím cơ",
                   "Phần mềm Scratch",
+                  "Bàn phím cơ",
+                  "Chuột không dây",
                   "Màn hình máy tính"
                 ],
-                "answerIndex": 2,
+                "answerIndex": 0,
                 "explain": "Scratch là chương trình lập trình (phần mềm), còn lại là phần cứng."
+              }
+            },
+            {
+              "id": "tc4-b2",
+              "title": "Bài 2: Trồng hoa trong chậu & Lắp ghép mô hình kĩ thuật",
+              "objectives": [
+                "Biết chuẩn bị giá thể trồng cây trong chậu và đọc bản vẽ lắp ghép đơn giản."
+              ],
+              "coreKnowledge": [
+                "<strong>Trồng cây trong chậu:</strong> Chậu có lỗ thoát nước, đặt sỏi/gạch vỡ lót đáy trước khi cho đất.",
+                "<strong>Lắp ghép kĩ thuật:</strong> Đọc tên chi tiết, số lượng rồi lắp theo đúng thứ tự."
+              ],
+              "realLife": "Tự tay trồng một chậu hoa mười giờ trang trí ban công.",
+              "simpleExplain": "Lót đáy chậu giúp nước thoát tốt mà đất không bị trôi ra ngoài.",
+              "advancedAnalysis": "Vặn ốc vít vừa chặt để các thanh mô hình không bị cong vênh.",
+              "quickCheck": {
+                "question": "Để điều khiển nhân vật di chuyển 10 bước trong Scratch, ta dùng nhóm lệnh nào?",
+                "options": [
+                  "Âm thanh (Sound)",
+                  "Chuyển động (Motion)",
+                  "Hiển thị (Looks)",
+                  "Cảm biến (Sensing)"
+                ],
+                "answerIndex": 1,
+                "explain": "Nhóm lệnh Chuyển động (Motion) điều khiển vị trí và hướng đi của nhân vật."
               }
             }
           ]
@@ -855,16 +1543,92 @@ window.APP_PACK = {
           "question": "Khi trồng hoa, cây cảnh trong chậu, việc đặt lỗ thoát nước dưới đáy chậu có tác dụng gì?",
           "options": [
             "Để đất rơi hết ra ngoài",
-            "Giúp thoát nước thừa, tránh làm úng thối rễ cây",
+            "Để sâu bọ chui vào",
             "Để trang trí cho đẹp",
-            "Để sâu bọ chui vào"
+            "Giúp thoát nước thừa, tránh làm úng thối rễ cây"
           ],
-          "answer": 1,
+          "answer": 3,
           "hints": [
             "Nếu nước đọng quá nhiều trong chậu, rễ cây sẽ bị ngạt.",
             "Lỗ thoát nước giúp thoát nước thừa."
           ],
           "solution": "Lỗ thoát nước giúp thoát nước thừa khi tưới hoặc trời mưa, tránh úng rễ."
+        },
+        {
+          "id": "tc4-ex2",
+          "topicKey": "tin-cong-nghe-4",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "Thiết bị nào sau đây là PHẦN CỨNG của máy tính?",
+          "options": [
+            "Microsoft Word",
+            "Trình duyệt Google Chrome",
+            "Chuột máy tính và Bàn phím",
+            "Phần mềm Scratch"
+          ],
+          "answer": 2,
+          "hints": [
+            "Thiết bị vật lí cầm nắm được.",
+            "Chuột và Bàn phím."
+          ],
+          "solution": "Chuột và bàn phím là phần cứng máy tính."
+        },
+        {
+          "id": "tc4-ex3",
+          "topicKey": "tin-cong-nghe-4",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Trong phần mềm Scratch, nhóm lệnh nào dùng để điều khiển nhân vật di chuyển hoặc xoay?",
+          "options": [
+            "Chuyển động (Motion)",
+            "Sự kiện (Events)",
+            "Âm thanh (Sound)",
+            "Điều khiển (Control)"
+          ],
+          "answer": 0,
+          "hints": [
+            "Motion nghĩa là Chuyển động.",
+            "Chuyển động (Motion)."
+          ],
+          "solution": "Nhóm lệnh Chuyển động (Motion) dùng để di chuyển, xoay nhân vật."
+        },
+        {
+          "id": "tc4-ex4",
+          "topicKey": "tin-cong-nghe-4",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Vì sao khi tạo bài trình chiếu không nên gõ quá nhiều chữ lên một trang chiếu?",
+          "options": [
+            "Vì máy tính không lưu được",
+            "Vì không chèn được màu nền",
+            "Vì làm người xem khó đọc và mất tập trung; nên viết ý chính ngắn gọn",
+            "Vì không lưu được tệp"
+          ],
+          "answer": 2,
+          "hints": [
+            "Trang chiếu cần ngắn gọn, dễ nhìn.",
+            "Viết ý chính ngắn gọn."
+          ],
+          "solution": "Trang chiếu nên trình bày ý chính ngắn gọn, rõ ràng kèm hình ảnh minh họa."
+        },
+        {
+          "id": "tc4-ex5",
+          "topicKey": "tin-cong-nghe-4",
+          "level": "Vận dụng",
+          "type": "Trắc nghiệm",
+          "question": "Khi lắp ghép mô hình kĩ thuật bằng bộ lắp ghép, bước đầu tiên cần làm là gì?",
+          "options": [
+            "Vặn chặt hết các ốc ngay",
+            "Đọc hướng dẫn, chọn đúng tên và số lượng các chi tiết cần dùng",
+            "Vứt bỏ bản vẽ",
+            "Lắp bừa không cần thứ tự"
+          ],
+          "answer": 1,
+          "hints": [
+            "Chuẩn bị chi tiết trước khi lắp.",
+            "Chọn đúng chi tiết theo hướng dẫn."
+          ],
+          "solution": "Cần đọc hướng dẫn và chọn đúng chi tiết trước khi lắp ghép."
         }
       ],
       "exams": [
@@ -874,7 +1638,11 @@ window.APP_PACK = {
           "mode": "15 phút",
           "durationMin": 15,
           "questions": [
-            "tc4-ex1"
+            "tc4-ex1",
+            "tc4-ex2",
+            "tc4-ex3",
+            "tc4-ex4",
+            "tc4-ex5"
           ]
         }
       ]

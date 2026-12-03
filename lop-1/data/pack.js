@@ -16,97 +16,205 @@ window.APP_PACK = {
       "curriculum": [
         {
           "id": "t1-c1",
-          "week": "Tuần 1 – 18",
-          "title": "Chương 1: Các số đến 10 & Cộng trừ trong phạm vi 10",
+          "week": "Tập 1 • Chủ đề 1",
+          "title": "Chủ đề 1: Các số từ 0 đến 10",
           "topicKey": "so-pham-vi-10",
-          "description": "Đếm, đọc, viết, so sánh các số từ 0 đến 10; tách – gộp số và phép cộng, phép trừ trong phạm vi 10.",
+          "description": "Bài 1–6 SGK Toán 1 KNTT: Các số 0–10, nhiều hơn/ít hơn/bằng nhau, so sánh số, mấy và mấy.",
           "lessons": [
             {
               "id": "t1-b1",
-              "title": "Bài 1: Các số 0 – 10 & So sánh lớn hơn, bé hơn, bằng nhau",
+              "title": "Bài 1 & 2: Các số 0, 1, 2, 3, 4, 5 và 6, 7, 8, 9, 10",
               "objectives": [
-                "Đếm, đọc, viết được các số từ 0 đến 10.",
-                "Sử dụng đúng các dấu $>$, $<$, $=$ để so sánh hai số."
+                "Đếm, đọc, viết đúng các số từ 0 đến 10.",
+                "Nhận biết số 0 biểu thị không có đồ vật nào."
               ],
               "coreKnowledge": [
-                "<strong>Dãy số tăng dần:</strong> $0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10$.",
-                "<strong>Dấu so sánh:</strong> Dấu $>$ (lớn hơn), dấu $<$ (bé hơn), dấu $=$ (bằng nhau). Đầu nhọn luôn hướng về số bé hơn."
+                "<strong>Dãy số đếm:</strong> $0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10$.",
+                "<strong>Số 0:</strong> Khi trong đĩa không còn quả nào, ta viết số $0$."
               ],
-              "realLife": "Đếm số ngón tay, số quyển vở trong cặp hoặc so sánh xem bạn nào có nhiều viên bi hơn.",
-              "simpleExplain": "Cứ nhớ miệng cá sấu dấu $>$ hoặc $<$ luôn mở rộng về phía số LỚN HƠN!",
-              "advancedAnalysis": "Số liền sau hơn số liền trước 1 đơn vị; số 0 là số bé nhất trong các số từ 0 đến 10.",
+              "realLife": "Đếm số ngón tay trên hai bàn tay ($10$ ngón) hoặc số quyển vở trong cặp.",
+              "simpleExplain": "Mỗi khi đếm thêm 1 đồ vật, số sẽ tăng lên 1 đơn vị.",
+              "advancedAnalysis": "Số liền sau của một số lớn hơn số đó 1 đơn vị.",
               "quickCheck": {
-                "question": "Dấu thích hợp điền vào ô trống $7 \\; \\square \\; 9$ là:",
+                "question": "Số đứng ngay sau số 7 là số nào?",
                 "options": [
-                  "$>$",
-                  "$<$",
-                  "$=$",
-                  "$+$"
+                  "6",
+                  "8",
+                  "9",
+                  "5"
                 ],
                 "answerIndex": 1,
-                "explain": "Vì $7$ bé hơn $9$ nên ta điền dấu $<$ ($7 < 9$)."
+                "explain": "Đếm $6, 7, 8$, nên số đứng ngay sau số 7 là 8."
               }
             },
             {
               "id": "t1-b2",
-              "title": "Bài 2: Phép cộng, Phép trừ trong phạm vi 10",
+              "title": "Bài 3 & 4: Nhiều hơn, ít hơn, bằng nhau & So sánh số",
               "objectives": [
-                "Thực hiện đúng phép cộng (gộp lại) và phép trừ (bớt đi) trong phạm vi 10.",
-                "Nêu được phép tính phù hợp với tranh minh họa."
+                "So sánh số lượng hai nhóm đồ vật.",
+                "Dùng đúng dấu $>$, $<$, $=$."
               ],
               "coreKnowledge": [
-                "<strong>Phép cộng ($+$):</strong> Gộp hai nhóm đồ vật lại. Ví dụ: $4 + 3 = 7$.",
-                "<strong>Phép trừ ($-$):</strong> Bớt đi một số đồ vật. Ví dụ: $9 - 4 = 5$.",
-                "<strong>Tính chất:</strong> $a + 0 = a$; $a - 0 = a$; $a - a = 0$."
+                "<strong>Dấu so sánh:</strong> $>$ (lớn hơn), $<$ (bé hơn), $=$ (bằng nhau).",
+                "<strong>Quy tắc:</strong> Đầu nhọn luôn chỉ vào số bé hơn."
               ],
-              "realLife": "Có 5 quả táo, mẹ cho thêm 3 quả táo nữa thì có tất cả $5 + 3 = 8$ quả táo.",
-              "simpleExplain": "Thêm vào thì làm phép CỘNG ($+$), bớt đi hoặc cho bạn thì làm phép TRỪ ($-$).",
-              "advancedAnalysis": "Từ một phép cộng $4 + 5 = 9$, ta viết ngay được hai phép trừ: $9 - 4 = 5$ và $9 - 5 = 4$.",
+              "realLife": "So sánh xem tổ 1 hay tổ 2 có nhiều bạn hơn.",
+              "simpleExplain": "Miệng cá sấu dấu $>$ hoặc $<$ luôn mở về phía số lớn hơn.",
+              "advancedAnalysis": "Trong các số từ 0 đến 10, số bé nhất là 0, số lớn nhất là 10.",
               "quickCheck": {
-                "question": "Lan có 8 cái kẹo, Lan ăn mất 3 cái. Lan còn lại mấy cái kẹo?",
+                "question": "Dấu thích hợp điền vào ô trống $7 \\; \\square \\; 9$ là:",
                 "options": [
-                  "11 cái",
-                  "6 cái",
-                  "5 cái",
-                  "4 cái"
+                  "$>$",
+                  "$+$",
+                  "$=$",
+                  "$<$"
+                ],
+                "answerIndex": 3,
+                "explain": "$7$ bé hơn $9$ nên điền dấu $<$."
+              }
+            },
+            {
+              "id": "t1-b3",
+              "title": "Bài 5: Mấy và mấy (Tách – Gộp số)",
+              "objectives": [
+                "Biết tách một số thành hai phần và gộp hai số thành một số mới."
+              ],
+              "coreKnowledge": [
+                "<strong>Tách – Gộp:</strong> $5$ gồm $2$ và $3$; $10$ gồm $6$ và $4$ (hoặc $7$ và $3$, $5$ và $5$...)."
+              ],
+              "realLife": "Có 6 cái bánh chia vào 2 đĩa: 1 đĩa 4 cái, 1 đĩa 2 cái.",
+              "simpleExplain": "Biết tách – gộp số giúp làm phép cộng và phép trừ cực nhanh!",
+              "advancedAnalysis": "Một số càng lớn thì càng có nhiều cách tách thành hai số khác nhau.",
+              "quickCheck": {
+                "question": "Số $8$ gồm $5$ và mấy?",
+                "options": [
+                  "2",
+                  "4",
+                  "3",
+                  "5"
                 ],
                 "answerIndex": 2,
-                "explain": "Ăn bớt đi nên làm phép trừ: $8 - 3 = 5$ (cái kẹo)."
+                "explain": "Vì $5 + 3 = 8$ nên $8$ gồm $5$ và $3$."
               }
             }
           ]
         },
         {
           "id": "t1-c2",
-          "week": "Tuần 19 – 35",
-          "title": "Chương 2: Các số đến 100, Hình học & Thời gian",
-          "topicKey": "so-pham-vi-100",
-          "description": "Số có hai chữ số (chục, đơn vị), cộng trừ không nhớ trong phạm vi 100 và nhận biết hình phẳng, đồng hồ.",
+          "week": "Tập 1 • Chủ đề 2 – 4",
+          "title": "Chủ đề 2–4: Hình phẳng, Phép cộng trừ phạm vi 10 & Hình khối",
+          "topicKey": "so-pham-vi-10",
+          "description": "Hình vuông, tròn, tam giác, chữ nhật; phép cộng trừ phạm vi 10; khối lập phương, khối hộp chữ nhật.",
           "lessons": [
             {
-              "id": "t1-b3",
-              "title": "Bài 3: Chục, Đơn vị & Cộng trừ trong phạm vi 100",
+              "id": "t1-b4",
+              "title": "Bài 7 & 14: Hình phẳng & Khối lập phương, Khối hộp chữ nhật",
               "objectives": [
-                "Nhận biết cấu tạo số có hai chữ số gồm hàng chục và hàng đơn vị.",
-                "Đặt tính và tính đúng phép cộng, trừ không nhớ trong phạm vi 100."
+                "Nhận biết 4 hình phẳng cơ bản và 2 hình khối (lập phương, hộp chữ nhật)."
               ],
               "coreKnowledge": [
-                "<strong>Cấu tạo số:</strong> Số $35$ gồm $3$ chục và $5$ đơn vị ($35 = 30 + 5$).",
-                "<strong>Đặt tính:</strong> Viết hàng đơn vị thẳng hàng đơn vị, hàng chục thẳng hàng chục, tính từ phải sang trái."
+                "<strong>Hình phẳng:</strong> Hình vuông (4 cạnh bằng nhau), hình tròn, hình tam giác (3 cạnh), hình chữ nhật.",
+                "<strong>Hình khối:</strong> Khối lập phương (như con xúc xắc 6 mặt vuông), khối hộp chữ nhật (như hộp sữa, bao diêm)."
               ],
-              "realLife": "Đọc số nhà, số trang sách (trang 42) hoặc đếm tiền tiết kiệm theo bó 10 tờ.",
-              "simpleExplain": "1 chục bằng 10 đơn vị. Khi cộng hai số có 2 chữ số, cộng hàng đơn vị trước rồi mới cộng hàng chục.",
-              "advancedAnalysis": "Số lớn nhất có hai chữ số là 99, số bé nhất có hai chữ số là 10.",
+              "realLife": "Mặt đồng hồ hình tròn, quyển sách hình chữ nhật, khối rubik là khối lập phương.",
+              "simpleExplain": "Hình phẳng nằm bẹt trên trang giấy, còn hình khối cầm nắm được như hộp quà!",
+              "advancedAnalysis": "Khối lập phương có cả 6 mặt đều là hình vuông bằng nhau.",
               "quickCheck": {
-                "question": "Số gồm 6 chục và 4 đơn vị là số nào?",
+                "question": "Viên xúc xắc (rubik) có dạng hình khối nào?",
                 "options": [
-                  "46",
-                  "60",
-                  "64",
-                  "40"
+                  "Khối lập phương",
+                  "Hình tròn",
+                  "Hình tam giác",
+                  "Hình chữ nhật"
+                ],
+                "answerIndex": 0,
+                "explain": "Viên xúc xắc có 6 mặt vuông bằng nhau là khối lập phương."
+              }
+            },
+            {
+              "id": "t1-b5",
+              "title": "Bài 10 – 12: Phép cộng, Phép trừ trong phạm vi 10",
+              "objectives": [
+                "Thực hiện đúng bảng cộng, bảng trừ trong phạm vi 10."
+              ],
+              "coreKnowledge": [
+                "<strong>Phép cộng ($+$):</strong> Gộp lại.",
+                "<strong>Phép trừ ($-$):</strong> Bớt đi.",
+                "<strong>Quan hệ:</strong> $4 + 5 = 9 \\Rightarrow 9 - 4 = 5$ và $9 - 5 = 4$."
+              ],
+              "realLife": "Có 8 quả cam, ăn 3 quả còn $8 - 3 = 5$ quả.",
+              "simpleExplain": "Thêm vào thì cộng, bớt đi thì trừ.",
+              "advancedAnalysis": "Mọi số cộng hoặc trừ đi $0$ đều bằng chính số đó.",
+              "quickCheck": {
+                "question": "Lan có 8 cái kẹo, Lan ăn 3 cái. Lan còn lại mấy cái kẹo?",
+                "options": [
+                  "11",
+                  "6",
+                  "5",
+                  "4"
                 ],
                 "answerIndex": 2,
-                "explain": "6 chục (60) và 4 đơn vị ghép lại thành số 64."
+                "explain": "$8 - 3 = 5$ (cái kẹo)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "t1-c3",
+          "week": "Tập 2 • Chủ đề 6 – 9",
+          "title": "Chủ đề 6–9: Các số đến 100, Cộng trừ không nhớ, Đo độ dài & Thời gian",
+          "topicKey": "so-pham-vi-100",
+          "description": "Số có hai chữ số, cộng trừ không nhớ phạm vi 100, đo độ dài cm, xem giờ đúng và các ngày trong tuần.",
+          "lessons": [
+            {
+              "id": "t1-b6",
+              "title": "Chủ đề 6 & 7: Chục, Đơn vị & Cộng trừ trong phạm vi 100",
+              "objectives": [
+                "Đọc viết số có hai chữ số; đặt tính cộng trừ không nhớ trong phạm vi 100."
+              ],
+              "coreKnowledge": [
+                "<strong>Cấu tạo số:</strong> $35$ gồm $3$ chục và $5$ đơn vị ($35 = 30 + 5$).",
+                "<strong>Đặt tính:</strong> Hàng đơn vị thẳng hàng đơn vị, hàng chục thẳng hàng chục, tính từ phải sang trái."
+              ],
+              "realLife": "Đọc số trang sách, tính tổng tiền hai món đồ nhỏ.",
+              "simpleExplain": "Tính hàng đơn vị trước, hàng chục sau!",
+              "advancedAnalysis": "Số bé nhất có hai chữ số là $10$, số lớn nhất có hai chữ số là $99$.",
+              "quickCheck": {
+                "question": "Số gồm 6 chục và 4 đơn vị là:",
+                "options": [
+                  "46",
+                  "64",
+                  "60",
+                  "40"
+                ],
+                "answerIndex": 1,
+                "explain": "6 chục và 4 đơn vị viết là 64."
+              }
+            },
+            {
+              "id": "t1-b7",
+              "title": "Chủ đề 8: Đo độ dài (cm), Xem giờ đúng & Ngày trong tuần",
+              "objectives": [
+                "Biết đo độ dài bằng thước có vạch xăng-ti-mét (cm).",
+                "Xem được giờ đúng trên đồng hồ và nhớ 7 ngày trong tuần."
+              ],
+              "coreKnowledge": [
+                "<strong>Đo độ dài (cm):</strong> Đặt vạch số 0 trùng với một đầu của vật.",
+                "<strong>Xem giờ đúng:</strong> Kim dài chỉ số 12, kim ngắn chỉ số nào thì là bấy nhiêu giờ đúng."
+              ],
+              "realLife": "Đo chiều dài chiếc bút chì là $15\\text{ cm}$; 7 giờ sáng em đi học.",
+              "simpleExplain": "Khi kim dài chỉ đúng số 12, kim ngắn chỉ số 8 thì đồng hồ chỉ 8 giờ đúng!",
+              "advancedAnalysis": "Một tuần có 7 ngày từ Thứ Hai đến Chủ Nhật.",
+              "quickCheck": {
+                "question": "Khi kim dài chỉ số 12, kim ngắn chỉ số 9 thì đồng hồ chỉ mấy giờ?",
+                "options": [
+                  "12 giờ",
+                  "6 giờ",
+                  "3 giờ",
+                  "9 giờ"
+                ],
+                "answerIndex": 3,
+                "explain": "Kim ngắn chỉ số 9, kim dài chỉ số 12 là 9 giờ đúng."
               }
             }
           ]
@@ -191,12 +299,12 @@ window.APP_PACK = {
           "type": "Trắc nghiệm",
           "question": "Trong các số $4, 9, 2, 7$, số nào LỚN NHẤT?",
           "options": [
-            "4",
             "9",
+            "4",
             "2",
             "7"
           ],
-          "answer": 1,
+          "answer": 0,
           "hints": [
             "Đếm từ 0 đến 10: số nào đứng sau cùng là lớn nhất.",
             "9 đứng sau 2, 4, 7."
@@ -226,11 +334,11 @@ window.APP_PACK = {
           "question": "Kết quả của phép tính $42 + 15$ là:",
           "options": [
             "56",
-            "67",
             "57",
+            "67",
             "37"
           ],
-          "answer": 2,
+          "answer": 1,
           "hints": [
             "Hàng đơn vị: $2 + 5 = 7$.",
             "Hàng chục: $4 + 1 = 5$."
@@ -255,6 +363,78 @@ window.APP_PACK = {
             "Đếm: Hai, Ba, Tư, Năm, Sáu, Bảy, Chủ Nhật."
           ],
           "solution": "Một tuần lễ có 7 ngày."
+        },
+        {
+          "id": "t1-ex5",
+          "topicKey": "so-pham-vi-10",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Số nào gồm $4$ và $5$ gộp lại?",
+          "options": [
+            "8",
+            "1",
+            "9",
+            "10"
+          ],
+          "answer": 2,
+          "hints": [
+            "Gộp 4 và 5 là $4 + 5$.",
+            "Kết quả là 9."
+          ],
+          "solution": "$4 + 5 = 9$."
+        },
+        {
+          "id": "t1-ex6",
+          "topicKey": "so-pham-vi-10",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "Hình nào có 3 cạnh?",
+          "options": [
+            "Hình tam giác",
+            "Hình tròn",
+            "Hình vuông",
+            "Hình chữ nhật"
+          ],
+          "answer": 0,
+          "hints": [
+            "Tam nghĩa là 3.",
+            "Hình tam giác có 3 cạnh."
+          ],
+          "solution": "Hình tam giác có 3 cạnh và 3 đỉnh."
+        },
+        {
+          "id": "t1-ex7",
+          "topicKey": "so-pham-vi-100",
+          "level": "Thông hiểu",
+          "type": "Điền đáp án",
+          "question": "Tính: $68 - 25 =$ ____",
+          "accepts": [
+            "43"
+          ],
+          "hints": [
+            "Hàng đơn vị: $8 - 5 = 3$.",
+            "Hàng chục: $6 - 2 = 4$."
+          ],
+          "solution": "$68 - 25 = 43$."
+        },
+        {
+          "id": "t1-ex8",
+          "topicKey": "so-pham-vi-100",
+          "level": "Vận dụng",
+          "type": "Trắc nghiệm",
+          "question": "Hôm nay là Thứ Tư. Ngày mai là thứ mấy?",
+          "options": [
+            "Thứ Ba",
+            "Thứ Sáu",
+            "Thứ Năm",
+            "Thứ Bảy"
+          ],
+          "answer": 2,
+          "hints": [
+            "Thứ tự trong tuần: Ba -> Tư -> Năm.",
+            "Sau Thứ Tư là Thứ Năm."
+          ],
+          "solution": "Ngày mai của Thứ Tư là Thứ Năm."
         }
       ],
       "exams": [
@@ -267,7 +447,26 @@ window.APP_PACK = {
             "t1-ex1",
             "t1-ex2",
             "t1-ex3",
-            "t1-ex4"
+            "t1-ex4",
+            "t1-ex5",
+            "t1-ex6"
+          ]
+        },
+        {
+          "id": "t1-hk",
+          "title": "Đề tổng hợp cuối năm – Toán 1 (KNTT)",
+          "mode": "Cuối kỳ",
+          "durationMin": 35,
+          "questions": [
+            "t1-ex1",
+            "t1-ex2",
+            "t1-ex3",
+            "t1-ex4",
+            "t1-ex5",
+            "t1-ex6",
+            "t1-ex7",
+            "t1-ex8",
+            "t1-adv1"
           ]
         }
       ],
@@ -281,12 +480,12 @@ window.APP_PACK = {
             "type": "Trắc nghiệm",
             "question": "Số lớn nhất có hai chữ số trừ đi số bé nhất có hai chữ số được kết quả là:",
             "options": [
-              "89",
               "90",
+              "89",
               "88",
               "99"
             ],
-            "answer": 0,
+            "answer": 1,
             "hints": [
               "Số lớn nhất có 2 chữ số là 99.",
               "Số bé nhất có 2 chữ số là 10. Tính $99 - 10$."
@@ -330,11 +529,84 @@ window.APP_PACK = {
                 "options": [
                   "con cì",
                   "cái ghà",
-                  "cái ghế",
-                  "nghả cổ"
+                  "nghả cổ",
+                  "cái ghế"
                 ],
-                "answerIndex": 2,
+                "answerIndex": 3,
                 "explain": "Sau 'gh' là 'ê' nên viết 'cái ghế' là đúng quy tắc chính tả."
+              }
+            },
+            {
+              "id": "tv1-b2",
+              "title": "Bài 2: 6 Thanh điệu tiếng Việt",
+              "objectives": [
+                "Phân biệt đúng 6 thanh: ngang, huyền, sắc, hỏi, ngã, nặng."
+              ],
+              "coreKnowledge": [
+                "<strong>6 thanh:</strong> Thanh ngang (không dấu), huyền (`), sắc (´), hỏi (ˀ), ngã (~), nặng (.)."
+              ],
+              "realLife": "Đọc đúng thanh hỏi và thanh ngã giúp phân biệt 'củ' (củ khoai) và 'cũ' (đồ cũ).",
+              "simpleExplain": "Mỗi dấu thanh thay đổi giọng đọc và nghĩa của tiếng.",
+              "advancedAnalysis": "Dấu thanh luôn đặt trên hoặc dưới âm chính của vần.",
+              "quickCheck": {
+                "question": "Tiếng 'ngã' mang thanh gì?",
+                "options": [
+                  "Thanh ngã",
+                  "Thanh sắc",
+                  "Thanh hỏi",
+                  "Thanh nặng"
+                ],
+                "answerIndex": 0,
+                "explain": "Dấu ngã (~) là thanh ngã."
+              }
+            },
+            {
+              "id": "tv1-b3",
+              "title": "Bài 3: Phân biệt vần có âm cuối & Viết hoa tên riêng",
+              "objectives": [
+                "Đọc đúng vần kết thúc bằng n/ng, t/c.",
+                "Biết viết hoa chữ cái đầu câu và tên người, tên địa danh."
+              ],
+              "coreKnowledge": [
+                "<strong>Viết hoa:</strong> Đầu câu sau dấu chấm và tên riêng (<em>Hà Nội, Minh Anh</em>) phải viết hoa."
+              ],
+              "realLife": "Viết đúng tên của mình và tên bạn bè trong vở ô li.",
+              "simpleExplain": "Tên riêng của người và địa danh luôn viết hoa chữ đầu mỗi tiếng!",
+              "advancedAnalysis": "Dấu chấm (.) đặt ở cuối câu kể.",
+              "quickCheck": {
+                "question": "Tên riêng nào sau đây viết ĐÚNG quy tắc viết hoa?",
+                "options": [
+                  "hà nội",
+                  "Hà Nội",
+                  "Hà nội",
+                  "hà Nội"
+                ],
+                "answerIndex": 1,
+                "explain": "Tên địa danh 'Hà Nội' phải viết hoa cả hai tiếng."
+              }
+            },
+            {
+              "id": "tv1-b4",
+              "title": "Bài 4: Đọc hiểu câu & Trả lời câu hỏi theo tranh",
+              "objectives": [
+                "Đọc trơn câu văn ngắn và hiểu nội dung chính."
+              ],
+              "coreKnowledge": [
+                "<strong>Đọc hiểu:</strong> Xác định ai đang làm gì, ở đâu trong câu văn ngắn."
+              ],
+              "realLife": "Đọc truyện tranh ngắn trước khi đi ngủ và kể lại cho bố mẹ nghe.",
+              "simpleExplain": "Đọc kĩ từng chữ rồi hỏi: Câu này nói về ai? Bạn ấy làm gì?",
+              "advancedAnalysis": "Ngắt hơi nhẹ ở dấu phẩy và nghỉ hơi ở dấu chấm.",
+              "quickCheck": {
+                "question": "Trong câu 'Bé Na đang tưới hoa ngoài sân', bé Na làm gì?",
+                "options": [
+                  "Đi ngủ",
+                  "Ăn cơm",
+                  "Đọc sách",
+                  "Tưới hoa"
+                ],
+                "answerIndex": 3,
+                "explain": "Câu văn cho biết bé Na đang 'tưới hoa'."
               }
             }
           ]
@@ -376,16 +648,92 @@ window.APP_PACK = {
           "question": "Chữ 'k' đứng trước những chữ cái nào sau đây?",
           "options": [
             "a, o, u",
-            "e, ê, i",
             "ă, â, ô",
+            "e, ê, i",
             "ư, ơ, a"
           ],
-          "answer": 1,
+          "answer": 2,
           "hints": [
             "Nhớ bộ 3 nguyên âm đặc biệt: e, ê, i.",
             "Ví dụ: kẻ vở, kê bàn, kim chỉ."
           ],
           "solution": "Chữ 'k' đứng trước e, ê, i."
+        },
+        {
+          "id": "tv1-ex2",
+          "topicKey": "chinh-ta-1",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "Từ nào viết ĐÚNG chính tả?",
+          "options": [
+            "cái kìm",
+            "con cén",
+            "ngỉ ngơi",
+            "gà gô"
+          ],
+          "answer": 0,
+          "hints": [
+            "'k' đi với 'i' trong 'cái kìm'.",
+            "'cái kìm' đúng chính tả."
+          ],
+          "solution": "'k' đứng trước 'i' -> 'cái kìm' đúng."
+        },
+        {
+          "id": "tv1-ex3",
+          "topicKey": "chinh-ta-1",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Chữ 'gh' chỉ đi với những âm nào sau đây?",
+          "options": [
+            "u, ư, ơ",
+            "a, o, ô",
+            "e, ê, i",
+            "ă, â, a"
+          ],
+          "answer": 2,
+          "hints": [
+            "Giống quy tắc của k và ngh.",
+            "e, ê, i."
+          ],
+          "solution": "'gh' chỉ đứng trước e, ê, i."
+        },
+        {
+          "id": "tv1-ex4",
+          "topicKey": "chinh-ta-1",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "Tiếng 'mẹ' mang thanh gì?",
+          "options": [
+            "Thanh huyền",
+            "Thanh nặng",
+            "Thanh hỏi",
+            "Thanh ngã"
+          ],
+          "answer": 1,
+          "hints": [
+            "Có dấu chấm nặng ở dưới.",
+            "Thanh nặng."
+          ],
+          "solution": "Tiếng 'mẹ' có dấu nặng."
+        },
+        {
+          "id": "tv1-ex5",
+          "topicKey": "chinh-ta-1",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Tên bạn học sinh nào viết ĐÚNG chính tả?",
+          "options": [
+            "lan anh",
+            "Lan anh",
+            "lan Anh",
+            "Lan Anh"
+          ],
+          "answer": 3,
+          "hints": [
+            "Viết hoa chữ đầu mỗi tiếng của tên riêng.",
+            "Lan Anh."
+          ],
+          "solution": "'Lan Anh' viết hoa đúng quy tắc tên người."
         }
       ],
       "exams": [
@@ -395,7 +743,11 @@ window.APP_PACK = {
           "mode": "15 phút",
           "durationMin": 15,
           "questions": [
-            "tv1-ex1"
+            "tv1-ex1",
+            "tv1-ex2",
+            "tv1-ex3",
+            "tv1-ex4",
+            "tv1-ex5"
           ]
         }
       ]
@@ -433,13 +785,62 @@ window.APP_PACK = {
               "quickCheck": {
                 "question": "Số 5 trong Tiếng Anh viết là gì?",
                 "options": [
-                  "four",
-                  "three",
                   "five",
+                  "three",
+                  "four",
                   "seven"
                 ],
-                "answerIndex": 2,
+                "answerIndex": 0,
                 "explain": "1: one, 2: two, 3: three, 4: four, 5: five."
+              }
+            },
+            {
+              "id": "e1-b2",
+              "title": "Lesson 2: School Things & Classroom",
+              "objectives": [
+                "Gọi tên đồ dùng học tập: book, pen, bag, desk."
+              ],
+              "coreKnowledge": [
+                "<strong>Từ vựng:</strong> <em>book</em> (sách), <em>pen</em> (bút mực), <em>bag</em> (cặp sách), <em>pencil</em> (bút chì)."
+              ],
+              "realLife": "Cầm quyển sách lên và nói: 'This is my book.'",
+              "simpleExplain": "Đồ dùng quen thuộc trên bàn học hằng ngày.",
+              "advancedAnalysis": "Số nhiều thêm 's': books, pens.",
+              "quickCheck": {
+                "question": "'Quyển sách' trong Tiếng Anh là gì?",
+                "options": [
+                  "pen",
+                  "book",
+                  "bag",
+                  "cat"
+                ],
+                "answerIndex": 1,
+                "explain": "'book' là quyển sách."
+              }
+            },
+            {
+              "id": "e1-b3",
+              "title": "Lesson 3: Family & Pets",
+              "objectives": [
+                "Gọi tên người thân và thú cưng: mother, father, cat, dog, bird."
+              ],
+              "coreKnowledge": [
+                "<strong>Gia đình:</strong> <em>mother (mẹ), father (bố), brother (anh/em trai), sister (chị/em gái)</em>.",
+                "<strong>Thú cưng:</strong> <em>cat (mèo), dog (chó), fish (cá)</em>."
+              ],
+              "realLife": "Chỉ vào ảnh gia đình và giới thiệu: 'This is my mother.'",
+              "simpleExplain": "Nhớ cặp từ gần gũi: mother – father, cat – dog.",
+              "advancedAnalysis": "Có thể dùng 'mom' (mẹ) và 'dad' (bố) trong giao tiếp thân mật.",
+              "quickCheck": {
+                "question": "Từ nào có nghĩa là 'con chó'?",
+                "options": [
+                  "cat",
+                  "duck",
+                  "bird",
+                  "dog"
+                ],
+                "answerIndex": 3,
+                "explain": "'dog' nghĩa là con chó."
               }
             }
           ]
@@ -479,15 +880,91 @@ window.APP_PACK = {
           "options": [
             "blue",
             "green",
-            "yellow",
-            "red"
+            "red",
+            "yellow"
           ],
-          "answer": 3,
+          "answer": 2,
           "hints": [
             "blue là xanh dương, green là xanh lá.",
             "red là màu đỏ."
           ],
           "solution": "'red' nghĩa là màu đỏ."
+        },
+        {
+          "id": "e1-ex2",
+          "topicKey": "basics-1",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "Số 3 trong Tiếng Anh là:",
+          "options": [
+            "three",
+            "two",
+            "four",
+            "five"
+          ],
+          "answer": 0,
+          "hints": [
+            "1 one, 2 two, 3 ...",
+            "three."
+          ],
+          "solution": "Số 3 là 'three'."
+        },
+        {
+          "id": "e1-ex3",
+          "topicKey": "basics-1",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "'blue' có nghĩa là màu gì?",
+          "options": [
+            "Màu đỏ",
+            "Màu vàng",
+            "Màu xanh dương",
+            "Màu đen"
+          ],
+          "answer": 2,
+          "hints": [
+            "Màu bầu trời và nước biển.",
+            "Xanh dương."
+          ],
+          "solution": "'blue' là màu xanh dương."
+        },
+        {
+          "id": "e1-ex4",
+          "topicKey": "basics-1",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Khi gặp cô giáo buổi sáng, em chào thế nào?",
+          "options": [
+            "Goodbye!",
+            "Hello, teacher!",
+            "Thank you!",
+            "Sorry!"
+          ],
+          "answer": 1,
+          "hints": [
+            "Lời chào khi gặp.",
+            "Hello, teacher!."
+          ],
+          "solution": "'Hello, teacher!' dùng để chào cô giáo."
+        },
+        {
+          "id": "e1-ex5",
+          "topicKey": "basics-1",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Từ nào là con vật: 'book, pencil, cat, desk'?",
+          "options": [
+            "book",
+            "pencil",
+            "desk",
+            "cat"
+          ],
+          "answer": 3,
+          "hints": [
+            "Con mèo.",
+            "cat."
+          ],
+          "solution": "'cat' (con mèo) là con vật."
         }
       ],
       "exams": [
@@ -497,7 +974,11 @@ window.APP_PACK = {
           "mode": "15 phút",
           "durationMin": 15,
           "questions": [
-            "e1-ex1"
+            "e1-ex1",
+            "e1-ex2",
+            "e1-ex3",
+            "e1-ex4",
+            "e1-ex5"
           ]
         }
       ]
@@ -543,6 +1024,56 @@ window.APP_PACK = {
                 "answerIndex": 0,
                 "explain": "Da (xúc giác) giúp cảm nhận nóng, lạnh, cứng, mềm."
               }
+            },
+            {
+              "id": "tn1-b2",
+              "title": "Bài 2: Gia đình & Ngôi nhà của em",
+              "objectives": [
+                "Biết các thành viên trong gia đình và giữ nhà cửa sạch sẽ."
+              ],
+              "coreKnowledge": [
+                "<strong>Gia đình:</strong> Ông bà, bố mẹ, anh chị em yêu thương, giúp đỡ lẫn nhau.",
+                "<strong>An toàn ở nhà:</strong> Không chơi gần bếp lửa, ổ điện, dao kéo sắc nhọn."
+              ],
+              "realLife": "Phụ bố mẹ quét nhà, thu dọn đồ chơi sau khi chơi.",
+              "simpleExplain": "Yêu thương người thân và tránh xa các đồ vật nguy hiểm trong nhà.",
+              "advancedAnalysis": "Ghi nhớ số điện thoại của bố mẹ để dùng khi cần thiết.",
+              "quickCheck": {
+                "question": "Đồ vật nào trong nhà KHÔNG nên tự ý nghịch để tránh nguy hiểm?",
+                "options": [
+                  "Gấu bông",
+                  "Ổ cắm điện và dao nhọn",
+                  "Quyển truyện tranh",
+                  "Quả bóng nhựa"
+                ],
+                "answerIndex": 1,
+                "explain": "Ổ cắm điện và dao nhọn rất nguy hiểm với trẻ nhỏ."
+              }
+            },
+            {
+              "id": "tn1-b3",
+              "title": "Bài 3: Cây xanh, Con vật & Thời tiết 4 mùa",
+              "objectives": [
+                "Nhận biết ích lợi của cây xanh, con vật và cách mặc trang phục theo thời tiết."
+              ],
+              "coreKnowledge": [
+                "<strong>Cây xanh & Con vật:</strong> Cho bóng mát, hoa quả và làm bạn với con người.",
+                "<strong>Thời tiết:</strong> Trời nắng đội mũ; trời mưa mặc áo mưa; trời rét mặc áo ấm."
+              ],
+              "realLife": "Tưới cây ngoài ban công và mặc áo khoác khi trời trở lạnh.",
+              "simpleExplain": "Thay đổi quần áo phù hợp giúp cơ thể không bị cảm nắng hay cảm lạnh.",
+              "advancedAnalysis": "Không ngắt hoa, bẻ cành hay trêu chọc vật nuôi lạ.",
+              "quickCheck": {
+                "question": "Khi trời trở rét, em cần mặc gì khi đi ra ngoài?",
+                "options": [
+                  "Áo cộc tay",
+                  "Không cần mặc thêm",
+                  "Áo mưa mỏng",
+                  "Áo khoác ấm và khăn quàng"
+                ],
+                "answerIndex": 3,
+                "explain": "Trời rét cần mặc áo ấm để giữ nhiệt cho cơ thể."
+              }
             }
           ]
         }
@@ -583,16 +1114,92 @@ window.APP_PACK = {
           "question": "Việc làm nào giúp bảo vệ đôi mắt?",
           "options": [
             "Xem điện thoại liên tục nhiều giờ trong bóng tối",
-            "Ngồi học thẳng lưng ở nơi có đủ ánh sáng",
             "Dụi mắt bằng tay bẩn",
+            "Ngồi học thẳng lưng ở nơi có đủ ánh sáng",
             "Nằm sấp sát mặt xuống sách để đọc"
           ],
-          "answer": 1,
+          "answer": 2,
           "hints": [
             "Mắt cần ánh sáng tốt và khoảng cách hợp lý.",
             "Chọn thói quen tốt."
           ],
           "solution": "Ngồi học thẳng lưng nơi đủ ánh sáng giúp bảo vệ mắt."
+        },
+        {
+          "id": "tn1-ex2",
+          "topicKey": "giac-quan-1",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "Bộ phận nào giúp em nghe được tiếng cô giáo giảng bài?",
+          "options": [
+            "Tai",
+            "Mắt",
+            "Mũi",
+            "Da"
+          ],
+          "answer": 0,
+          "hints": [
+            "Cơ quan thính giác.",
+            "Tai."
+          ],
+          "solution": "Tai giúp nghe âm thanh."
+        },
+        {
+          "id": "tn1-ex3",
+          "topicKey": "giac-quan-1",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Em cần đánh răng ít nhất mấy lần mỗi ngày để bảo vệ răng miệng?",
+          "options": [
+            "Không cần đánh răng",
+            "1 tuần 1 lần",
+            "2 lần (sáng sau khi thức dậy và tối trước khi đi ngủ)",
+            "Chỉ khi bị đau răng"
+          ],
+          "answer": 2,
+          "hints": [
+            "Sáng và tối.",
+            "Ít nhất 2 lần/ngày."
+          ],
+          "solution": "Đánh răng ít nhất 2 lần sáng và tối giúp phòng sâu răng."
+        },
+        {
+          "id": "tn1-ex4",
+          "topicKey": "giac-quan-1",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Khi trời mưa, em cần mang theo vật gì khi đi học?",
+          "options": [
+            "Kính râm",
+            "Áo mưa hoặc ô (dù)",
+            "Áo ba lỗ",
+            "Quạt giấy"
+          ],
+          "answer": 1,
+          "hints": [
+            "Tránh bị ướt mưa gây cảm lạnh.",
+            "Áo mưa hoặc ô."
+          ],
+          "solution": "Mặc áo mưa hoặc che ô giúp không bị ướt khi trời mưa."
+        },
+        {
+          "id": "tn1-ex5",
+          "topicKey": "giac-quan-1",
+          "level": "Vận dụng",
+          "type": "Trắc nghiệm",
+          "question": "Hành động nào giúp bảo vệ cây xanh ở sân trường?",
+          "options": [
+            "Bẻ cành cây",
+            "Khắc chữ lên thân cây",
+            "Vặt hết lá non",
+            "Tưới nước và không dẫm lên bồn hoa"
+          ],
+          "answer": 3,
+          "hints": [
+            "Chăm sóc để cây phát triển.",
+            "Tưới nước, không dẫm lên hoa."
+          ],
+          "solution": "Tưới nước và giữ gìn bồn hoa giúp sân trường xanh sạch đẹp."
         }
       ],
       "exams": [
@@ -602,7 +1209,11 @@ window.APP_PACK = {
           "mode": "15 phút",
           "durationMin": 15,
           "questions": [
-            "tn1-ex1"
+            "tn1-ex1",
+            "tn1-ex2",
+            "tn1-ex3",
+            "tn1-ex4",
+            "tn1-ex5"
           ]
         }
       ]
@@ -639,13 +1250,62 @@ window.APP_PACK = {
               "quickCheck": {
                 "question": "Khi nhặt được chiếc bút của bạn đánh rơi trong lớp, em nên làm gì?",
                 "options": [
-                  "Cất vào cặp của mình",
-                  "Giấu đi không nói cho ai",
                   "Nộp cho cô giáo hoặc hỏi để trả lại cho bạn",
+                  "Giấu đi không nói cho ai",
+                  "Cất vào cặp của mình",
                   "Vứt ra sọt rác"
                 ],
-                "answerIndex": 2,
+                "answerIndex": 0,
                 "explain": "Trả lại đồ nhặt được là biểu hiện của tính thật thà."
+              }
+            },
+            {
+              "id": "dd1-b2",
+              "title": "Bài 2: Yêu thương gia đình & Tự giác làm việc vừa sức",
+              "objectives": [
+                "Biết quan tâm ông bà, bố mẹ và tự làm các việc cá nhân vừa sức."
+              ],
+              "coreKnowledge": [
+                "<strong>Tự giác:</strong> Tự đánh răng, tự mặc quần áo, tự dọn bàn học.",
+                "<strong>Quan tâm:</strong> Rót nước mời ông bà, giữ im lặng khi bố mẹ nghỉ ngơi."
+              ],
+              "realLife": "Tự gấp chăn màn gọn gàng sau khi ngủ dậy.",
+              "simpleExplain": "Việc nhỏ tự làm được thì không cần nhờ bố mẹ làm hộ!",
+              "advancedAnalysis": "Tự giác giúp em hình thành tính tự lập ngay từ lớp 1.",
+              "quickCheck": {
+                "question": "Việc nào học sinh lớp 1 có thể tự làm để giúp bố mẹ?",
+                "options": [
+                  "Lái xe máy",
+                  "Tự dọn đồ chơi và xếp sách vở vào cặp",
+                  "Sửa ổ điện",
+                  "Nấu bếp gas một mình"
+                ],
+                "answerIndex": 1,
+                "explain": "Dọn đồ chơi, xếp sách vở là việc vừa sức và an toàn."
+              }
+            },
+            {
+              "id": "dd1-b3",
+              "title": "Bài 3: Thực hiện nội quy trường lớp & An toàn",
+              "objectives": [
+                "Đi học đúng giờ, giữ trật tự trong lớp và xếp hàng ngay ngắn."
+              ],
+              "coreKnowledge": [
+                "<strong>Nội quy lớp học:</strong> Đi học đúng giờ, giơ tay phát biểu, không nói chuyện riêng."
+              ],
+              "realLife": "Xếp hàng ngay ngắn khi ra vào lớp và khi xuống sân trường.",
+              "simpleExplain": "Thực hiện tốt nội quy giúp cả lớp học vui và tiến bộ.",
+              "advancedAnalysis": "Không chạy nhảy xô đẩy ở hành lang, cầu thang để tránh ngã đau.",
+              "quickCheck": {
+                "question": "Khi muốn phát biểu ý kiến trong giờ học, em nên làm gì?",
+                "options": [
+                  "Nói to chen ngang lời cô",
+                  "Gõ thước xuống bàn",
+                  "Đứng lên bàn",
+                  "Giơ tay ngay ngắn chờ cô gọi"
+                ],
+                "answerIndex": 3,
+                "explain": "Giơ tay phát biểu là giữ trật tự và lễ phép."
               }
             }
           ]
@@ -687,16 +1347,92 @@ window.APP_PACK = {
           "question": "Khi được người lớn cho quà hoặc giúp đỡ, em cần nói gì?",
           "options": [
             "Im lặng bỏ đi",
-            "Dạ, con cảm ơn ạ!",
             "Cháu không cần",
+            "Dạ, con cảm ơn ạ!",
             "Nói trống không"
           ],
-          "answer": 1,
+          "answer": 2,
           "hints": [
             "Thể hiện sự lễ phép và biết ơn.",
             "Dùng từ 'Dạ', 'cảm ơn'."
           ],
           "solution": "Nói 'Dạ, con cảm ơn ạ!' là cách ứng xử lễ phép."
+        },
+        {
+          "id": "dd1-ex2",
+          "topicKey": "dao-duc-1",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "Khi vô tình làm bạn bị ngã, em cần nói gì?",
+          "options": [
+            "Đỡ bạn dậy và nói lời xin lỗi",
+            "Cười chê bạn",
+            "Mặc kệ bạn",
+            "Chạy trốn"
+          ],
+          "answer": 0,
+          "hints": [
+            "Giúp bạn và xin lỗi.",
+            "Chọn hành động đẹp."
+          ],
+          "solution": "Đỡ bạn dậy và xin lỗi thể hiện sự quan tâm, lịch sự."
+        },
+        {
+          "id": "dd1-ex3",
+          "topicKey": "dao-duc-1",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Buổi tối trước khi đi ngủ, em nên làm gì?",
+          "options": [
+            "Xem ti vi đến khuya",
+            "Vứt cặp sách giữa nhà",
+            "Soạn sẵn sách vở vào cặp theo thời khóa biểu rồi đi ngủ đúng giờ",
+            "Chơi game trên điện thoại"
+          ],
+          "answer": 2,
+          "hints": [
+            "Chuẩn bị cho ngày học hôm sau.",
+            "Soạn sách vở và ngủ đúng giờ."
+          ],
+          "solution": "Soạn sách vở và ngủ sớm giúp hôm sau đi học đúng giờ, đủ sức khỏe."
+        },
+        {
+          "id": "dd1-ex4",
+          "topicKey": "dao-duc-1",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Hành động nào thể hiện sự gọn gàng, ngăn nắp?",
+          "options": [
+            "Quần áo vứt bừa bãi trên giường",
+            "Xếp giày dép ngay ngắn lên kệ sau khi đi học về",
+            "Đồ chơi bày khắp phòng khách",
+            "Bỏ rác xuống gầm bàn"
+          ],
+          "answer": 1,
+          "hints": [
+            "Đặt đồ vật đúng nơi quy định.",
+            "Xếp giày dép lên kệ."
+          ],
+          "solution": "Xếp giày dép ngay ngắn lên kệ là thói quen gọn gàng."
+        },
+        {
+          "id": "dd1-ex5",
+          "topicKey": "dao-duc-1",
+          "level": "Vận dụng",
+          "type": "Trắc nghiệm",
+          "question": "Khi đi bộ trên vỉa hè, em cần chú ý điều gì để an toàn?",
+          "options": [
+            "Đi sát mép đường dưới lòng đường",
+            "Chạy băng qua đường bất ngờ",
+            "Vừa đi vừa đá bóng ra đường",
+            "Đi gọn trên vỉa hè, nắm tay người lớn khi qua đường"
+          ],
+          "answer": 3,
+          "hints": [
+            "Tuân thủ an toàn giao thông.",
+            "Đi trên vỉa hè, nắm tay người lớn."
+          ],
+          "solution": "Đi trên vỉa hè và nắm tay người lớn khi qua đường giúp đảm bảo an toàn."
         }
       ],
       "exams": [
@@ -706,7 +1442,11 @@ window.APP_PACK = {
           "mode": "15 phút",
           "durationMin": 15,
           "questions": [
-            "dd1-ex1"
+            "dd1-ex1",
+            "dd1-ex2",
+            "dd1-ex3",
+            "dd1-ex4",
+            "dd1-ex5"
           ]
         }
       ]

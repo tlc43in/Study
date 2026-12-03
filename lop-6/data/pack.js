@@ -68,10 +68,10 @@ window.APP_PACK = {
                 "options": [
                   "12",
                   "72",
-                  "6",
-                  "3"
+                  "3",
+                  "6"
                 ],
-                "answerIndex": 2,
+                "answerIndex": 3,
                 "explain": "$18 = 2 \\cdot 3^2$ và $24 = 2^3 \\cdot 3 \\Rightarrow \\text{ƯCLN}(18, 24) = 2 \\cdot 3 = 6$."
               }
             }
@@ -102,11 +102,11 @@ window.APP_PACK = {
                 "question": "Giá trị của biểu thức $(-12) + (-8) - (-5)$ là:",
                 "options": [
                   "$-25$",
-                  "$-15$",
                   "$15$",
+                  "$-15$",
                   "$-5$"
                 ],
-                "answerIndex": 1,
+                "answerIndex": 2,
                 "explain": "$(-12) + (-8) + 5 = -20 + 5 = -15$."
               }
             },
@@ -128,13 +128,72 @@ window.APP_PACK = {
               "quickCheck": {
                 "question": "Một hình thoi có độ dài hai đường chéo là $8\\text{ cm}$ và $10\\text{ cm}$. Diện tích hình thoi là:",
                 "options": [
-                  "$80\\text{ cm}^2$",
+                  "$40\\text{ cm}^2$",
                   "$18\\text{ cm}^2$",
                   "$36\\text{ cm}^2$",
-                  "$40\\text{ cm}^2$"
+                  "$80\\text{ cm}^2$"
                 ],
-                "answerIndex": 3,
+                "answerIndex": 0,
                 "explain": "$S = \\frac{1}{2} \\cdot 8 \\cdot 10 = 40\\text{ cm}^2$."
+              }
+            }
+          ]
+        },
+        {
+          "id": "t6-c3",
+          "week": "Tuần 25 – 35",
+          "title": "Chương 6, 7 & 9: Phân số, Số thập phân & Xác suất thực nghiệm",
+          "topicKey": "phan-so-xac-suat-6",
+          "description": "So sánh và phép tính phân số, số thập phân, tỉ số phần trăm và xác suất thực nghiệm.",
+          "lessons": [
+            {
+              "id": "t6-b5",
+              "title": "Bài 5: Phân số, Số thập phân & Hai bài toán về phân số",
+              "objectives": [
+                "Tìm giá trị phân số của một số cho trước và tìm một số biết giá trị phân số của nó."
+              ],
+              "coreKnowledge": [
+                "<strong>Tìm $\\frac{m}{n}$ của $a$:</strong> Lấy $a \\cdot \\frac{m}{n}$.",
+                "<strong>Tìm một số biết $\\frac{m}{n}$ của nó bằng $b$:</strong> Lấy $b : \\frac{m}{n}$."
+              ],
+              "realLife": "Tính số tiền được giảm khi một chiếc cặp giá $300.000$ đồng giảm $20\\%$.",
+              "simpleExplain": "Muốn tìm phân số của một số thì NHÂN; muốn tìm số ban đầu khi biết một phần của nó thì CHIA!",
+              "advancedAnalysis": "Xác suất thực nghiệm của sự kiện $A$ trong $n$ lần thử là $\\frac{k}{n}$ (với $k$ là số lần xảy ra $A$).",
+              "quickCheck": {
+                "question": "$\\frac{3}{4}$ của $20$ bằng bao nhiêu?",
+                "options": [
+                  "12",
+                  "16",
+                  "15",
+                  "25"
+                ],
+                "answerIndex": 2,
+                "explain": "$20 \\cdot \\frac{3}{4} = 15$."
+              }
+            },
+            {
+              "id": "t6-b6",
+              "title": "Bài 6: Hình có trục đối xứng, Tâm đối xứng & Xác suất thực nghiệm",
+              "objectives": [
+                "Nhận biết hình có trục đối xứng, tâm đối xứng trong tự nhiên và hình học."
+              ],
+              "coreKnowledge": [
+                "<strong>Trục đối xứng:</strong> Đường thẳng chia hình thành hai nửa gấp lại trùng khít lên nhau (hình thang cân, hình chữ nhật, hình thoi).",
+                "<strong>Tâm đối xứng:</strong> Điểm O ở giữa sao cho quay $180^\\circ$ hình trùng với chính nó (hình bình hành, hình chữ nhật, hình thoi, hình tròn)."
+              ],
+              "realLife": "Cánh bướm, chiếc lá có trục đối xứng; chong chóng có tâm đối xứng.",
+              "simpleExplain": "Hình chữ nhật vừa có trục đối xứng vừa có tâm đối xứng; hình bình hành chỉ có tâm đối xứng!",
+              "advancedAnalysis": "Đường tròn có vô số trục đối xứng (mọi đường thẳng đi qua tâm).",
+              "quickCheck": {
+                "question": "Hình nào sau đây có TÂM ĐỐI XỨNG nhưng KHÔNG có trục đối xứng?",
+                "options": [
+                  "Hình chữ nhật",
+                  "Hình bình hành (không đặc biệt)",
+                  "Hình thoi",
+                  "Hình vuông"
+                ],
+                "answerIndex": 1,
+                "explain": "Hình bình hành tổng quát có tâm đối xứng là giao điểm 2 đường chéo, nhưng không có trục đối xứng."
               }
             }
           ]
@@ -216,11 +275,11 @@ window.APP_PACK = {
           "question": "Cho tập hợp $M = \\{2; 4; 6; 8\\}$. Khẳng định nào sau đây là ĐÚNG?",
           "options": [
             "$5 \\in M$",
-            "$4 \\in M$",
             "$2 \\notin M$",
-            "$8 \\notin M$"
+            "$8 \\notin M$",
+            "$4 \\in M$"
           ],
-          "answer": 1,
+          "answer": 3,
           "hints": [
             "Đọc các phần tử được liệt kê trong tập hợp M.",
             "Số 4 có mặt trong danh sách {2; 4; 6; 8}."
@@ -249,12 +308,12 @@ window.APP_PACK = {
           "type": "Trắc nghiệm",
           "question": "BCNN$(12, 18)$ bằng bao nhiêu?",
           "options": [
+            "36",
             "6",
             "24",
-            "36",
             "72"
           ],
-          "answer": 2,
+          "answer": 0,
           "hints": [
             "$12 = 2^2 \\cdot 3$; $18 = 2 \\cdot 3^2$.",
             "Chọn thừa số chung với số mũ lớn nhất: $2^2 \\cdot 3^2$."
@@ -269,11 +328,11 @@ window.APP_PACK = {
           "question": "Kết quả của phép tính $(-15) \\cdot 4 + 20$ là:",
           "options": [
             "$80$",
-            "$-80$",
+            "$-40$",
             "$40$",
-            "$-40$"
+            "$-80$"
           ],
-          "answer": 3,
+          "answer": 1,
           "hints": [
             "Thực hiện phép nhân trước: $(-15) \\cdot 4 = -60$.",
             "Tính $-60 + 20$."
@@ -296,6 +355,25 @@ window.APP_PACK = {
             "Tính $(6 + 10) \\cdot 5 : 2$."
           ],
           "solution": "$S = (6 + 10) \\cdot 5 : 2 = 16 \\cdot 5 : 2 = 40\\text{ cm}^2$."
+        },
+        {
+          "id": "t6-ex6",
+          "topicKey": "phan-so-xac-suat-6",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Tung một đồng xu 20 lần thấy có 9 lần xuất hiện mặt Sấp. Xác suất thực nghiệm xuất hiện mặt Sấp là:",
+          "options": [
+            "$\\frac{1}{2}$",
+            "$\\frac{11}{20}$",
+            "$\\frac{9}{11}$",
+            "$\\frac{9}{20}$"
+          ],
+          "answer": 3,
+          "hints": [
+            "Số lần xuất hiện chia cho tổng số lần tung.",
+            "9 / 20."
+          ],
+          "solution": "Xác suất thực nghiệm $= \\frac{9}{20}$."
         }
       ],
       "exams": [
@@ -308,7 +386,9 @@ window.APP_PACK = {
             "t6-ex1",
             "t6-ex2",
             "t6-ex3",
-            "t6-ex4"
+            "t6-ex4",
+            "t6-ex5",
+            "t6-ex6"
           ]
         },
         {
@@ -337,12 +417,12 @@ window.APP_PACK = {
             "type": "Trắc nghiệm",
             "question": "Tìm số tự nhiên $x$ nhỏ nhất khác 0 sao cho $x$ chia hết cho cả $12$, $15$ và $18$:",
             "options": [
+              "360",
               "90",
               "180",
-              "360",
               "60"
             ],
-            "answer": 1,
+            "answer": 2,
             "hints": [
               "Số nhỏ nhất khác 0 chia hết cho 12, 15, 18 chính là BCNN(12, 15, 18).",
               "Phân tích: $12 = 2^2 \\cdot 3$; $15 = 3 \\cdot 5$; $18 = 2 \\cdot 3^2$."
@@ -427,12 +507,38 @@ window.APP_PACK = {
                 "question": "Từ nào dưới đây là TỪ LÁY?",
                 "options": [
                   "máy móc",
+                  "bút bi",
                   "lung linh",
-                  "xe đạp",
-                  "bút bi"
+                  "xe đạp"
+                ],
+                "answerIndex": 2,
+                "explain": "'lung linh' lặp lại phụ âm đầu 'l' và chỉ một tiếng có nghĩa rõ, là từ láy."
+              }
+            },
+            {
+              "id": "nv6-b3",
+              "title": "Bài 3: Truyện đồng thoại (Dế Mèn phiêu lưu ký) & Mở rộng thành phần câu",
+              "objectives": [
+                "Hiểu đặc điểm truyện đồng thoại (nhân vật loài vật được nhân hóa).",
+                "Biết mở rộng thành phần chính của câu bằng cụm từ."
+              ],
+              "coreKnowledge": [
+                "<strong>Truyện đồng thoại:</strong> Viết cho thiếu nhi, nhân vật thường là loài vật mang tính cách con người.",
+                "<strong>Mở rộng thành phần chính:</strong> Dùng cụm danh từ, cụm động từ, cụm tính từ làm chủ ngữ/vị ngữ để câu chi tiết hơn."
+              ],
+              "realLife": "Đọc 'Dế Mèn phiêu lưu ký' của Tô Hoài giúp rút ra bài học tránh thói kiêu căng, xốc nổi.",
+              "simpleExplain": "Thay vì viết 'Gió thổi', mở rộng thành 'Những cơn gió mùa thu thổi nhè nhẹ' giúp câu văn giàu hình ảnh hơn.",
+              "advancedAnalysis": "Phân biệt danh từ trung tâm và các phụ ngữ trước/sau trong cụm danh từ.",
+              "quickCheck": {
+                "question": "Tác giả của truyện đồng thoại nổi tiếng 'Dế Mèn phiêu lưu ký' là ai?",
+                "options": [
+                  "Nam Cao",
+                  "Tô Hoài",
+                  "Xuân Quỳnh",
+                  "Nguyễn Nhật Ánh"
                 ],
                 "answerIndex": 1,
-                "explain": "'lung linh' lặp lại phụ âm đầu 'l' và chỉ một tiếng có nghĩa rõ, là từ láy."
+                "explain": "Nhà văn Tô Hoài là tác giả của 'Dế Mèn phiêu lưu ký'."
               }
             }
           ]
@@ -494,10 +600,10 @@ window.APP_PACK = {
           "options": [
             "6 tiếng và 7 tiếng",
             "5 tiếng và 7 tiếng",
-            "6 tiếng và 8 tiếng",
-            "7 tiếng và 8 tiếng"
+            "7 tiếng và 8 tiếng",
+            "6 tiếng và 8 tiếng"
           ],
-          "answer": 2,
+          "answer": 3,
           "hints": [
             "'Lục' là 6, 'bát' là 8.",
             "Dòng trên 6 tiếng, dòng dưới 8 tiếng."
@@ -511,17 +617,74 @@ window.APP_PACK = {
           "type": "Trắc nghiệm",
           "question": "Trong câu thơ 'Ngày ngày mặt trời đi qua trên lăng / Thấy một mặt trời trong lăng rất đỏ', cụm từ 'mặt trời trong lăng' sử dụng biện pháp gì?",
           "options": [
-            "Nói quá",
+            "Ẩn dụ",
             "Hoán dụ",
             "Liệt kê",
-            "Ẩn dụ"
+            "Nói quá"
           ],
-          "answer": 3,
+          "answer": 0,
           "hints": [
             "Hình ảnh 'mặt trời trong lăng' ví với Bác Hồ vì Bác tỏa sáng soi đường cho dân tộc.",
             "Hai đối tượng có nét tương đồng với nhau."
           ],
           "solution": "'mặt trời trong lăng' là ẩn dụ ca ngợi công lao và ánh sáng tư tưởng của Bác Hồ."
+        },
+        {
+          "id": "nv6-ex3",
+          "topicKey": "the-loai-van-hoc-6",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "Trong các từ sau, từ nào là THÀNH NGỮ?",
+          "options": [
+            "Sách vở",
+            "Uống nước nhớ nguồn",
+            "Chăm chỉ",
+            "Mênh mông"
+          ],
+          "answer": 1,
+          "hints": [
+            "Cụm từ cố định có nghĩa bóng sâu sắc.",
+            "Uống nước nhớ nguồn."
+          ],
+          "solution": "'Uống nước nhớ nguồn' là thành ngữ nói về lòng biết ơn."
+        },
+        {
+          "id": "nv6-ex4",
+          "topicKey": "the-loai-van-hoc-6",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Dấu chấm phẩy (;) thường dùng để làm gì trong câu văn?",
+          "options": [
+            "Kết thúc câu hỏi",
+            "Mở đầu lời thoại",
+            "Bộc lộ cảm xúc",
+            "Đánh dấu ranh giới giữa các vế câu ghép phức tạp hoặc các bộ phận liệt kê lớn"
+          ],
+          "answer": 3,
+          "hints": [
+            "Mạnh hơn dấu phẩy nhưng chưa hết câu.",
+            "Ngăn cách các vế/bộ phận liệt kê lớn."
+          ],
+          "solution": "Dấu chấm phẩy phân tách các vế câu ghép hoặc các ý liệt kê phức tạp."
+        },
+        {
+          "id": "nv6-ex5",
+          "topicKey": "the-loai-van-hoc-6",
+          "level": "Vận dụng",
+          "type": "Trắc nghiệm",
+          "question": "Câu 'Áo nâu liền với áo xanh / Nông thôn cùng với thị thành đứng lên' sử dụng biện pháp tu từ nào ở 'áo nâu', 'áo xanh'?",
+          "options": [
+            "So sánh",
+            "Nói quá",
+            "Hoán dụ",
+            "Điệp từ"
+          ],
+          "answer": 2,
+          "hints": [
+            "Lấy trang phục đặc trưng để chỉ tầng lớp người lao động (nông dân, công nhân).",
+            "Hoán dụ."
+          ],
+          "solution": "'Áo nâu', 'áo xanh' là hoán dụ chỉ người nông dân và công nhân."
         }
       ],
       "exams": [
@@ -533,7 +696,9 @@ window.APP_PACK = {
           "questions": [
             "nv6-ex1",
             "nv6-ex2",
-            "nv6-adv1"
+            "nv6-ex3",
+            "nv6-ex4",
+            "nv6-ex5"
           ]
         }
       ],
@@ -601,6 +766,32 @@ window.APP_PACK = {
                 ],
                 "answerIndex": 2,
                 "explain": "Có dấu hiệu 'Look!' (hành động đang diễn ra) và chủ ngữ số nhiều 'The boys' nên dùng 'are playing'."
+              }
+            },
+            {
+              "id": "e6-b3",
+              "title": "Lesson 3: Comparatives & Should / Shouldn't (U4–U6)",
+              "objectives": [
+                "Dùng so sánh hơn với tính từ ngắn và tính từ dài.",
+                "Đưa ra lời khuyên với 'should / shouldn't'."
+              ],
+              "coreKnowledge": [
+                "<strong>So sánh hơn:</strong> Tính từ ngắn + <em>-er + than</em> (<em>taller than</em>); Tính từ dài: <em>more + adj + than</em> (<em>more modern than</em>).",
+                "<strong>Lời khuyên:</strong> <em>You should help your parents at Tet.</em>"
+              ],
+              "realLife": "So sánh hai khu phố hoặc hai kỳ quan thiên nhiên Việt Nam.",
+              "simpleExplain": "Tính từ 1 âm tiết thêm '-er', tính từ dài từ 2–3 âm tiết trở lên thêm 'more' đằng trước!",
+              "advancedAnalysis": "Bất quy tắc: good -> better, bad -> worse.",
+              "quickCheck": {
+                "question": "Ho Chi Minh City is ______ than Hoi An.",
+                "options": [
+                  "modern",
+                  "more modern",
+                  "moderner",
+                  "most modern"
+                ],
+                "answerIndex": 1,
+                "explain": "'modern' là tính từ dài nên so sánh hơn là 'more modern than'."
               }
             }
           ]
@@ -673,12 +864,12 @@ window.APP_PACK = {
           "type": "Trắc nghiệm",
           "question": "My sister ______ to school by bike every morning.",
           "options": [
-            "go",
             "goes",
+            "go",
             "is going",
             "went"
           ],
-          "answer": 1,
+          "answer": 0,
           "hints": [
             "Dấu hiệu 'every morning' -> thì Hiện tại đơn.",
             "Chủ ngữ 'My sister' (số ít) -> động từ thêm '-es'."
@@ -693,16 +884,73 @@ window.APP_PACK = {
           "question": "We ______ a very interesting film on TV last night.",
           "options": [
             "watch",
-            "are watching",
             "watched",
+            "are watching",
             "will watch"
           ],
-          "answer": 2,
+          "answer": 1,
           "hints": [
             "Có mốc thời gian quá khứ 'last night'.",
             "Động từ có quy tắc thêm '-ed'."
           ],
           "solution": "'last night' đi với thì Quá khứ đơn -> 'watched'."
+        },
+        {
+          "id": "e6-ex3",
+          "topicKey": "grammar-u1-u6",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "There is a lamp ______ the desk and the bed.",
+          "options": [
+            "on",
+            "next",
+            "in",
+            "between"
+          ],
+          "answer": 3,
+          "hints": [
+            "Đứng giữa hai vật dùng giới từ gì?",
+            "between A and B."
+          ],
+          "solution": "'between ... and ...' nghĩa là ở giữa hai vật."
+        },
+        {
+          "id": "e6-ex4",
+          "topicKey": "grammar-u7-u12",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "At Tet, children ______ break things because people think it brings bad luck.",
+          "options": [
+            "should",
+            "must",
+            "shouldn't",
+            "will"
+          ],
+          "answer": 2,
+          "hints": [
+            "Không nên làm vỡ đồ ngày Tết.",
+            "shouldn't."
+          ],
+          "solution": "'shouldn't' nghĩa là không nên."
+        },
+        {
+          "id": "e6-ex5",
+          "topicKey": "grammar-u7-u12",
+          "level": "Vận dụng",
+          "type": "Trắc nghiệm",
+          "question": "______ do you watch TV? – Every evening.",
+          "options": [
+            "How often",
+            "How many",
+            "How long",
+            "What"
+          ],
+          "answer": 0,
+          "hints": [
+            "Hỏi mức độ thường xuyên (Every evening).",
+            "How often."
+          ],
+          "solution": "'How often' dùng để hỏi tần suất thực hiện hành động."
         }
       ],
       "exams": [
@@ -714,7 +962,9 @@ window.APP_PACK = {
           "questions": [
             "e6-ex1",
             "e6-ex2",
-            "e6-adv1"
+            "e6-ex3",
+            "e6-ex4",
+            "e6-ex5"
           ]
         }
       ],
@@ -728,12 +978,12 @@ window.APP_PACK = {
             "type": "Trắc nghiệm",
             "question": "This river is ______ than that one, but the Amazon is the ______ river in the world.",
             "options": [
-              "longer / longest",
+              "more long / most long",
               "long / longest",
-              "longest / longer",
-              "more long / most long"
+              "longer / longest",
+              "longest / longer"
             ],
-            "answer": 0,
+            "answer": 2,
             "hints": [
               "Vế 1 có 'than' -> so sánh hơn (longer).",
               "Vế 2 có 'the ... in the world' -> so sánh nhất (longest)."
@@ -777,11 +1027,11 @@ window.APP_PACK = {
                 "question": "Đơn vị đo khối lượng chuẩn trong hệ SI là:",
                 "options": [
                   "Mét (m)",
-                  "Giây (s)",
                   "Kilôgam (kg)",
+                  "Giây (s)",
                   "Độ C (°C)"
                 ],
-                "answerIndex": 2,
+                "answerIndex": 1,
                 "explain": "Đơn vị chuẩn của khối lượng trong hệ SI là kilôgam (kg)."
               }
             }
@@ -818,6 +1068,32 @@ window.APP_PACK = {
                 ],
                 "answerIndex": 3,
                 "explain": "Áp dụng công thức $P = 10 \\cdot m = 10 \\cdot 4 = 40\\text{ N}$."
+              }
+            },
+            {
+              "id": "khtn6-b3",
+              "title": "Bài 3: Lực ma sát, Năng lượng & Trái Đất – Bầu trời",
+              "objectives": [
+                "Phân biệt lực ma sát có lợi và có hại.",
+                "Nêu được các dạng năng lượng và chuyển động của Mặt Trăng."
+              ],
+              "coreKnowledge": [
+                "<strong>Lực ma sát:</strong> Ma sát nghỉ giữ vật đứng yên; ma sát trượt cản trở chuyển động trượt.",
+                "<strong>Năng lượng:</strong> Hóa năng, quang năng, điện năng, nhiệt năng... Có thể chuyển hóa từ dạng này sang dạng khác."
+              ],
+              "realLife": "Rãnh trên đế giày và lốp xe giúp tăng ma sát chống trơn trượt khi đi trời mưa.",
+              "simpleExplain": "Ma sát không phải lúc nào cũng xấu — không có ma sát thì ta không thể bước đi hay cầm nắm được!",
+              "advancedAnalysis": "Mặt Trăng quay quanh Trái Đất và phản chiếu ánh sáng Mặt Trời tạo ra các pha trăng tròn, trăng khuyết.",
+              "quickCheck": {
+                "question": "Chi tiết nào trên lốp xe đạp giúp tăng lực ma sát với mặt đường?",
+                "options": [
+                  "Các rãnh và khía trên lốp xe",
+                  "Bề mặt nhẵn bóng",
+                  "Van bơm hơi",
+                  "Nan hoa bánh xe"
+                ],
+                "answerIndex": 0,
+                "explain": "Các rãnh khía giúp tăng độ bám và ma sát chống trượt."
               }
             }
           ]
@@ -899,16 +1175,73 @@ window.APP_PACK = {
           "question": "Bào quan nào chỉ có ở tế bào thực vật giúp cây quang hợp?",
           "options": [
             "Nhân tế bào",
+            "Chất tế bào",
             "Màng tế bào",
-            "Lục lạp",
-            "Chất tế bào"
+            "Lục lạp"
           ],
-          "answer": 2,
+          "answer": 3,
           "hints": [
             "Bào quan này chứa sắc tố màu xanh lục.",
             "Giúp cây tổng hợp chất hữu cơ nhờ ánh sáng."
           ],
           "solution": "Lục lạp chứa chất diệp lục chỉ có ở tế bào thực vật."
+        },
+        {
+          "id": "k6-ex3",
+          "topicKey": "phep-do",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "Đơn vị đo chiều dài hợp pháp trong hệ SI là:",
+          "options": [
+            "Kilôgam (kg)",
+            "Giây (s)",
+            "Mét (m)",
+            "Niutơn (N)"
+          ],
+          "answer": 2,
+          "hints": [
+            "Kí hiệu là m.",
+            "Mét."
+          ],
+          "solution": "Đơn vị đo chiều dài trong hệ SI là mét (m)."
+        },
+        {
+          "id": "k6-ex4",
+          "topicKey": "te-bao-luc",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Một vật có khối lượng $6\\text{ kg}$ sẽ có trọng lượng bằng bao nhiêu Niutơn?",
+          "options": [
+            "$60\\text{ N}$",
+            "$6\\text{ N}$",
+            "$0{,}6\\text{ N}$",
+            "$600\\text{ N}$"
+          ],
+          "answer": 0,
+          "hints": [
+            "$P = 10 \\cdot m$.",
+            "$10 \\times 6 = ?$"
+          ],
+          "solution": "$P = 10 \\cdot 6 = 60\\text{ N}$."
+        },
+        {
+          "id": "k6-ex5",
+          "topicKey": "te-bao-luc",
+          "level": "Vận dụng",
+          "type": "Trắc nghiệm",
+          "question": "Khi bật quạt điện, điện năng chủ yếu chuyển hóa thành dạng năng lượng nào?",
+          "options": [
+            "Quang năng",
+            "Hóa năng",
+            "Cơ năng (làm quay cánh quạt) và một phần nhiệt năng",
+            "Năng lượng hạt nhân"
+          ],
+          "answer": 2,
+          "hints": [
+            "Cánh quạt quay tạo gió.",
+            "Cơ năng."
+          ],
+          "solution": "Quạt điện biến đổi điện năng chủ yếu thành cơ năng."
         }
       ],
       "exams": [
@@ -920,7 +1253,9 @@ window.APP_PACK = {
           "questions": [
             "k6-ex1",
             "k6-ex2",
-            "k6-adv1"
+            "k6-ex3",
+            "k6-ex4",
+            "k6-ex5"
           ]
         }
       ],
@@ -935,11 +1270,11 @@ window.APP_PACK = {
             "question": "Để tách muối ăn ra khỏi dung dịch nước muối, phương pháp phù hợp nhất là:",
             "options": [
               "Lọc qua giấy lọc",
-              "Dùng phễu chiết",
+              "Cô cạn (làm bay hơi nước)",
               "Dùng nam châm",
-              "Cô cạn (làm bay hơi nước)"
+              "Dùng phễu chiết"
             ],
-            "answer": 3,
+            "answer": 1,
             "hints": [
               "Muối ăn tan hoàn toàn trong nước nên không lọc được.",
               "Khi đun nóng, nước bay hơi hết còn lại tinh thể muối."
@@ -981,12 +1316,12 @@ window.APP_PACK = {
               "quickCheck": {
                 "question": "Kinh đô của nhà nước Văn Lang thời các Vua Hùng đặt ở đâu?",
                 "options": [
+                  "Thăng Long (Hà Nội)",
                   "Cổ Loa (Hà Nội)",
-                  "Phong Châu (Phú Thọ)",
                   "Hoa Lư (Ninh Bình)",
-                  "Thăng Long (Hà Nội)"
+                  "Phong Châu (Phú Thọ)"
                 ],
-                "answerIndex": 1,
+                "answerIndex": 3,
                 "explain": "Nhà nước Văn Lang đóng đô ở Phong Châu (nay thuộc Phú Thọ)."
               }
             },
@@ -1014,6 +1349,32 @@ window.APP_PACK = {
                 ],
                 "answerIndex": 0,
                 "explain": "Ngô Quyền chỉ huy trận Bạch Đằng năm 938 đánh bại quân Nam Hán."
+              }
+            },
+            {
+              "id": "ls6-b3",
+              "title": "Bài 3: Hy Lạp – La Mã cổ đại & Chuyển biến cuối thời Bắc thuộc",
+              "objectives": [
+                "Nêu thành tựu văn hóa Hy Lạp – La Mã (chữ cái Latinh, Thế vận hội Olympic, chữ số La Mã).",
+                "Hiểu chính sách đồng hóa và sức sống văn hóa Việt thời Bắc thuộc."
+              ],
+              "coreKnowledge": [
+                "<strong>Hy Lạp – La Mã:</strong> Sáng tạo hệ chữ cái a, b, c và chữ số La Mã ($I, V, X$); Thế vận hội Olympic cổ đại.",
+                "<strong>Khởi nghĩa tiêu biểu:</strong> Hai Bà Trưng (40), Bà Triệu (248), Lý Bí (542), Mai Thúc Loan, Phùng Hưng."
+              ],
+              "realLife": "Chữ số La Mã vẫn dùng trên mặt đồng hồ và đánh số chương sách giáo khoa hiện nay.",
+              "simpleExplain": "Dù bị đô hộ hơn 1000 năm, tổ tiên ta vẫn giữ tiếng nói, phong tục ăn trầu, nhuộm răng, làm bánh chưng bánh giầy.",
+              "advancedAnalysis": "Chiến thắng Bạch Đằng năm 938 kết thúc vĩnh viễn thời kỳ Bắc thuộc.",
+              "quickCheck": {
+                "question": "Chữ số I, V, X, L, C hiện nay là di sản của nền văn minh cổ đại nào?",
+                "options": [
+                  "Ai Cập",
+                  "La Mã cổ đại",
+                  "Lưỡng Hà",
+                  "Ấn Độ"
+                ],
+                "answerIndex": 1,
+                "explain": "Chữ số La Mã ($I, V, X, L, C, D, M$) là phát minh của người La Mã cổ đại."
               }
             }
           ]
@@ -1045,10 +1406,10 @@ window.APP_PACK = {
           "options": [
             "Lưỡng Hà",
             "Hy Lạp",
-            "Ai Cập",
-            "Ấn Độ"
+            "Ấn Độ",
+            "Ai Cập"
           ],
-          "answer": 2,
+          "answer": 3,
           "hints": [
             "Nền văn minh này gắn với dòng sông Nin ở châu Phi.",
             "Nổi tiếng với các Pha-ra-ông và Kim tự tháp."
@@ -1062,17 +1423,74 @@ window.APP_PACK = {
           "type": "Trắc nghiệm",
           "question": "Ý nghĩa lớn nhất của chiến thắng Bạch Đằng năm 938 là gì?",
           "options": [
-            "Chấm dứt hơn 1000 năm Bắc thuộc, mở ra kỉ nguyên độc lập tự chủ",
-            "Đánh bại hoàn toàn quân Nguyên Mông",
             "Thành lập nhà nước Văn Lang",
+            "Đánh bại hoàn toàn quân Nguyên Mông",
+            "Chấm dứt hơn 1000 năm Bắc thuộc, mở ra kỉ nguyên độc lập tự chủ",
             "Dời đô từ Hoa Lư ra Thăng Long"
           ],
-          "answer": 0,
+          "answer": 2,
           "hints": [
             "Trước năm 938, nước ta chịu ách đô hộ phương Bắc hơn 1000 năm.",
             "Sau năm 938, Ngô Quyền xưng vương và lập triều đại độc lập."
           ],
           "solution": "Chiến thắng Bạch Đằng 938 chấm dứt thời kỳ Bắc thuộc, mở ra thời kỳ độc lập tự chủ lâu dài."
+        },
+        {
+          "id": "ls6-ex3",
+          "topicKey": "co-dai-viet-nam",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "Nhà nước đầu tiên trong lịch sử Việt Nam là:",
+          "options": [
+            "Văn Lang",
+            "Âu Lạc",
+            "Vạn Xuân",
+            "Đại Cồ Việt"
+          ],
+          "answer": 0,
+          "hints": [
+            "Do các Vua Hùng lập nên.",
+            "Văn Lang."
+          ],
+          "solution": "Nhà nước Văn Lang thời Hùng Vương là nhà nước đầu tiên của nước ta."
+        },
+        {
+          "id": "ls6-ex4",
+          "topicKey": "co-dai-viet-nam",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Cuộc khởi nghĩa đầu tiên của nhân dân ta chống lại ách đô hộ phương Bắc (năm 40) do ai lãnh đạo?",
+          "options": [
+            "Bà Triệu",
+            "Lý Bí",
+            "Hai Bà Trưng",
+            "Ngô Quyền"
+          ],
+          "answer": 2,
+          "hints": [
+            "Trưng Trắc và Trưng Nhị.",
+            "Hai Bà Trưng."
+          ],
+          "solution": "Năm 40, Hai Bà Trưng phất cờ khởi nghĩa ở Hát Môn."
+        },
+        {
+          "id": "ls6-ex5",
+          "topicKey": "co-dai-viet-nam",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Năm 544, sau khi đánh đuổi quân Lương, Lý Bí đã đặt tên nước là gì?",
+          "options": [
+            "Văn Lang",
+            "Vạn Xuân",
+            "Âu Lạc",
+            "Đại Việt"
+          ],
+          "answer": 1,
+          "hints": [
+            "Mong đất nước trường tồn muôn mùa xuân.",
+            "Vạn Xuân."
+          ],
+          "solution": "Lý Bí lên ngôi Lý Nam Đế và đặt tên nước là Vạn Xuân."
         }
       ],
       "exams": [
@@ -1083,7 +1501,10 @@ window.APP_PACK = {
           "durationMin": 15,
           "questions": [
             "ls6-ex1",
-            "ls6-ex2"
+            "ls6-ex2",
+            "ls6-ex3",
+            "ls6-ex4",
+            "ls6-ex5"
           ]
         }
       ]
@@ -1121,13 +1542,63 @@ window.APP_PACK = {
               "quickCheck": {
                 "question": "Đường vĩ tuyến gốc $0^\\circ$ chia Trái Đất thành hai bán cầu Bắc và Nam là:",
                 "options": [
+                  "Vòng cực Nam",
                   "Đường kinh tuyến gốc",
-                  "Đường Xích đạo",
                   "Chí tuyến Bắc",
-                  "Vòng cực Nam"
+                  "Đường Xích đạo"
+                ],
+                "answerIndex": 3,
+                "explain": "Đường Xích đạo là vĩ tuyến $0^\\circ$ chia Trái Đất thành bán cầu Bắc và bán cầu Nam."
+              }
+            },
+            {
+              "id": "dl6-b2",
+              "title": "Bài 2: Cấu tạo Trái Đất, Núi lửa – Động đất & Khí hậu",
+              "objectives": [
+                "Nêu tên 3 lớp cấu tạo Trái Đất (vỏ, manti, nhân) và nguyên nhân động đất, núi lửa."
+              ],
+              "coreKnowledge": [
+                "<strong>3 lớp Trái Đất:</strong> Vỏ Trái Đất (ngoài cùng, mỏng nhất), Lớp Manti (ở giữa, dày nhất), Nhân Trái Đất (trong cùng).",
+                "<strong>Nội lực & Ngoại lực:</strong> Nội lực tạo núi cao, động đất, núi lửa; ngoại lực bào mòn, bồi tụ."
+              ],
+              "realLife": "Tìm hiểu quy tắc an toàn khi có động đất (chui xuống gầm bàn chắc chắn, tránh xa cửa kính).",
+              "simpleExplain": "Trái Đất giống quả trứng: vỏ ngoài mỏng, lòng trắng là lớp manti, lòng đỏ ở giữa là nhân!",
+              "advancedAnalysis": "Vỏ Trái Đất được cấu tạo từ các địa mảng di chuyển chậm trên lớp manti.",
+              "quickCheck": {
+                "question": "Lớp nào của Trái Đất mỏng nhất nhưng là nơi con người sinh sống?",
+                "options": [
+                  "Vỏ Trái Đất",
+                  "Lớp Manti",
+                  "Nhân Trái Đất",
+                  "Tầng đối lưu"
+                ],
+                "answerIndex": 0,
+                "explain": "Vỏ Trái Đất là lớp ngoài cùng, mỏng nhất, nơi tồn tại lục địa và đại dương."
+              }
+            },
+            {
+              "id": "dl6-b3",
+              "title": "Bài 3: Thủy quyển, Sông ngòi & Các đới khí hậu trên Trái Đất",
+              "objectives": [
+                "Phân biệt 3 đới khí hậu lớn (nóng, ôn hòa, lạnh) và vai trò của sông, hồ."
+              ],
+              "coreKnowledge": [
+                "<strong>3 đới khí hậu:</strong> Đới nóng (giữa 2 chí tuyến), 2 đới ôn hòa (từ chí tuyến đến vòng cực), 2 đới lạnh (từ vòng cực đến cực).",
+                "<strong>Thủy quyển:</strong> Đại dương chiếm khoảng $71\\%$ diện tích bề mặt Trái Đất."
+              ],
+              "realLife": "Tiết kiệm nước ngọt vì nước ngọt trên Trái Đất chiếm tỉ lệ rất nhỏ so với nước mặn đại dương.",
+              "simpleExplain": "Càng gần Xích đạo càng nóng, càng gần hai cực càng lạnh!",
+              "advancedAnalysis": "Tỉ lệ bản đồ $1 : 100.000$ nghĩa là $1\\text{ cm}$ trên bản đồ ứng với $100.000\\text{ cm} = 1\\text{ km}$ ngoài thực tế.",
+              "quickCheck": {
+                "question": "Trên bản đồ tỉ lệ $1 : 100.000$, khoảng cách $2\\text{ cm}$ ứng với bao nhiêu km ngoài thực tế?",
+                "options": [
+                  "$0{,}2\\text{ km}$",
+                  "$2\\text{ km}$",
+                  "$20\\text{ km}$",
+                  "$200\\text{ km}$"
                 ],
                 "answerIndex": 1,
-                "explain": "Đường Xích đạo là vĩ tuyến $0^\\circ$ chia Trái Đất thành bán cầu Bắc và bán cầu Nam."
+                "explain": "$2 \\times 100.000\\text{ cm} = 200.000\\text{ cm} = 2\\text{ km}$."
               }
             }
           ]
@@ -1157,11 +1628,11 @@ window.APP_PACK = {
           "question": "Bề mặt Trái Đất được chia thành bao nhiêu múi giờ?",
           "options": [
             "12 múi giờ",
-            "24 múi giờ",
             "30 múi giờ",
-            "360 múi giờ"
+            "360 múi giờ",
+            "24 múi giờ"
           ],
-          "answer": 1,
+          "answer": 3,
           "hints": [
             "Trái Đất tự quay 1 vòng mất 24 giờ.",
             "Mỗi giờ ứng với 1 múi giờ."
@@ -1186,6 +1657,63 @@ window.APP_PACK = {
             "Khu vực nội chí tuyến là đới nóng."
           ],
           "solution": "Việt Nam nằm trong đới nóng (khí hậu nhiệt đới ẩm gió mùa)."
+        },
+        {
+          "id": "dl6-ex3",
+          "topicKey": "trai-dat-ban-do",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "Chuyển động tự quay quanh trục của Trái Đất (mất 24 giờ) sinh ra hiện tượng nào?",
+          "options": [
+            "Ngày và đêm luân phiên nhau khắp nơi",
+            "Các mùa Xuân, Hạ, Thu, Đông",
+            "Nguyệt thực",
+            "Động đất"
+          ],
+          "answer": 0,
+          "hints": [
+            "Một nửa hướng về Mặt Trời là ngày, nửa còn lại là đêm.",
+            "Ngày và đêm luân phiên."
+          ],
+          "solution": "Trái Đất tự quay quanh trục tạo ra sự luân phiên ngày và đêm."
+        },
+        {
+          "id": "dl6-ex4",
+          "topicKey": "trai-dat-ban-do",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Trong 3 lớp cấu tạo của Trái Đất, lớp nào nằm ở trong cùng và có nhiệt độ cao nhất?",
+          "options": [
+            "Vỏ Trái Đất",
+            "Lớp Manti",
+            "Nhân Trái Đất",
+            "Khí quyển"
+          ],
+          "answer": 2,
+          "hints": [
+            "Nằm ở tâm Trái Đất.",
+            "Nhân Trái Đất."
+          ],
+          "solution": "Nhân Trái Đất nằm ở trong cùng, nhiệt độ rất cao."
+        },
+        {
+          "id": "dl6-ex5",
+          "topicKey": "trai-dat-ban-do",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Đại dương có diện tích lớn nhất trên Trái Đất là:",
+          "options": [
+            "Đại Tây Dương",
+            "Thái Bình Dương",
+            "Ấn Độ Dương",
+            "Bắc Băng Dương"
+          ],
+          "answer": 1,
+          "hints": [
+            "Nằm ở phía đông châu Á và Việt Nam.",
+            "Thái Bình Dương."
+          ],
+          "solution": "Thái Bình Dương là đại dương lớn nhất và sâu nhất thế giới."
         }
       ],
       "exams": [
@@ -1196,7 +1724,10 @@ window.APP_PACK = {
           "durationMin": 15,
           "questions": [
             "dl6-ex1",
-            "dl6-ex2"
+            "dl6-ex2",
+            "dl6-ex3",
+            "dl6-ex4",
+            "dl6-ex5"
           ]
         }
       ]
@@ -1240,6 +1771,30 @@ window.APP_PACK = {
                 ],
                 "answerIndex": 3,
                 "explain": "Chủ động sắp xếp việc học và dọn góc học tập thể hiện tính tự lập."
+              }
+            },
+            {
+              "id": "cd6-b2",
+              "title": "Bài 2: Yêu thương con người, Siêng năng kiên trì & Ứng phó nguy hiểm",
+              "objectives": [
+                "Biết thể hiện lòng nhân ái, rèn tính kiên trì và kĩ năng xử lí khi gặp nguy hiểm."
+              ],
+              "coreKnowledge": [
+                "<strong>Ứng phó nguy hiểm:</strong> Giữ bình tĩnh, tránh xa nguồn nguy hiểm và gọi người lớn hoặc số khẩn cấp ($111, 113, 114, 115$)."
+              ],
+              "realLife": "Ghi nhớ các số điện thoại khẩn cấp: 113 (Công an), 114 (Cứu hỏa), 115 (Cấp cứu).",
+              "simpleExplain": "Bình tĩnh và gọi đúng số khẩn cấp giúp bảo vệ an toàn cho bản thân và mọi người.",
+              "advancedAnalysis": "Phòng tránh đuối nước, tai nạn điện và xâm hại trên không gian mạng.",
+              "quickCheck": {
+                "question": "Khi xảy ra hỏa hoạn (cháy nổ), em cần gọi ngay số điện thoại khẩn cấp nào?",
+                "options": [
+                  "114",
+                  "113",
+                  "115",
+                  "111"
+                ],
+                "answerIndex": 0,
+                "explain": "Số 114 là đường dây nóng Cảnh sát Phòng cháy chữa cháy và Cứu nạn cứu hộ."
               }
             }
           ]
@@ -1296,6 +1851,82 @@ window.APP_PACK = {
             "Không bao che sai trái hay đổ lỗi."
           ],
           "solution": "Dũng cảm nhận lỗi khi làm sai là biểu hiện của tôn trọng sự thật."
+        },
+        {
+          "id": "cd6-ex2",
+          "topicKey": "pham-chat-quyen-tre-em",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Nhóm quyền nào của trẻ em bao gồm việc được học tập, vui chơi và phát triển năng khiếu?",
+          "options": [
+            "Quyền sống còn",
+            "Quyền tham gia",
+            "Quyền được bảo vệ",
+            "Quyền phát triển"
+          ],
+          "answer": 3,
+          "hints": [
+            "Gắn với học tập và phát triển năng khiếu.",
+            "Quyền phát triển."
+          ],
+          "solution": "Được học tập, vui chơi thuộc nhóm Quyền phát triển."
+        },
+        {
+          "id": "cd6-ex3",
+          "topicKey": "pham-chat-quyen-tre-em",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "Đâu là biểu hiện của tính siêng năng, kiên trì?",
+          "options": [
+            "Thấy bài khó liền bỏ cuộc",
+            "Chép bài bạn",
+            "Chăm chỉ ôn tập hằng ngày dù gặp bài toán khó vẫn cố gắng giải",
+            "Chỉ học khi sắp thi"
+          ],
+          "answer": 2,
+          "hints": [
+            "Kiên trì là không nản lòng trước khó khăn.",
+            "Chọn hành động tích cực."
+          ],
+          "solution": "Chăm chỉ học tập và không bỏ cuộc trước bài khó là siêng năng, kiên trì."
+        },
+        {
+          "id": "cd6-ex4",
+          "topicKey": "pham-chat-quyen-tre-em",
+          "level": "Vận dụng",
+          "type": "Trắc nghiệm",
+          "question": "Khi gặp người lạ rủ đi theo hoặc cho quà bất thường ngoài cổng trường, em cần làm gì?",
+          "options": [
+            "Từ chối, tránh xa và báo ngay cho bảo vệ, thầy cô hoặc bố mẹ",
+            "Nhận quà rồi giữ bí mật",
+            "Đi theo để xem có gì vui",
+            "Đứng nói chuyện riêng"
+          ],
+          "answer": 0,
+          "hints": [
+            "Kỹ năng ứng phó tình huống nguy hiểm.",
+            "Báo người lớn tin cậy."
+          ],
+          "solution": "Từ chối dứt khoát và báo cho bảo vệ, thầy cô, bố mẹ để đảm bảo an toàn."
+        },
+        {
+          "id": "cd6-ex5",
+          "topicKey": "pham-chat-quyen-tre-em",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Truyền thống tốt đẹp của gia đình, dòng họ cần được con cháu làm gì?",
+          "options": [
+            "Chỉ nhắc đến khi có lễ hội",
+            "Quên lãng theo thời gian",
+            "Giữ gìn, tự hào và phát huy bằng việc làm thiết thực",
+            "Không cần quan tâm"
+          ],
+          "answer": 2,
+          "hints": [
+            "Thái độ trân trọng truyền thống gia đình.",
+            "Giữ gìn và phát huy."
+          ],
+          "solution": "Mỗi người cần tự hào, giữ gìn và phát huy truyền thống tốt đẹp của gia đình, dòng họ."
         }
       ],
       "exams": [
@@ -1305,7 +1936,11 @@ window.APP_PACK = {
           "mode": "15 phút",
           "durationMin": 15,
           "questions": [
-            "cd6-ex1"
+            "cd6-ex1",
+            "cd6-ex2",
+            "cd6-ex3",
+            "cd6-ex4",
+            "cd6-ex5"
           ]
         }
       ]
@@ -1343,11 +1978,11 @@ window.APP_PACK = {
                 "question": "1 Byte bằng bao nhiêu bit?",
                 "options": [
                   "2 bit",
-                  "4 bit",
                   "8 bit",
+                  "4 bit",
                   "1024 bit"
                 ],
-                "answerIndex": 2,
+                "answerIndex": 1,
                 "explain": "Theo quy ước chuẩn trong Tin học, $1\\text{ Byte} = 8\\text{ bit}$."
               }
             },
@@ -1369,12 +2004,12 @@ window.APP_PACK = {
               "quickCheck": {
                 "question": "Trong sơ đồ khối thuật toán, hình nào dùng để biểu diễn phép kiểm tra điều kiện?",
                 "options": [
-                  "Hình thoi",
                   "Hình tròn",
+                  "Hình chữ nhật",
                   "Hình tam giác",
-                  "Hình chữ nhật"
+                  "Hình thoi"
                 ],
-                "answerIndex": 0,
+                "answerIndex": 3,
                 "explain": "Hình thoi biểu diễn điều kiện rẽ nhánh (Đúng/Sai)."
               }
             }
@@ -1406,17 +2041,93 @@ window.APP_PACK = {
           "type": "Trắc nghiệm",
           "question": "Máy tính sử dụng dãy kí hiệu nào để biểu diễn thông tin?",
           "options": [
-            "Chỉ các chữ cái A–Z",
-            "Các chữ số từ 0 đến 9",
             "Dãy bit gồm hai kí hiệu 0 và 1",
-            "Các nốt nhạc"
+            "Các chữ số từ 0 đến 9",
+            "Các nốt nhạc",
+            "Chỉ các chữ cái A–Z"
           ],
-          "answer": 2,
+          "answer": 0,
           "hints": [
             "Hệ nhị phân chỉ có 2 chữ số.",
             "Đó là 0 và 1."
           ],
           "solution": "Máy tính biểu diễn thông tin bằng dãy bit gồm 0 và 1."
+        },
+        {
+          "id": "th6-ex2",
+          "topicKey": "thong-tin-thuat-toan-6",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "1 Byte bằng bao nhiêu bit?",
+          "options": [
+            "4 bit",
+            "8 bit",
+            "16 bit",
+            "1024 bit"
+          ],
+          "answer": 1,
+          "hints": [
+            "Đơn vị cơ bản trong Tin học.",
+            "1 Byte = 8 bit."
+          ],
+          "solution": "1 Byte bằng 8 bit."
+        },
+        {
+          "id": "th6-ex3",
+          "topicKey": "thong-tin-thuat-toan-6",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Sắp xếp các đơn vị đo dữ liệu theo thứ tự tăng dần:",
+          "options": [
+            "MB < KB < GB < TB",
+            "TB < GB < MB < KB",
+            "GB < MB < KB < TB",
+            "KB < MB < GB < TB"
+          ],
+          "answer": 3,
+          "hints": [
+            "Kilo -> Mega -> Giga -> Tera.",
+            "Mỗi bậc hơn nhau 1024 lần."
+          ],
+          "solution": "Thứ tự tăng dần là KB < MB < GB < TB."
+        },
+        {
+          "id": "th6-ex4",
+          "topicKey": "thong-tin-thuat-toan-6",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Trong sơ đồ khối thuật toán, hình thoi dùng để biểu diễn bước nào?",
+          "options": [
+            "Bắt đầu / Kết thúc",
+            "Thao tác xử lí",
+            "Kiểm tra điều kiện (rẽ nhánh)",
+            "Nhập / Xuất dữ liệu"
+          ],
+          "answer": 2,
+          "hints": [
+            "Điều kiện Đúng/Sai.",
+            "Hình thoi."
+          ],
+          "solution": "Hình thoi biểu diễn phép kiểm tra điều kiện rẽ nhánh."
+        },
+        {
+          "id": "th6-ex5",
+          "topicKey": "thong-tin-thuat-toan-6",
+          "level": "Vận dụng",
+          "type": "Trắc nghiệm",
+          "question": "Mật khẩu nào sau đây có độ an toàn cao nhất?",
+          "options": [
+            "Lop6A@2026!",
+            "nguyenvana",
+            "123456",
+            "111111"
+          ],
+          "answer": 0,
+          "hints": [
+            "Mật khẩu mạnh gồm chữ hoa, chữ thường, số và kí tự đặc biệt.",
+            "Chọn mật khẩu phức tạp nhất."
+          ],
+          "solution": "'Lop6A@2026!' kết hợp chữ hoa, chữ thường, số và kí tự đặc biệt."
         }
       ],
       "exams": [
@@ -1426,7 +2137,11 @@ window.APP_PACK = {
           "mode": "15 phút",
           "durationMin": 15,
           "questions": [
-            "th6-ex1"
+            "th6-ex1",
+            "th6-ex2",
+            "th6-ex3",
+            "th6-ex4",
+            "th6-ex5"
           ]
         }
       ]
@@ -1471,6 +2186,31 @@ window.APP_PACK = {
                 ],
                 "answerIndex": 2,
                 "explain": "Đèn LED chuyển hóa hầu hết điện năng thành quang năng, ít tỏa nhiệt và rất bền."
+              }
+            },
+            {
+              "id": "cn6-b2",
+              "title": "Bài 2: Bảo quản thực phẩm & Sử dụng trang phục hợp lí",
+              "objectives": [
+                "Biết các phương pháp bảo quản, chế biến thực phẩm an toàn và chọn trang phục phù hợp."
+              ],
+              "coreKnowledge": [
+                "<strong>Chế biến thực phẩm:</strong> Phương pháp không dùng nhiệt (trộn dầu giấm, muối chua) và dùng nhiệt (luộc, hấp, xào, nướng).",
+                "<strong>Trang phục:</strong> Phù hợp lứa tuổi, thời tiết, hoạt động và gọn gàng sạch sẽ."
+              ],
+              "realLife": "Chọn trang phục vải cotton thoáng mát vào mùa hè và áo len/áo khoác giữ ấm vào mùa đông.",
+              "simpleExplain": "Ăn chín uống sôi và mặc đúng trang phục giúp cơ thể luôn khỏe mạnh, lịch sự.",
+              "advancedAnalysis": "Không để chung thực phẩm sống và thức ăn chín trong tủ lạnh để tránh nhiễm khuẩn chéo.",
+              "quickCheck": {
+                "question": "Loại vải nào thấm hút mồ hôi tốt, thoáng mát phù hợp mặc vào mùa hè?",
+                "options": [
+                  "Vải ni-lông dày",
+                  "Vải sợi bông (cotton)",
+                  "Vải dạ dày",
+                  "Vải len"
+                ],
+                "answerIndex": 1,
+                "explain": "Vải cotton (sợi bông) thoáng khí và thấm mồ hôi tốt."
               }
             }
           ]
@@ -1526,6 +2266,79 @@ window.APP_PACK = {
             "Chọn ý sai."
           ],
           "solution": "Ngôi nhà thông minh giúp tiết kiệm năng lượng chứ không gây tốn điện hơn."
+        },
+        {
+          "id": "cn6-ex2",
+          "topicKey": "cong-nghe-gia-dinh-6",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "Loại đèn nào tiết kiệm điện năng và có tuổi thọ cao nhất hiện nay?",
+          "options": [
+            "Đèn LED",
+            "Đèn sợi đốt",
+            "Đèn huỳnh quang",
+            "Đèn dầu"
+          ],
+          "answer": 0,
+          "hints": [
+            "Ít tỏa nhiệt, hiệu suất phát sáng cao.",
+            "Đèn LED."
+          ],
+          "solution": "Đèn LED tiết kiệm điện nhất và có tuổi thọ cao."
+        },
+        {
+          "id": "cn6-ex3",
+          "topicKey": "cong-nghe-gia-dinh-6",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Bộ phận nào của nồi cơm điện có nhiệm vụ truyền nhiệt trực tiếp làm chín cơm?",
+          "options": [
+            "Vỏ nồi",
+            "Mâm nhiệt",
+            "Nút gạt",
+            "Dây nguồn"
+          ],
+          "answer": 1,
+          "hints": [
+            "Nằm ở đáy nồi tiếp xúc với xoong.",
+            "Mâm nhiệt."
+          ],
+          "solution": "Mâm nhiệt sinh nhiệt để nấu chín cơm."
+        },
+        {
+          "id": "cn6-ex4",
+          "topicKey": "cong-nghe-gia-dinh-6",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Phương pháp bảo quản thực phẩm nào giữ được rau củ tươi lâu trong gia đình?",
+          "options": [
+            "Để cạnh bếp gas",
+            "Để ngoài trời nắng",
+            "Ngâm nước nóng",
+            "Bảo quản ở ngăn mát tủ lạnh đúng nhiệt độ"
+          ],
+          "answer": 3,
+          "hints": [
+            "Nhiệt độ thấp làm chậm sự phát triển của vi khuẩn.",
+            "Ngăn mát tủ lạnh."
+          ],
+          "solution": "Ngăn mát tủ lạnh giúp làm chậm quá trình hư hỏng thực phẩm."
+        },
+        {
+          "id": "cn6-ex5",
+          "topicKey": "cong-nghe-gia-dinh-6",
+          "level": "Vận dụng",
+          "type": "Điền đáp án",
+          "question": "Một bóng đèn có công suất $20\\text{ W}$ thắp sáng liên tục trong $5$ giờ. Điện năng tiêu thụ là bao nhiêu Wh?",
+          "accepts": [
+            "100",
+            "100 Wh"
+          ],
+          "hints": [
+            "Áp dụng $A = P \\cdot t$.",
+            "$20 \\times 5 = ?$"
+          ],
+          "solution": "$A = 20 \\times 5 = 100\\text{ Wh}$."
         }
       ],
       "exams": [
@@ -1535,7 +2348,11 @@ window.APP_PACK = {
           "mode": "15 phút",
           "durationMin": 15,
           "questions": [
-            "cn6-ex1"
+            "cn6-ex1",
+            "cn6-ex2",
+            "cn6-ex3",
+            "cn6-ex4",
+            "cn6-ex5"
           ]
         }
       ]

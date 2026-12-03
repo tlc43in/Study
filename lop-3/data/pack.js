@@ -501,7 +501,9 @@ window.APP_PACK = {
             "t3-ex1",
             "t3-ex2",
             "t3-ex3",
-            "t3-ex4"
+            "t3-ex4",
+            "t3-ex5",
+            "t3-ex6"
           ]
         },
         {
@@ -944,6 +946,25 @@ window.APP_PACK = {
             "Chọn đáp án tương ứng."
           ],
           "solution": "'Ngoài sân trường' là cụm từ chỉ nơi chốn nên trả lời cho câu hỏi 'Ở đâu?'."
+        },
+        {
+          "id": "tv3-ex5",
+          "topicKey": "kieu-cau-viet-doan",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Dấu hai chấm (:) đứng trước lời nói trực tiếp của nhân vật thường đi kèm với dấu nào?",
+          "options": [
+            "Dấu chấm hỏi",
+            "Dấu gạch ngang hoặc dấu ngoặc kép",
+            "Dấu chấm lửng",
+            "Dấu phẩy"
+          ],
+          "answer": 1,
+          "hints": [
+            "Khi dẫn lời thoại nhân vật.",
+            "Dấu gạch ngang đầu dòng hoặc ngoặc kép."
+          ],
+          "solution": "Dấu hai chấm báo hiệu lời nói nhân vật, đi kèm gạch ngang hoặc ngoặc kép."
         }
       ],
       "exams": [
@@ -956,7 +977,8 @@ window.APP_PACK = {
             "tv3-ex1",
             "tv3-ex2",
             "tv3-ex3",
-            "tv3-ex4"
+            "tv3-ex4",
+            "tv3-ex5"
           ]
         }
       ],
@@ -971,11 +993,11 @@ window.APP_PACK = {
             "question": "Trong câu 'Bà em tóc bạc phơ như mây trắng, hiền từ như cô tiên', có mấy hình ảnh so sánh?",
             "options": [
               "1 hình ảnh",
-              "2 hình ảnh",
+              "Không có hình ảnh nào",
               "3 hình ảnh",
-              "Không có hình ảnh nào"
+              "2 hình ảnh"
             ],
-            "answer": 1,
+            "answer": 3,
             "hints": [
               "Đếm số lần so sánh giữa hai sự vật/đặc điểm.",
               "(1) Tóc bạc phơ như mây trắng; (2) Hiền từ như cô tiên.",
@@ -1021,10 +1043,10 @@ window.APP_PACK = {
                 "options": [
                   "Nice to meet you.",
                   "My name's Nam.",
-                  "I'm fine, thanks.",
-                  "I'm eight years old."
+                  "I'm eight years old.",
+                  "I'm fine, thanks."
                 ],
-                "answerIndex": 3,
+                "answerIndex": 2,
                 "explain": "'How old are you?' dùng để hỏi tuổi, nên trả lời bằng 'I'm eight years old.'."
               }
             },
@@ -1046,12 +1068,12 @@ window.APP_PACK = {
               "quickCheck": {
                 "question": "Complete: 'What colour ______ the pencils?' – 'They're yellow.'",
                 "options": [
-                  "am",
-                  "is",
                   "are",
+                  "is",
+                  "am",
                   "do"
                 ],
-                "answerIndex": 2,
+                "answerIndex": 0,
                 "explain": "'the pencils' là danh từ số nhiều nên đi với động từ 'are'."
               }
             }
@@ -1082,12 +1104,12 @@ window.APP_PACK = {
               "quickCheck": {
                 "question": "Choose the correct sentence:",
                 "options": [
-                  "I'm playing football.",
-                  "I'm play football.",
                   "I playing football.",
+                  "I'm play football.",
+                  "I'm playing football.",
                   "I'm plays football."
                 ],
-                "answerIndex": 0,
+                "answerIndex": 2,
                 "explain": "Cấu trúc đang làm gì: 'I'm + V-ing' -> 'I'm playing football.'."
               }
             }
@@ -1145,11 +1167,11 @@ window.APP_PACK = {
           "question": "Odd one out (Tìm từ khác loại):",
           "options": [
             "ruler",
-            "pen",
             "yellow",
+            "pen",
             "notebook"
           ],
-          "answer": 2,
+          "answer": 1,
           "hints": [
             "pen, ruler, notebook đều là đồ dùng học tập.",
             "yellow là tên màu sắc.",
@@ -1165,11 +1187,11 @@ window.APP_PACK = {
           "question": "Choose the correct answer: 'Do you have ______ eraser?'",
           "options": [
             "a",
-            "an",
+            "are",
             "two",
-            "are"
+            "an"
           ],
-          "answer": 1,
+          "answer": 3,
           "hints": [
             "'eraser' là danh từ số ít bắt đầu bằng nguyên âm 'e'.",
             "Trước danh từ đếm được số ít bắt đầu bằng nguyên âm (u, e, o, a, i) dùng 'an'.",
@@ -1184,12 +1206,12 @@ window.APP_PACK = {
           "type": "Trắc nghiệm",
           "question": "'What is your mother's job?' – '________.'",
           "options": [
-            "She's in the kitchen.",
+            "She's a nurse.",
             "He's a doctor.",
             "She's thirty-five.",
-            "She's a nurse."
+            "She's in the kitchen."
           ],
-          "answer": 3,
+          "answer": 0,
           "hints": [
             "Câu hỏi về nghề nghiệp của mẹ (mother -> nữ -> She).",
             "Tìm câu trả lời chỉ nghề nghiệp và dùng 'She's'.",
@@ -1212,6 +1234,25 @@ window.APP_PACK = {
             "Thêm đuôi '-ing' vào 'draw'."
           ],
           "solution": "I am drawing a picture."
+        },
+        {
+          "id": "e3-ex5",
+          "topicKey": "greetings-school",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "'How old is your sister?' – '______ is ten years old.'",
+          "options": [
+            "He",
+            "She",
+            "It",
+            "They"
+          ],
+          "answer": 1,
+          "hints": [
+            "'sister' là chị/em gái (nữ).",
+            "Dùng 'She'."
+          ],
+          "solution": "'sister' dùng đại từ 'She'."
         }
       ],
       "exams": [
@@ -1224,7 +1265,8 @@ window.APP_PACK = {
             "e3-ex1",
             "e3-ex2",
             "e3-ex3",
-            "e3-ex4"
+            "e3-ex4",
+            "e3-ex5"
           ]
         }
       ],
@@ -1238,12 +1280,12 @@ window.APP_PACK = {
             "type": "Trắc nghiệm",
             "question": "Choose the right question for the answer: 'I have three goldfish.'",
             "options": [
-              "How many goldfish do you have?",
+              "Where are your goldfish?",
               "How old is your goldfish?",
               "What colour is your goldfish?",
-              "Where are your goldfish?"
+              "How many goldfish do you have?"
             ],
-            "answer": 0,
+            "answer": 3,
             "hints": [
               "Câu trả lời nói về số lượng (three).",
               "Hỏi số lượng dùng 'How many ... do you have?'.",
@@ -1288,11 +1330,11 @@ window.APP_PACK = {
                 "question": "Bộ phận nào của cây thực hiện quá trình quang hợp để tạo ra chất dinh dưỡng?",
                 "options": [
                   "Rễ cây",
-                  "Lá cây",
                   "Vỏ cây",
+                  "Lá cây",
                   "Hạt"
                 ],
-                "answerIndex": 1,
+                "answerIndex": 2,
                 "explain": "Lá cây chứa chất diệp lục giúp quang hợp dưới ánh sáng mặt trời."
               }
             },
@@ -1314,12 +1356,12 @@ window.APP_PACK = {
               "quickCheck": {
                 "question": "Cơ quan nào có vai trò co bóp để đẩy máu đi khắp cơ thể?",
                 "options": [
-                  "Thận",
+                  "Tim (cơ quan tuần hoàn)",
                   "Dạ dày",
                   "Phổi",
-                  "Tim (cơ quan tuần hoàn)"
+                  "Thận"
                 ],
-                "answerIndex": 3,
+                "answerIndex": 0,
                 "explain": "Tim thuộc cơ quan tuần hoàn, làm nhiệm vụ bơm máu đi nuôi cơ thể."
               }
             }
@@ -1410,12 +1452,12 @@ window.APP_PACK = {
           "type": "Trắc nghiệm",
           "question": "Bộ phận nào của cây giúp hút nước và muối khoáng từ đất?",
           "options": [
-            "Rễ cây",
             "Lá cây",
+            "Rễ cây",
             "Hoa",
             "Quả"
           ],
-          "answer": 0,
+          "answer": 1,
           "hints": [
             "Bộ phận này thường nằm sâu dưới mặt đất.",
             "Nó giúp cây đứng vững và hút nước.",
@@ -1432,10 +1474,10 @@ window.APP_PACK = {
           "options": [
             "Ăn thật nhiều đồ ngọt vào buổi tối",
             "Thức khuya xem ti vi, điện thoại",
-            "Ngủ đúng giờ, đủ giấc và đội mũ bảo hiểm khi đi xe máy",
-            "Không bao giờ vận động ngoài trời"
+            "Không bao giờ vận động ngoài trời",
+            "Ngủ đúng giờ, đủ giấc và đội mũ bảo hiểm khi đi xe máy"
           ],
-          "answer": 2,
+          "answer": 3,
           "hints": [
             "Não bộ cần được nghỉ ngơi và tránh va đập.",
             "Đội mũ bảo hiểm bảo vệ hộp sọ và não.",
@@ -1450,18 +1492,56 @@ window.APP_PACK = {
           "type": "Trắc nghiệm",
           "question": "Buổi sáng đứng quay mặt về phía Mặt Trời mọc thì trước mặt em là hướng nào?",
           "options": [
-            "Hướng Tây",
             "Hướng Đông",
+            "Hướng Tây",
             "Hướng Nam",
             "Hướng Bắc"
           ],
-          "answer": 1,
+          "answer": 0,
           "hints": [
             "Mặt Trời mọc ở một hướng cố định vào buổi sáng.",
             "Đông mọc, Tây lặn.",
             "Trước mặt em là hướng Đông."
           ],
           "solution": "Mặt Trời luôn mọc ở hướng Đông và lặn ở hướng Tây."
+        },
+        {
+          "id": "tn3-ex4",
+          "topicKey": "thuc-vat-co-the",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "Cơ quan nào của cơ thể biến đổi thức ăn thành chất dinh dưỡng?",
+          "options": [
+            "Cơ quan tuần hoàn",
+            "Cơ quan tiêu hóa",
+            "Cơ quan thần kinh",
+            "Cơ quan hô hấp"
+          ],
+          "answer": 1,
+          "hints": [
+            "Gồm miệng, dạ dày, ruột non...",
+            "Cơ quan tiêu hóa."
+          ],
+          "solution": "Cơ quan tiêu hóa biến đổi thức ăn thành chất dinh dưỡng."
+        },
+        {
+          "id": "tn3-ex5",
+          "topicKey": "trai-dat-bau-troi",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Mặt Trăng chuyển động quay quanh thiên thể nào?",
+          "options": [
+            "Sao Hỏa",
+            "Sao Mộc",
+            "Sao Kim",
+            "Trái Đất"
+          ],
+          "answer": 3,
+          "hints": [
+            "Mặt Trăng là vệ tinh tự nhiên của hành tinh chúng ta.",
+            "Trái Đất."
+          ],
+          "solution": "Mặt Trăng quay quanh Trái Đất."
         }
       ],
       "exams": [
@@ -1473,7 +1553,9 @@ window.APP_PACK = {
           "questions": [
             "tn3-ex1",
             "tn3-ex2",
-            "tn3-ex3"
+            "tn3-ex3",
+            "tn3-ex4",
+            "tn3-ex5"
           ]
         }
       ]
@@ -1512,10 +1594,10 @@ window.APP_PACK = {
                 "options": [
                   "Tránh mặt bạn ở lớp",
                   "Im lặng coi như không có chuyện gì",
-                  "Đổ lỗi cho người khác",
-                  "Nhắn báo sớm cho bạn biết lý do, xin lỗi và hẹn lại"
+                  "Nhắn báo sớm cho bạn biết lý do, xin lỗi và hẹn lại",
+                  "Đổ lỗi cho người khác"
                 ],
-                "answerIndex": 3,
+                "answerIndex": 2,
                 "explain": "Báo trước lý do chính đáng và xin lỗi chân thành là cách ứng xử có trách nhiệm."
               }
             },
@@ -1585,11 +1667,11 @@ window.APP_PACK = {
           "question": "Biểu hiện nào thể hiện tính ham học hỏi?",
           "options": [
             "Chỉ học thuộc lòng mà không cần hiểu",
-            "Đọc thêm sách ở thư viện và hỏi thầy cô khi chưa hiểu bài",
             "Giấu dốt, không dám hỏi ai",
+            "Đọc thêm sách ở thư viện và hỏi thầy cô khi chưa hiểu bài",
             "Chép bài của bạn cho nhanh"
           ],
-          "answer": 1,
+          "answer": 2,
           "hints": [
             "Ham học hỏi là chủ động tìm kiếm kiến thức mới.",
             "Hỏi thầy cô và đọc sách giúp mở mang hiểu biết.",
@@ -1605,17 +1687,74 @@ window.APP_PACK = {
           "question": "Vì sao cần tiết kiệm nước sạch và điện ở trường cũng như ở nhà?",
           "options": [
             "Vì chỉ người lớn mới cần tiết kiệm",
-            "Vì nước sạch không thể dùng để nấu ăn",
+            "Vì tài nguyên có hạn và giúp bảo vệ môi trường, giảm lãng phí",
             "Vì tắt đèn sẽ giúp phòng học tối hơn mãi mãi",
-            "Vì tài nguyên có hạn và giúp bảo vệ môi trường, giảm lãng phí"
+            "Vì nước sạch không thể dùng để nấu ăn"
           ],
-          "answer": 3,
+          "answer": 1,
           "hints": [
             "Điện và nước sạch đều tốn công sức và tài nguyên để tạo ra.",
             "Tắt điện khi ra khỏi phòng, khóa vòi nước sau khi rửa tay.",
             "Chọn đáp án nêu đúng ý nghĩa bảo vệ tài nguyên."
           ],
           "solution": "Tiết kiệm điện, nước giúp bảo vệ tài nguyên thiên nhiên và rèn thói quen sống văn minh."
+        },
+        {
+          "id": "dd3-ex3",
+          "topicKey": "hanh-vi-dao-duc",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "Đèn tín hiệu giao thông màu VÀNG báo hiệu điều gì?",
+          "options": [
+            "Đi thật nhanh qua ngã tư",
+            "Dừng hẳn lại giữa đường",
+            "Được phép đi tự do",
+            "Giảm tốc độ, chuẩn bị dừng lại trước vạch dừng"
+          ],
+          "answer": 3,
+          "hints": [
+            "Chuyển tiếp từ xanh sang đỏ.",
+            "Giảm tốc độ, chuẩn bị dừng."
+          ],
+          "solution": "Đèn vàng báo hiệu giảm tốc độ và chuẩn bị dừng lại."
+        },
+        {
+          "id": "dd3-ex4",
+          "topicKey": "hanh-vi-dao-duc",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Khi gặp bác hàng xóm lớn tuổi ở cầu thang, em nên làm gì?",
+          "options": [
+            "Lễ phép chào bác và nhường đường cho bác đi trước",
+            "Cúi mặt đi thẳng",
+            "Chạy vượt qua mặt bác",
+            "Nói to đùa nghịch"
+          ],
+          "answer": 0,
+          "hints": [
+            "Quan tâm, lễ phép với hàng xóm.",
+            "Chào và nhường đường."
+          ],
+          "solution": "Lễ phép chào hỏi và nhường đường là ứng xử văn minh với hàng xóm."
+        },
+        {
+          "id": "dd3-ex5",
+          "topicKey": "hanh-vi-dao-duc",
+          "level": "Vận dụng",
+          "type": "Trắc nghiệm",
+          "question": "Khi thấy bạn cùng lớp vứt rác ra sân trường, em nên góp ý thế nào?",
+          "options": [
+            "Mắng bạn thật to",
+            "Nhắc nhẹ nhàng để bạn bỏ rác vào thùng rác bảo vệ môi trường",
+            "Vứt thêm rác cùng bạn",
+            "Mặc kệ"
+          ],
+          "answer": 1,
+          "hints": [
+            "Góp ý lịch sự, tích cực.",
+            "Nhắc bạn bỏ rác vào thùng."
+          ],
+          "solution": "Nhắc nhở nhẹ nhàng giúp bạn sửa thói quen và giữ trường sạch đẹp."
         }
       ],
       "exams": [
@@ -1626,7 +1765,10 @@ window.APP_PACK = {
           "durationMin": 15,
           "questions": [
             "dd3-ex1",
-            "dd3-ex2"
+            "dd3-ex2",
+            "dd3-ex3",
+            "dd3-ex4",
+            "dd3-ex5"
           ]
         }
       ]
@@ -1665,10 +1807,10 @@ window.APP_PACK = {
                 "options": [
                   "Bàn phím",
                   "Màn hình",
-                  "Thân máy",
-                  "Chuột máy tính"
+                  "Chuột máy tính",
+                  "Thân máy"
                 ],
-                "answerIndex": 2,
+                "answerIndex": 3,
                 "explain": "Thân máy chứa bộ xử lí, bộ nhớ và các linh kiện trung tâm."
               }
             },
@@ -1690,12 +1832,12 @@ window.APP_PACK = {
               "quickCheck": {
                 "question": "Việc nào sau đây giúp bảo vệ an toàn thông tin cá nhân trên Internet?",
                 "options": [
-                  "Không cung cấp mật khẩu và địa chỉ nhà cho người lạ",
-                  "Gửi ảnh thẻ học sinh lên mạng cho mọi người xem",
                   "Bấm vào mọi đường link lạ nhận thưởng",
+                  "Gửi ảnh thẻ học sinh lên mạng cho mọi người xem",
+                  "Không cung cấp mật khẩu và địa chỉ nhà cho người lạ",
                   "Dùng mật khẩu là '123456' cho dễ nhớ"
                 ],
-                "answerIndex": 0,
+                "answerIndex": 2,
                 "explain": "Giữ bí mật mật khẩu và thông tin cá nhân là nguyên tắc an toàn quan trọng nhất."
               }
             }
@@ -1756,12 +1898,12 @@ window.APP_PACK = {
           "type": "Trắc nghiệm",
           "question": "Hai phím có gai (F và J) trên hàng phím cơ sở giúp đặt hai ngón tay nào?",
           "options": [
-            "Hai ngón út",
-            "Hai ngón cái",
             "Hai ngón trỏ",
+            "Hai ngón cái",
+            "Hai ngón út",
             "Hai ngón giữa"
           ],
-          "answer": 2,
+          "answer": 0,
           "hints": [
             "Sờ thử hai phím F và J sẽ thấy gờ nổi nhỏ.",
             "Hai ngón trỏ trái đặt lên F, ngón trỏ phải đặt lên J.",
@@ -1777,17 +1919,74 @@ window.APP_PACK = {
           "question": "Thao tác nào giúp tạo một thư mục mới trên màn hình Windows?",
           "options": [
             "Nháy đúp chuột vào biểu tượng Recycle Bin",
-            "Nháy nút phải chuột vào vùng trống → Chọn New → Chọn Folder",
             "Nhấn phím Space hai lần",
+            "Nháy nút phải chuột vào vùng trống → Chọn New → Chọn Folder",
             "Tắt nguồn máy tính và bật lại"
           ],
-          "answer": 1,
+          "answer": 2,
           "hints": [
             "Folder nghĩa là Thư mục.",
             "Trong menu chuột phải có mục New -> Folder.",
             "Chọn đáp án tương ứng."
           ],
           "solution": "Nháy nút phải chuột → New → Folder là cách nhanh để tạo thư mục mới."
+        },
+        {
+          "id": "th3-ex3",
+          "topicKey": "may-tinh-thu-muc",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "Khoảng cách an toàn từ mắt đến màn hình máy tính là bao nhiêu?",
+          "options": [
+            "10 – 20 cm",
+            "50 – 80 cm",
+            "2 – 3 mét",
+            "Sát vào màn hình"
+          ],
+          "answer": 1,
+          "hints": [
+            "Khoảng một cánh tay.",
+            "50 – 80 cm."
+          ],
+          "solution": "Giữ mắt cách màn hình 50–80 cm giúp bảo vệ thị lực."
+        },
+        {
+          "id": "th3-ex4",
+          "topicKey": "may-tinh-thu-muc",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Bộ phận nào dùng để di chuyển con trỏ trên màn hình máy tính?",
+          "options": [
+            "Màn hình",
+            "Loa",
+            "Máy in",
+            "Chuột máy tính"
+          ],
+          "answer": 3,
+          "hints": [
+            "Thiết bị cầm tay nháy chọn biểu tượng.",
+            "Chuột máy tính."
+          ],
+          "solution": "Chuột máy tính điều khiển con trỏ trên màn hình."
+        },
+        {
+          "id": "th3-ex5",
+          "topicKey": "may-tinh-thu-muc",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Trong phần mềm trình chiếu, phím chức năng nào thường dùng để bắt đầu trình chiếu từ trang đầu?",
+          "options": [
+            "F5",
+            "F1",
+            "Enter",
+            "Backspace"
+          ],
+          "answer": 0,
+          "hints": [
+            "Phím F5 trong PowerPoint.",
+            "F5."
+          ],
+          "solution": "Nhấn phím F5 để trình chiếu bài trình chiếu."
         }
       ],
       "exams": [
@@ -1798,7 +1997,10 @@ window.APP_PACK = {
           "durationMin": 15,
           "questions": [
             "th3-ex1",
-            "th3-ex2"
+            "th3-ex2",
+            "th3-ex3",
+            "th3-ex4",
+            "th3-ex5"
           ]
         }
       ]
@@ -1836,11 +2038,11 @@ window.APP_PACK = {
                 "question": "Với học sinh viết bằng tay phải, nên đặt đèn học ở phía nào để không bị bóng tay che chữ?",
                 "options": [
                   "Dưới gầm bàn",
-                  "Phía bên phải",
+                  "Phía bên trái",
                   "Ngay sau lưng",
-                  "Phía bên trái"
+                  "Phía bên phải"
                 ],
-                "answerIndex": 3,
+                "answerIndex": 1,
                 "explain": "Đặt đèn bên trái giúp ánh sáng chiếu chéo sang phải, không tạo bóng tay viết."
               }
             },
@@ -1922,12 +2124,12 @@ window.APP_PACK = {
           "type": "Trắc nghiệm",
           "question": "Hành động nào sau đây gây mất an toàn khi sử dụng đồ điện trong nhà?",
           "options": [
-            "Dùng tay ướt chạm vào công tắc hoặc ổ cắm điện",
+            "Đặt đèn học ở nơi bằng phẳng, chắc chắn",
             "Nhờ người lớn cắm phích điện khi cần",
             "Tắt quạt và rút phích cắm khi không sử dụng",
-            "Đặt đèn học ở nơi bằng phẳng, chắc chắn"
+            "Dùng tay ướt chạm vào công tắc hoặc ổ cắm điện"
           ],
-          "answer": 0,
+          "answer": 3,
           "hints": [
             "Nước dẫn điện rất nguy hiểm.",
             "Tay ướt chạm vào ổ điện dễ bị điện giật.",
@@ -1943,17 +2145,74 @@ window.APP_PACK = {
           "question": "Biển báo giao thông hình tròn, viền đỏ, nền trắng, ở giữa có hình người đi bộ bị gạch chéo màu đỏ có ý nghĩa gì?",
           "options": [
             "Đường dành cho người đi bộ",
-            "Cấm người đi bộ",
             "Nơi đỗ xe đạp",
+            "Cấm người đi bộ",
             "Báo hiệu sắp đến trường học"
           ],
-          "answer": 1,
+          "answer": 2,
           "hints": [
             "Biển tròn viền đỏ là biển báo cấm.",
             "Hình bên trong là người đi bộ bị gạch chéo.",
             "Ý nghĩa là cấm người đi bộ."
           ],
           "solution": "Biển tròn viền đỏ có gạch chéo hình người đi bộ là biển 'Cấm người đi bộ'."
+        },
+        {
+          "id": "cn3-ex3",
+          "topicKey": "cong-nghe-doi-song",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "Khi xem ti vi ở nhà, khoảng cách ngồi xem hợp lí nhất là:",
+          "options": [
+            "Cách màn hình khoảng 2 – 3 mét tùy kích thước màn hình",
+            "Ngồi sát màn hình 30 cm",
+            "Tắt hết đèn tối om rồi xem sát màn hình",
+            "Nằm ngửa ngay dưới ti vi"
+          ],
+          "answer": 0,
+          "hints": [
+            "Bảo vệ mắt khỏi ánh sáng xanh và mỏi mắt.",
+            "2 – 3 mét."
+          ],
+          "solution": "Ngồi cách ti vi khoảng 2–3 mét giúp bảo vệ mắt."
+        },
+        {
+          "id": "cn3-ex4",
+          "topicKey": "cong-nghe-doi-song",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Biển báo tam giác đều, viền đỏ, nền vàng thuộc nhóm biển báo nào?",
+          "options": [
+            "Biển báo cấm",
+            "Biển hiệu lệnh",
+            "Biển báo nguy hiểm",
+            "Biển chỉ dẫn"
+          ],
+          "answer": 2,
+          "hints": [
+            "Hình tam giác vàng viền đỏ cảnh báo nguy hiểm.",
+            "Biển báo nguy hiểm."
+          ],
+          "solution": "Biển tam giác viền đỏ nền vàng là biển báo nguy hiểm."
+        },
+        {
+          "id": "cn3-ex5",
+          "topicKey": "cong-nghe-doi-song",
+          "level": "Vận dụng",
+          "type": "Trắc nghiệm",
+          "question": "Sau khi dùng kéo cắt giấy làm đồ dùng học tập xong, em cần làm gì?",
+          "options": [
+            "Để kéo mở mũi nhọn trên ghế ngồi",
+            "Gập/đậy nắp an toàn cất kéo vào hộp và thu dọn giấy vụn",
+            "Vứt giấy vụn xuống gầm bàn",
+            "Chạy nhảy khi đang cầm kéo"
+          ],
+          "answer": 1,
+          "hints": [
+            "An toàn và gọn gàng.",
+            "Cất kéo an toàn và dọn giấy vụn."
+          ],
+          "solution": "Cất kéo an toàn và dọn sạch giấy vụn giúp phòng tránh tai nạn."
         }
       ],
       "exams": [
@@ -1964,7 +2223,10 @@ window.APP_PACK = {
           "durationMin": 15,
           "questions": [
             "cn3-ex1",
-            "cn3-ex2"
+            "cn3-ex2",
+            "cn3-ex3",
+            "cn3-ex4",
+            "cn3-ex5"
           ]
         }
       ]
