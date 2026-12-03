@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "StudyAI Lớp 2 – Kết Nối Tri Thức",
+  "version": "1.1.0",
+  "description": "StudyAI Lớp 2 – Kết Nối Tri Thức (Lớp 2 – Kết nối tri thức)",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_title": "StudyAI Lớp 2 – Kết Nối Tri Thức",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light" data-font="md">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'" />
+  <title>StudyAI Lớp 2 – Kết Nối Tri Thức</title>
+  <meta name="theme-color" content="#8b5cf6" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/png" href="icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <link rel="stylesheet" href="vendor/katex/katex.min.css" />
+  <script defer src="vendor/katex/katex.min.js"></script>
+  <script defer src="vendor/katex/auto-render.min.js"></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="top-header">
+      <div class="brand-wrap">
+        <button id="subject-sidebar-toggle" class="icon-btn mobile-only" aria-label="Mở danh sách môn học">📚</button>
+        <div id="brand-logo" class="brand-logo">🎓</div>
+        <div class="brand-text">
+          <h1 id="app-title">StudyAI Lớp 2 – Kết Nối Tri Thức</h1>
+          <span id="app-subtitle">Lớp 2 • Kết nối tri thức</span>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <div class="streak-pill" title="Chuỗi ngày học liên tục">
+          <span>🔥</span><strong id="header-streak">1</strong><span>ngày</span>
+        </div>
+        <button id="pwa-install-btn" class="chip-btn" style="display:none;" title="Cài ứng dụng về máy">📲 Cài App</button>
+        <button id="font-size-btn" class="chip-btn" title="Thay đổi cỡ chữ" aria-label="Thay đổi cỡ chữ">Aa</button>
+        <button id="theme-toggle-btn" class="chip-btn" title="Chuyển Sáng / Tối" aria-label="Chuyển giao diện sáng / tối">🌙</button>
+        <button id="assistant-toggle-btn" class="btn btn-primary btn-sm">🤖 Trợ lý</button>
+        <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Mở menu điều hướng">☰</button>
+      </div>
+    </header>
+
+    <div class="workspace-frame">
+      <aside id="subject-sidebar" class="subject-sidebar" aria-label="Danh sách môn học"></aside>
+      <div class="subject-workspace">
+        <nav id="main-nav" class="main-nav"></nav>
+        <main id="main-content" class="main-content" tabindex="-1"></main>
+      </div>
+    </div>
+
+    <aside id="assistant-drawer" class="assistant-drawer" aria-hidden="true">
+      <div class="assistant-header">
+        <div>
+          <h3>🤖 Trợ lý Học tập</h3>
+          <small id="assistant-sub">Hỗ trợ theo dữ liệu môn đang học</small>
+        </div>
+        <button id="assistant-close-btn" class="icon-btn" aria-label="Đóng">✕</button>
+      </div>
+      <div id="assistant-messages" class="assistant-messages" aria-live="polite"></div>
+      <form id="assistant-form" class="assistant-form">
+        <input id="assistant-input" type="text" aria-label="Câu hỏi cho trợ lý" placeholder="Hỏi khái niệm, bài tập hoặc gõ 'câu hỏi'..." autocomplete="off" />
+        <button type="submit" class="btn btn-primary">Gửi</button>
+      </form>
+    </aside>
+  </div>
+
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script src="data/pack.js"></script>
+  <script src="js/universal-sims.js"></script>
+  <script src="js/universal-app.js"></script>
+</body>
+</html>
