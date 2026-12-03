@@ -240,7 +240,7 @@ window.APP_PACK = {
           "topicKey": "so-huu-ti-thuc",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
-          "question": "Giá trị của -2^4$ là:",
+          "question": "Giá trị của $(-2)^4$ là:",
           "options": [
             "-16",
             "16",
@@ -250,9 +250,9 @@ window.APP_PACK = {
           "answer": 1,
           "hints": [
             "Lũy thừa bậc chẵn của số âm cho kết quả dương.",
-            "2^4 = 16."
+            "$2^4 = 16$."
           ],
-          "solution": "(-2)^4 = 16."
+          "solution": "$(-2)^4 = 16$."
         },
         {
           "id": "t7-ex4",

@@ -161,59 +161,133 @@ window.APP_PACK = {
         },
         {
           "id": "t1-c3",
-          "week": "Tập 2 • Chủ đề 6 – 9",
-          "title": "Chủ đề 6–9: Các số đến 100, Cộng trừ không nhớ, Đo độ dài & Thời gian",
+          "week": "Tập 2 • Chủ đề 6",
+          "title": "Chủ đề 6: Các số đến 100",
           "topicKey": "so-pham-vi-100",
-          "description": "Số có hai chữ số, cộng trừ không nhớ phạm vi 100, đo độ dài cm, xem giờ đúng và các ngày trong tuần.",
+          "description": "Bài 21–24 SGK Toán 1 KNTT: Số có hai chữ số, so sánh số có hai chữ số, bảng các số từ 1 đến 100.",
           "lessons": [
             {
               "id": "t1-b6",
-              "title": "Chủ đề 6 & 7: Chục, Đơn vị & Cộng trừ trong phạm vi 100",
+              "title": "Bài 21–24: Số có hai chữ số & So sánh số đến 100",
               "objectives": [
-                "Đọc viết số có hai chữ số; đặt tính cộng trừ không nhớ trong phạm vi 100."
+                "Đọc, viết, so sánh được các số có hai chữ số theo hàng chục và hàng đơn vị."
               ],
               "coreKnowledge": [
                 "<strong>Cấu tạo số:</strong> $35$ gồm $3$ chục và $5$ đơn vị ($35 = 30 + 5$).",
-                "<strong>Đặt tính:</strong> Hàng đơn vị thẳng hàng đơn vị, hàng chục thẳng hàng chục, tính từ phải sang trái."
+                "<strong>So sánh:</strong> So sánh hàng chục trước; nếu hàng chục bằng nhau thì so sánh hàng đơn vị."
               ],
-              "realLife": "Đọc số trang sách, tính tổng tiền hai món đồ nhỏ.",
-              "simpleExplain": "Tính hàng đơn vị trước, hàng chục sau!",
+              "realLife": "Đọc số trang sách, số nhà từ 1 đến 100.",
+              "simpleExplain": "Số nào có hàng chục lớn hơn thì lớn hơn!",
               "advancedAnalysis": "Số bé nhất có hai chữ số là $10$, số lớn nhất có hai chữ số là $99$.",
               "quickCheck": {
                 "question": "Số gồm 6 chục và 4 đơn vị là:",
                 "options": [
                   "46",
-                  "64",
                   "60",
+                  "64",
                   "40"
                 ],
-                "answerIndex": 1,
+                "answerIndex": 2,
                 "explain": "6 chục và 4 đơn vị viết là 64."
               }
-            },
+            }
+          ]
+        },
+        {
+          "id": "t1-c4",
+          "week": "Tập 2 • Chủ đề 7",
+          "title": "Chủ đề 7: Độ dài và đo độ dài",
+          "topicKey": "so-pham-vi-100",
+          "description": "Bài 25–28 SGK Toán 1 KNTT: Dài hơn/ngắn hơn, đơn vị đo độ dài (cm), thực hành ước lượng và đo độ dài.",
+          "lessons": [
             {
               "id": "t1-b7",
-              "title": "Chủ đề 8: Đo độ dài (cm), Xem giờ đúng & Ngày trong tuần",
+              "title": "Bài 25–28: Đo độ dài (cm)",
               "objectives": [
-                "Biết đo độ dài bằng thước có vạch xăng-ti-mét (cm).",
-                "Xem được giờ đúng trên đồng hồ và nhớ 7 ngày trong tuần."
+                "Nhận biết dài hơn, ngắn hơn và đo được độ dài bằng thước thẳng có vạch xăng-ti-mét (cm)."
               ],
               "coreKnowledge": [
-                "<strong>Đo độ dài (cm):</strong> Đặt vạch số 0 trùng với một đầu của vật.",
-                "<strong>Xem giờ đúng:</strong> Kim dài chỉ số 12, kim ngắn chỉ số nào thì là bấy nhiêu giờ đúng."
+                "<strong>Đơn vị xăng-ti-mét (cm):</strong> Đặt vạch số 0 của thước trùng với một đầu của vật cần đo."
               ],
-              "realLife": "Đo chiều dài chiếc bút chì là $15\\text{ cm}$; 7 giờ sáng em đi học.",
-              "simpleExplain": "Khi kim dài chỉ đúng số 12, kim ngắn chỉ số 8 thì đồng hồ chỉ 8 giờ đúng!",
-              "advancedAnalysis": "Một tuần có 7 ngày từ Thứ Hai đến Chủ Nhật.",
+              "realLife": "Đo chiều dài chiếc bút chì là $15\\text{ cm}$.",
+              "simpleExplain": "Luôn đặt một đầu vật đúng ngay vạch số 0 của thước kẻ!",
+              "advancedAnalysis": "Cộng/trừ độ dài cùng đơn vị cm giống cộng/trừ số tự nhiên rồi viết thêm chữ cm.",
+              "quickCheck": {
+                "question": "Đơn vị đo độ dài được học trong Toán 1 (KNTT) là:",
+                "options": [
+                  "ki-lô-gam (kg)",
+                  "xăng-ti-mét (cm)",
+                  "lít (l)",
+                  "giờ"
+                ],
+                "answerIndex": 1,
+                "explain": "Xăng-ti-mét (cm) là đơn vị đo độ dài học ở lớp 1."
+              }
+            }
+          ]
+        },
+        {
+          "id": "t1-c5",
+          "week": "Tập 2 • Chủ đề 8",
+          "title": "Chủ đề 8: Phép cộng, phép trừ (không nhớ) trong phạm vi 100",
+          "topicKey": "so-pham-vi-100",
+          "description": "Bài 29–33 SGK Toán 1 KNTT: Cộng trừ số có hai chữ số với số có một/hai chữ số (không nhớ).",
+          "lessons": [
+            {
+              "id": "t1-b8",
+              "title": "Bài 29–33: Đặt tính Cộng, Trừ không nhớ trong phạm vi 100",
+              "objectives": [
+                "Đặt tính và tính đúng phép cộng, phép trừ không nhớ trong phạm vi 100."
+              ],
+              "coreKnowledge": [
+                "<strong>Đặt tính:</strong> Hàng đơn vị thẳng hàng đơn vị, hàng chục thẳng hàng chục, tính từ phải sang trái."
+              ],
+              "realLife": "Tính tổng số quyển vở của cả hai tổ ($24 + 15 = 39$ quyển).",
+              "simpleExplain": "Cộng trừ hàng đơn vị trước, hàng chục sau!",
+              "advancedAnalysis": "Kiểm tra lại bằng phép tính ngược (cộng xong thử lại bằng trừ).",
+              "quickCheck": {
+                "question": "Kết quả của phép tính $53 + 24$ là:",
+                "options": [
+                  "76",
+                  "77",
+                  "87",
+                  "67"
+                ],
+                "answerIndex": 1,
+                "explain": "$3 + 4 = 7$; $5 + 2 = 7 \\Rightarrow 77$."
+              }
+            }
+          ]
+        },
+        {
+          "id": "t1-c6",
+          "week": "Tập 2 • Chủ đề 9 & 10",
+          "title": "Chủ đề 9 & 10: Thời gian, giờ, lịch & Ôn tập cuối năm",
+          "topicKey": "so-pham-vi-100",
+          "description": "Bài 34–41 SGK Toán 1 KNTT: Xem giờ đúng trên đồng hồ, các ngày trong tuần và ôn tập cuối năm.",
+          "lessons": [
+            {
+              "id": "t1-b9",
+              "title": "Bài 34–37: Xem giờ đúng & Các ngày trong tuần",
+              "objectives": [
+                "Xem được giờ đúng trên đồng hồ và biết 7 ngày trong một tuần lễ."
+              ],
+              "coreKnowledge": [
+                "<strong>Xem giờ đúng:</strong> Kim dài chỉ số 12, kim ngắn chỉ số nào là bấy nhiêu giờ đúng.",
+                "<strong>Tuần lễ:</strong> 7 ngày từ Thứ Hai đến Chủ Nhật."
+              ],
+              "realLife": "7 giờ sáng đi học, 11 giờ trưa ăn cơm.",
+              "simpleExplain": "Kim dài chỉ số 12, kim ngắn chỉ số 9 là 9 giờ đúng!",
+              "advancedAnalysis": "Thực hành xem tờ lịch hằng ngày để biết hôm nay thứ mấy, ngày bao nhiêu.",
               "quickCheck": {
                 "question": "Khi kim dài chỉ số 12, kim ngắn chỉ số 9 thì đồng hồ chỉ mấy giờ?",
                 "options": [
                   "12 giờ",
-                  "6 giờ",
+                  "9 giờ",
                   "3 giờ",
-                  "9 giờ"
+                  "6 giờ"
                 ],
-                "answerIndex": 3,
+                "answerIndex": 1,
                 "explain": "Kim ngắn chỉ số 9, kim dài chỉ số 12 là 9 giờ đúng."
               }
             }
@@ -669,7 +743,7 @@ window.APP_PACK = {
             "cái kìm",
             "con cén",
             "ngỉ ngơi",
-            "gà gô"
+            "ghà gô"
           ],
           "answer": 0,
           "hints": [

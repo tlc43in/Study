@@ -875,19 +875,19 @@ window.APP_PACK = {
           "topicKey": "english-2",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
-          "question": "Odd one out (Tìm từ khác loại): 'apple, banana, milk, kite'",
+          "question": "Odd one out (Tìm từ khác loại): 'apple, banana, orange, kite'",
           "options": [
             "apple",
             "banana",
             "kite",
-            "milk"
+            "orange"
           ],
           "answer": 2,
           "hints": [
-            "apple, banana, milk là đồ ăn uống.",
+            "apple, banana, orange đều là tên các loại trái cây.",
             "kite là cái diều (đồ chơi)."
           ],
-          "solution": "'kite' là đồ chơi, các từ còn lại là đồ ăn/thức uống."
+          "solution": "'kite' là đồ chơi, ba từ còn lại là trái cây."
         }
       ],
       "exams": [

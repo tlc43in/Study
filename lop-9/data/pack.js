@@ -1298,7 +1298,7 @@ window.APP_PACK = {
               ],
               "coreKnowledge": [
                 "<strong>Chuyển dịch cơ cấu:</strong> Giảm tỉ trọng Nông – Lâm – Thủy sản, tăng tỉ trọng Công nghiệp – Xây dựng và Dịch vụ.",
-                "<strong>Đông Nam Bộ:</strong> Vùng phát triển công nghiệp – dịch vụ năng động hàng đầu cả nước (TP.HCM, Bình Dương, Đồng Nai).",
+                "<strong>Đông Nam Bộ:</strong> Vùng phát triển công nghiệp – dịch vụ năng động hàng đầu cả nước (TP.HCM mới sau hợp nhất Bình Dương & Bà Rịa – Vũng Tàu, Đồng Nai, Tây Ninh).",
                 "<strong>Đồng bằng sông Cửu Long:</strong> Vùng sản xuất lương thực (lúa gạo) và thủy sản lớn nhất Việt Nam."
               ],
               "realLife": "Gạo ST25 và trái cây miền Tây xuất khẩu đi nhiều nước trên thế giới.",
