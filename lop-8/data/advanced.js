@@ -250,7 +250,7 @@ window.MATH8_DATA.advanced = {
       title: "Chứng minh biểu thức không phụ thuộc biến",
       question: "Chứng minh $K = \\frac{x^2+y^2}{x^2-y^2}$ biết $\\frac{x^2+y^2}{x^2-y^2} + \\frac{x^2-y^2}{x^2+y^2} = k$ (hằng số) thì $\\frac{x^4+y^4}{x^4-y^4}$ cũng là hằng số.",
       hint: "Đặt $t = \\frac{x^2+y^2}{x^2-y^2}$ và bình phương.",
-      solution: "Ta có $\\frac{x^4+y^4}{x^4-y^4} = \\frac{1}{2}\\left(\\frac{x^2+y^2}{x^2-y^2} + \\frac{x^2-y^2}{x^2+y^2}\\right)$? Kiểm tra: $\\frac{(x^2+y^2)^2 + (x^2-y^2)^2}{(x^2-y^2)(x^2+y^2)} = \\frac{2(x^4+y^4)}{x^4-y^4}$. Vậy $\\frac{x^4+y^4}{x^4-y^4} = \\frac{k}{2}$ (không đổi).",
+      solution: "Ta có $\\frac{x^2+y^2}{x^2-y^2} + \\frac{x^2-y^2}{x^2+y^2} = \\frac{(x^2+y^2)^2 + (x^2-y^2)^2}{(x^2-y^2)(x^2+y^2)} = \\frac{2(x^4+y^4)}{x^4-y^4} = k$. Suy ra $\\frac{x^4+y^4}{x^4-y^4} = \\frac{k}{2}$ (là hằng số, không đổi).",
       techniqueNote: "Dùng hằng đẳng thức $(A+B)^2 + (A-B)^2 = 2(A^2+B^2)$."
     },
     {
@@ -342,7 +342,7 @@ window.MATH8_DATA.advanced = {
       title: "PT nghiệm nguyên dùng tính chất chia hết",
       question: "Tìm nghiệm nguyên của phương trình $x^2 - 4y^2 = 7$.",
       hint: "Phân tích $(x - 2y)(x + 2y) = 7$.",
-      solution: "Vì $7$ nguyên tố, xét 4 trường hợp ước của $7$: $x-2y=1, x+2y=7 \\Rightarrow x=4, y=\\frac{3}{2}$ (loại? Khoan: $x-2y$ và $x+2y$ cùng tính chẵn lẻ và hiệu là $4y$ chia hết $4$!). Thử lại: $(x+2y)-(x-2y) = 4y$. Trong các cặp $(1,7)$ hiệu là $6$ không chia hết $4$; $(7,1)$ hiệu $-6$; $(-1,-7)$ hiệu $-6$; $(-7,-1)$ hiệu $6$. Vậy PT VÔ NGHIỆM nguyên!",
+      solution: "Phương trình tương đương $(x - 2y)(x + 2y) = 7$. Ta nhận thấy $(x + 2y) - (x - 2y) = 4y$ luôn chia hết cho $4$. Xét các cặp ước của $7$: $(1; 7)$, $(7; 1)$, $(-1; -7)$, $(-7; -1)$ đều có hiệu bằng $\\pm 6$, không chia hết cho $4$. Vậy phương trình vô nghiệm nguyên.",
       techniqueNote: "Kiểm tra đồng dư (mod 4) giúp kết luận vô nghiệm cực nhanh: $x^2 \\equiv 0,1 \\pmod 4$, $-4y^2 \\equiv 0 \\pmod 4$, trong khi $7 \\equiv 3 \\pmod 4$!"
     },
     {
@@ -777,7 +777,7 @@ window.MATH8_DATA.advanced = {
       title: "Đường thẳng Euler sơ cấp",
       question: "Cho $\\triangle ABC$ nhọn, trực tâm $H$, trọng tâm $G$, giao điểm 3 đường trung trực là $O$. Chứng minh $O, G, H$ thẳng hàng và $GH = 2GO$.",
       hint: "Gọi $M$ là trung điểm $BC$, $A'$ đối xứng $A$ qua $O$ (hoặc dùng trung điểm $N$ của $AC$ và $OM \\parallel AH$).",
-      solution: "Dựng hình bình hành $BHCK$? Cách lớp 8: Chứng minh $AH = 2OM$ (bằng trung điểm $P$ của $AH$ hoặc tam giác đồng dạng $\\triangle AHG \\sim \\triangle MOG$). Ta có $AH \\parallel OM$, $\\frac{AG}{GM} = 2 = \\frac{AH}{OM}$ và $\\widehat{HAG} = \\widehat{OMG} \\Rightarrow \\triangle AHG \\sim \\triangle MOG$ (c.g.c) $\\Rightarrow \\widehat{AGH} = \\widehat{MGO} \\Rightarrow H, G, O$ thẳng hàng và $GH = 2GO$.",
+      solution: "Gọi $M, N$ lần lượt là trung điểm của $BC, AC$. Do $OM \\perp BC$ và $AH \\perp BC$ nên $OM \\parallel AH$; tương tự $ON \\parallel BH$. Lấy $P, Q$ là trung điểm của $AH, BH$ thì $PQ$ là đường trung bình của $\\triangle HAB$ nên $PQ \\parallel AB$ và $PQ = \\frac{1}{2}AB$. Mặt khác $MN$ là đường trung bình của $\\triangle CAB$ nên $MN \\parallel AB$ và $MN = \\frac{1}{2}AB$, suy ra $\\triangle PQH = \\triangle MNO$ (g.c.g) $\\Rightarrow PH = OM \\Rightarrow AH = 2OM$. Xét $\\triangle AHG$ và $\\triangle MOG$ có $\\widehat{HAG} = \\widehat{OMG}$ (so le trong do $AH \\parallel OM$) và $\\frac{AG}{GM} = 2 = \\frac{AH}{OM}$, suy ra $\\triangle AHG \\sim \\triangle MOG$ (c.g.c). Do đó $\\widehat{AGH} = \\widehat{MGO}$, suy ra $H, G, O$ thẳng hàng và $GH = 2GO$.",
       techniqueNote: "Đường thẳng Euler đi qua $O, G, H$ với tỉ lệ vàng $GH = 2GO$."
     },
     {

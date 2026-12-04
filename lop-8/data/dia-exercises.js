@@ -55,7 +55,7 @@ window.DIA8_DATA.exercises = [
   {
     id: "dex-04", topicKey: "tu-nhien", chapter: "Chương 1: Vị trí & Địa hình",
     level: "Nhận biết", type: "Điền vào chỗ trống",
-    question: "Đường bờ biển hình chữ S của Việt Nam kéo dài từ Móng Cái (Quảng Ninh) đến Hà Tiên (Kiên Giang) có chiều dài ____ km.",
+    question: "Đường bờ biển hình chữ S của Việt Nam kéo dài từ Móng Cái (Quảng Ninh) đến Hà Tiên (An Giang) có chiều dài ____ km.",
     answerText: "3260",
     accepts: ["3260", "3.260", "3260km", "3.260 km"],
     hints: [
@@ -237,7 +237,6 @@ window.DIA8_DATA.exercises = [
     id: "dex-15", topicKey: "tu-nhien", chapter: "Chương 1: Vị trí & Địa hình",
     level: "Vận dụng", type: "Viết đoạn văn ngắn",
     question: "Viết đoạn văn ngắn (3–4 câu) phân tích ảnh hưởng của địa hình đồi núi chiếm 3/4 diện tích đến phát triển kinh tế – xã hội nước ta.",
-    answerText: "tự luận",
     isOpenEnded: true,
     sampleKeywords: ["thủy điện", "lâm nghiệp", "cây công nghiệp", "giao thông", "xói mòn"],
     hints: [
@@ -446,17 +445,17 @@ window.DIA8_DATA.exercises = [
   {
     id: "dex-27", topicKey: "khi-hau-thuy-van", chapter: "Chương 2: Khí hậu & Thủy văn",
     level: "Thông hiểu", type: "Đọc bản đồ và xác định vị trí",
-    question: "Trên bản đồ thủy văn Việt Nam, hồ tự nhiên lớn nằm ở vùng núi Đông Bắc (tỉnh Bắc Kạn) là:",
+    question: "Trên bản đồ thủy văn Việt Nam, hồ tự nhiên lớn nằm ở vùng núi Đông Bắc (tỉnh Thái Nguyên) là:",
     options: ["Hồ Ba Bể", "Hồ Dầu Tiếng", "Hồ Trị An", "Hồ Lắk"],
     answer: 0,
     hints: [
       "Xác định yêu cầu: Tìm hồ tự nhiên ở Đông Bắc.",
       "Đọc bản đồ: Dầu Tiếng và Trị An là hồ nhân tạo ở Đông Nam Bộ; Hồ Lắk ở Tây Nguyên (Đắk Lắk).",
-      "Tìm mối liên hệ: Vườn quốc gia Ba Bể thuộc tỉnh Bắc Kạn.",
+      "Tìm mối liên hệ: Vườn quốc gia Ba Bể thuộc tỉnh Thái Nguyên (trước đây thuộc Bắc Kạn).",
       "Giải thích: Là hồ nước ngọt tự nhiên trên núi đá vôi nổi tiếng.",
       "Kết luận: Hồ Ba Bể."
     ],
-    solution: "Hồ Ba Bể (Bắc Kạn) là hồ tự nhiên lớn nằm giữa vùng núi đá vôi Đông Bắc."
+    solution: "Hồ Ba Bể (Thái Nguyên) là hồ tự nhiên lớn nằm giữa vùng núi đá vôi Đông Bắc."
   },
   {
     id: "dex-28", topicKey: "khi-hau-thuy-van", chapter: "Chương 2: Khí hậu & Thủy văn",
@@ -517,7 +516,6 @@ window.DIA8_DATA.exercises = [
     id: "dex-31", topicKey: "khi-hau-thuy-van", chapter: "Chương 2: Khí hậu & Thủy văn",
     level: "Vận dụng", type: "Viết đoạn văn ngắn",
     question: "Viết đoạn văn ngắn (3–4 câu) nêu các biện pháp phòng tránh và ứng phó an toàn khi có cảnh báo bão lớn, lũ lụt ở địa phương.",
-    answerText: "tự luận",
     isOpenEnded: true,
     sampleKeywords: ["dự báo", "chằng chống", "di dời", "nước sạch", "an toàn điện"],
     hints: [
@@ -773,7 +771,6 @@ window.DIA8_DATA.exercises = [
     id: "dex-45", topicKey: "dat-sinh-vat", chapter: "Chương 3: Đất, Sinh vật & Kỹ năng",
     level: "Vận dụng", type: "Viết đoạn văn ngắn",
     question: "Viết đoạn văn ngắn (3–4 câu) nêu vai trò của rừng ngập mặn ven biển và lý do học sinh cần tham gia bảo vệ môi trường tự nhiên.",
-    answerText: "tự luận",
     isOpenEnded: true,
     sampleKeywords: ["chắn sóng", "bồi tụ", "đa dạng sinh học", "rác thải", "bảo vệ"],
     hints: [

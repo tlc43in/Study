@@ -71,62 +71,67 @@ window.GDCD8_DATA.curriculum = [
   {
     id: "g-ch2",
     week: "Tuần 9 – 16",
-    title: "Chương 2: Quyền sở hữu tài sản & Tự do tín ngưỡng, tôn giáo",
+    title: "Chương 2: Bảo vệ môi trường & Tài nguyên thiên nhiên (KNTT)",
     topicKey: "phap-luat",
-    description: "Tôn trọng quyền sở hữu tài sản của người khác, nghĩa vụ bảo vệ tài sản công và tôn trọng tự do tín ngưỡng, tôn giáo.",
+    description: "Sự cần thiết phải bảo vệ môi trường, tài nguyên thiên nhiên và trách nhiệm của học sinh, công dân theo quy định pháp luật.",
     lessons: [
       {
         id: "g-ch2-b1",
-        title: "Bài 3: Quyền sở hữu tài sản & Nghĩa vụ tôn trọng tài sản người khác",
+        title: "Bài 3: Bảo vệ môi trường và tài nguyên thiên nhiên (Phần 1 – Nhận thức)",
         objectives: [
-          "Nắm được 3 quyền trong quyền sở hữu tài sản: Chiếm hữu, Sử dụng, Định đoạt.",
-          "Thực hiện tốt nghĩa vụ tôn trọng tài sản của cá nhân, gia đình, nhà trường và công cộng."
+          "Giải thích được sự cần thiết phải bảo vệ môi trường và tài nguyên thiên nhiên.",
+          "Nêu được quy định cơ bản của pháp luật về bảo vệ môi trường, tài nguyên thiên nhiên."
         ],
         coreKnowledge: [
-          "<strong>Quyền sở hữu tài sản</strong> gồm: Quyền chiếm hữu (nắm giữ, quản lý), Quyền sử dụng (khai thác công dụng, hưởng lợi) và Quyền định đoạt (quyết định bán, tặng, cho, hủy bỏ).",
-          "<strong>Nghĩa vụ tôn trọng tài sản người khác:</strong> Không xâm phạm, trộm cắp, phá hoại; nhặt được của rơi phải trả lại; làm hỏng tài sản người khác phải bồi thường."
+          "<strong>Môi trường</strong> bao gồm các yếu tố tự nhiên và vật chất nhân tạo bao quanh con người, ảnh hưởng trực tiếp đến đời sống, sản xuất và sự phát triển của sinh vật.",
+          "<strong>Tài nguyên thiên nhiên</strong> là những của cải vật chất có sẵn trong tự nhiên (rừng, nước, khoáng sản, đất đai, sinh vật biển...) mà con người có thể khai thác, chế biến và sử dụng.",
+          "<strong>Vai trò:</strong> Cung cấp không gian sống, nguồn nguyên liệu, năng lượng và điều kiện để phát triển kinh tế – xã hội bền vững."
         ],
-        conceptManifestMeaning: "<strong>Biểu hiện:</strong> Hỏi mượn trước khi dùng đồ của bạn; giữ gìn bàn ghế lớp học, cây xanh công viên. <strong>Ý nghĩa:</strong> Bảo đảm trật tự an toàn xã hội và xây dựng lòng tin giữa mọi người.",
-        storyExample: "Trên đường đi học về, bạn Lan nhặt được một chiếc ví có giấy tờ tùy thân và tiền. Lan đã mang ngay đến nhờ thầy Tổng phụ trách hoặc công an phường tìm trả lại cho người đánh rơi.",
-        connections: "<strong>Gia đình:</strong> Giữ gìn đồ dùng chung, hỏi phép bố mẹ trước khi cho bạn mượn đồ. <strong>Nhà trường:</strong> Không vẽ bậy lên bàn ghế, tường lớp. <strong>Cộng đồng:</strong> Bảo vệ đèn đường, ghế đá công viên.",
-        safetyNote: "Nếu phát hiện hành vi trộm cắp hoặc phá hoại tài sản, không tự ý đối đầu nguy hiểm mà hãy báo ngay cho bảo vệ, thầy cô hoặc người lớn.",
-        simpleExplain: "Đồ của mình mình có quyền giữ, dùng và quyết định cho/tặng. Đồ của người khác hoặc của chung (như bàn ghế lớp học), mình phải xin phép khi mượn và giữ gìn cẩn thận!",
-        advancedAnalysis: "Theo Bộ luật Dân sự, người không phải chủ sở hữu chỉ có quyền chiếm hữu, sử dụng hợp pháp khi được chủ sở hữu chuyển giao hoặc pháp luật quy định (như thuê, mượn).",
+        conceptManifestMeaning: "<strong>Thực trạng:</strong> Ô nhiễm không khí, nguồn nước, rác thải nhựa và khai thác cạn kiệt tài nguyên đang đe dọa cuộc sống con người. <strong>Ý nghĩa:</strong> Bảo vệ môi trường chính là bảo vệ sức khỏe và tương lai của chúng ta.",
+        storyExample: "Trường THCS của bạn Nam tổ chức ngày hội 'Đổi rác lấy cây xanh', thu gom pin cũ, chai nhựa để tái chế và trồng thêm 50 cây bóng mát quanh sân trường.",
+        connections: "<strong>Gia đình:</strong> Tiết kiệm điện, nước, phân loại rác tại nguồn. <strong>Nhà trường:</strong> Giữ vệ sinh lớp học, chăm sóc bồn hoa. <strong>Cộng đồng:</strong> Tham gia 'Ngày Chủ nhật xanh', không xả rác ra sông hồ.",
+        safetyNote: "Khi tham gia dọn vệ sinh môi trường, cần đeo găng tay, khẩu trang và không tự ý nhặt vật sắc nhọn, hóa chất lạ hoặc pin hỏng bằng tay trần.",
+        simpleExplain: "Môi trường và tài nguyên thiên nhiên giống như ngôi nhà chung và kho dự trữ của loài người: nếu ta chỉ khai thác mà không giữ gìn, ngôi nhà sẽ ô nhiễm và kho dự trữ sẽ cạn kiệt.",
+        advancedAnalysis: "Luật Bảo vệ môi trường quy định bảo vệ môi trường là quyền, nghĩa vụ và trách nhiệm của mọi cơ quan, tổ chức, cộng đồng dân cư, hộ gia đình và cá nhân; mọi hành vi gây ô nhiễm phải bị xử lý và bồi thường thiệt hại.",
         quickCheck: {
-          question: "Hành động bán chiếc xe đạp của mình thuộc quyền nào trong quyền sở hữu tài sản?",
-          options: ["Quyền định đoạt", "Quyền chiếm hữu", "Quyền sử dụng", "Quyền bảo quản"],
+          question: "Hành vi nào sau đây thể hiện đúng trách nhiệm bảo vệ môi trường và tài nguyên thiên nhiên?",
+          options: [
+            "Phân loại rác thải tại nguồn và tiết kiệm điện, nước sinh hoạt",
+            "Đổ rác thải sinh hoạt trực tiếp xuống kênh rạch",
+            "Đốt rác nhựa trong khu dân cư",
+            "Bật đèn và điều hòa suốt ngày dù không có người trong phòng"
+          ],
           answerIndex: 0,
-          explain: "Quyết định chuyển giao quyền sở hữu (bán, tặng, cho) thuộc Quyền định đoạt."
+          explain: "Phân loại rác và tiết kiệm điện, nước giúp giảm ô nhiễm và sử dụng hợp lý tài nguyên thiên nhiên."
         }
       },
       {
         id: "g-ch2-b2",
-        title: "Bài 4: Tôn trọng quyền tự do tín ngưỡng, tôn giáo",
+        title: "Bài 4: Bảo vệ môi trường và tài nguyên thiên nhiên (Phần 2 – Hành động)",
         objectives: [
-          "Phân biệt được tín ngưỡng, tôn giáo và mê tín dị đoan.",
-          "Thực hiện đúng quyền tự do tín ngưỡng, tôn giáo và tôn trọng đức tin của người khác."
+          "Thực hiện được những việc làm cụ thể, phù hợp lứa tuổi để bảo vệ môi trường và tài nguyên thiên nhiên.",
+          "Phê phán, đấu tranh với các hành vi gây ô nhiễm môi trường, hủy hoại tài nguyên."
         ],
         coreKnowledge: [
-          "<strong>Tín ngưỡng:</strong> niềm tin của con người vào điều thiêng liêng (thờ cúng tổ tiên, anh hùng dân tộc).",
-          "<strong>Tôn giáo:</strong> hình thức tín ngưỡng có hệ thống giáo lý, giáo luật, lễ nghi và tổ chức chặt chẽ (Phật giáo, Công giáo, Tin lành, Hồi giáo, Cao Đài, Hòa Hảo...).",
-          "<strong>Mê tín dị đoan:</strong> tin vào điều mơ hồ, nhảm nhí (bói toán, yểm bùa, chữa bệnh bằng phù phép) gây hại sức khỏe, tiền bạc, trật tự xã hội."
+          "<strong>Các biện pháp thiết thực:</strong> Giảm sử dụng đồ nhựa dùng một lần; tái sử dụng và tái chế; trồng và chăm sóc cây xanh; sử dụng năng lượng tiết kiệm, hiệu quả.",
+          "<strong>Trách nhiệm công dân:</strong> Nghiêm chỉnh chấp hành quy định pháp luật về bảo vệ môi trường; kịp thời báo cho người lớn hoặc cơ quan chức năng khi phát hiện hành vi xả thải, phá rừng trái phép."
         ],
-        conceptManifestMeaning: "<strong>Biểu hiện:</strong> Giữ trật tự, ăn mặc lịch sự khi vào đình, chùa, nhà thờ; không chê bai tôn giáo của bạn. <strong>Ý nghĩa:</strong> Góp phần củng cố khối đại đoàn kết toàn dân tộc.",
-        storyExample: "Dịp lễ Giáng sinh, bạn Hùng (theo đạo Phật) vui vẻ chúc mừng bạn Minh (theo đạo Công giáo) và cùng tìm hiểu ý nghĩa tốt đẹp của ngày lễ. Khi có người rủ xem bói online mất tiền, cả hai bạn đều từ chối.",
-        connections: "<strong>Gia đình:</strong> Giữ nét đẹp thờ cúng tổ tiên, không tin bói toán. <strong>Nhà trường:</strong> Tôn trọng bạn theo tôn giáo khác. <strong>Cộng đồng:</strong> Không lợi dụng tôn giáo để trục lợi hay chia rẽ.",
-        safetyNote: "Cảnh giác với các trang mạng dụ dỗ 'xem bói giải hạn' hoặc lôi kéo vào hội nhóm mê tín; hãy trao đổi ngay với cha mẹ nếu gặp lời mời gọi đáng ngờ.",
-        simpleExplain: "Thờ ông bà tổ tiên hay đi chùa, đi nhà thờ để hướng thiện là tín ngưỡng/tôn giáo tốt đẹp được pháp luật bảo vệ. Còn tin bói toán tốn tiền hay chữa bệnh bằng bùa phép là mê tín dị đoan cần tránh xa!",
-        advancedAnalysis: "Pháp luật Việt Nam bảo hộ quyền tự do tín ngưỡng, tôn giáo của công dân (theo hoặc không theo tôn giáo nào), đồng thời nghiêm cấm lợi dụng tự do tín ngưỡng để vi phạm pháp luật.",
+        conceptManifestMeaning: "<strong>Biểu hiện:</strong> Dùng bình nước cá nhân, túi vải thay túi ni-lông; không bẻ cành, hái hoa nơi công cộng. <strong>Ý nghĩa:</strong> Xây dựng môi trường sống xanh – sạch – đẹp, phát triển bền vững.",
+        storyExample: "Phát hiện một xưởng nhỏ lén xả nước thải đen ngòm ra mương nước sau khu dân cư, bác tổ trưởng dân phố và người dân đã chụp ảnh ghi nhận và báo ngay cho Ủy ban nhân dân phường kiểm tra, xử lý.",
+        connections: "<strong>Gia đình:</strong> Tắt thiết bị điện khi ra khỏi phòng. <strong>Nhà trường:</strong> Xây dựng mô hình lớp học xanh, không rác thải nhựa. <strong>Cộng đồng:</strong> Tuyên truyền mọi người bảo vệ nguồn nước và động vật hoang dã.",
+        safetyNote: "Khi phát hiện hành vi xả thải trộm hoặc khai thác rừng trái phép, học sinh không tự ý đối đầu trực tiếp với người vi phạm mà báo ngay cho cha mẹ, thầy cô hoặc cơ quan chức năng.",
+        simpleExplain: "Bảo vệ môi trường không cần chờ việc lớn lao: từ việc mang bình nước cá nhân, bỏ rác đúng nơi quy định đến nhắc nhở bạn bè cùng giữ sạch sân trường đều là hành động thiết thực!",
+        advancedAnalysis: "Phát triển bền vững là sự phát triển đáp ứng nhu cầu của thế hệ hiện tại mà không làm tổn hại đến khả năng đáp ứng nhu cầu của các thế hệ tương lai.",
         quickCheck: {
-          question: "Hoạt động nào dưới đây là <strong>mê tín dị đoan</strong> cần phê phán?",
+          question: "Khi phát hiện một cơ sở sản xuất lén lút xả nước thải chưa qua xử lý ra sông, học sinh nên làm gì?",
           options: [
-            "Tin thầy bói bỏ học, không uống thuốc khi ốm để cúng giải hạn",
-            "Thắp hương tưởng nhớ ông bà tổ tiên ngày giỗ",
-            "Đi chùa cầu bình an đầu năm với thái độ văn minh",
-            "Tham gia hoạt động từ thiện của nhà thờ"
+            "Báo ngay cho cha mẹ, thầy cô hoặc chính quyền địa phương (UBND/cơ quan môi trường) để xử lý",
+            "Làm ngơ vì cho rằng không liên quan đến mình",
+            "Tự ý xông vào xưởng để tranh cãi một mình",
+            "Vứt thêm rác xuống sông cho tiện"
           ],
           answerIndex: 0,
-          explain: "Chữa bệnh bằng cúng bái, bỏ học vì lời bói toán gây hại cho sức khỏe và tương lai là mê tín dị đoan."
+          explain: "Báo cho người lớn và cơ quan chức năng giúp xử lý vi phạm đúng pháp luật và đảm bảo an toàn cho học sinh."
         }
       }
     ]

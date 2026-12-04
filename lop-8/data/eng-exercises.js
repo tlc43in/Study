@@ -270,7 +270,6 @@ window.ENG8_DATA.exercises = [
     id: "eex-18", topicKey: "vocab-phonetics", chapter: "Unit 1–2: Phonetics & Vocab",
     level: "Vận dụng", type: "Viết đoạn văn ngắn",
     question: "Write a short paragraph (3–4 sentences, ~40 words) about ONE advantage of living in the countryside.",
-    answerText: "tự luận",
     isOpenEnded: true,
     sampleKeywords: ["peaceful", "fresh air", "nature", "friendly", "countryside"],
     hints: [
@@ -550,7 +549,6 @@ window.ENG8_DATA.exercises = [
     id: "eex-36", topicKey: "grammar-core", chapter: "Unit 3–4: Grammar Core",
     level: "Vận dụng", type: "Viết đoạn văn ngắn",
     question: "Write a short paragraph (3–4 sentences) suggesting 2 ways students can protect the environment at school.",
-    answerText: "tự luận",
     isOpenEnded: true,
     sampleKeywords: ["recycle", "plastic", "plant trees", "save", "school"],
     hints: [
@@ -763,7 +761,6 @@ window.ENG8_DATA.exercises = [
     id: "eex-50", topicKey: "skills-culture", chapter: "Unit 5–6: Clauses & Culture",
     level: "Nghe – Nói – Đọc – Viết", type: "Viết đoạn văn ngắn",
     question: "Write a short email (3–4 sentences) inviting your penfriend to visit Ha Noi in autumn.",
-    answerText: "tự luận",
     isOpenEnded: true,
     sampleKeywords: ["Ha Noi", "autumn", "weather", "visit", "invite"],
     hints: [
@@ -981,7 +978,6 @@ window.ENG8_DATA.exercises = [
     id: "eex-64", topicKey: "skills-exam", chapter: "Unit 7–8: Integrated Skills",
     level: "Nghe – Nói – Đọc – Viết", type: "Viết đoạn văn ngắn",
     question: "Write an opinion paragraph (3–4 sentences) on why learning English is useful for Grade 8 students.",
-    answerText: "tự luận",
     isOpenEnded: true,
     sampleKeywords: ["English", "important", "communicate", "study", "future"],
     hints: [

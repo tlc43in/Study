@@ -297,17 +297,17 @@ window.MATH8_DATA.exercises = [
   {
     id: "ex-20", topicKey: "phuong-trinh", chapter: "Chương 3: Phương trình bậc nhất một ẩn",
     level: "Vận dụng", type: "Giải phương trình",
-    question: "Số nghiệm của phương trình $\\frac{x + 2}{x - 2} = \\frac{4}{x - 2}$ là:",
-    options: ["$0$ (vô nghiệm)", "$1$", "$2$", "Vô số nghiệm"],
+    question: "Nghiệm của phương trình $3(x - 2) + 4 = 2(x + 1)$ là:",
+    options: ["$x = 4$", "$x = -4$", "$x = 2$", "$x = 0$"],
     answer: 0,
     hints: [
-      "Xác định dữ kiện: Phương trình chứa ẩn ở mẫu $x - 2$.",
-      "Chọn bước 1: ĐKXĐ: $x \\neq 2$.",
-      "Lập luận: Khử mẫu được $x + 2 = 4 \\Rightarrow x = 2$.",
-      "Kiểm tra: $x = 2$ vi phạm ĐKXĐ nên bị loại.",
-      "Kết luận: Phương trình vô nghiệm ($0$ nghiệm)."
+      "Xác định dữ kiện: Phương trình đưa được về dạng $ax + b = 0$.",
+      "Chọn bước 1: Khai triển dấu ngoặc hai vế.",
+      "Lập luận: $3x - 6 + 4 = 2x + 2 \\Leftrightarrow 3x - 2 = 2x + 2$.",
+      "Kiểm tra: Chuyển vế $3x - 2x = 2 + 2 \\Leftrightarrow x = 4$.",
+      "Kết luận: $x = 4$."
     ],
-    solution: "ĐKXĐ: $x \\neq 2$. Khử mẫu ta có $x + 2 = 4 \\Leftrightarrow x = 2$ (loại). Vậy phương trình vô nghiệm."
+    solution: "$3x - 6 + 4 = 2x + 2 \\Leftrightarrow 3x - 2 = 2x + 2 \\Leftrightarrow x = 4$."
   },
   {
     id: "ex-21", topicKey: "phuong-trinh", chapter: "Chương 3: Phương trình bậc nhất một ẩn",
@@ -347,9 +347,9 @@ window.MATH8_DATA.exercises = [
     answer: 0,
     hints: [
       "Xác định dữ kiện: Định nghĩa phương trình bậc nhất một ẩn $ax + b = 0$ ($a \\neq 0$).",
-      "Chọn tiêu chí: Bậc của ẩn là $1$, hệ số $a \\neq 0$, không chứa ẩn ở mẫu.",
+      "Chọn tiêu chí: Bậc của ẩn là $1$, hệ số $a \\neq 0$.",
       "Lập luận: $5 - 2x = 0$ có $a = -2 \\neq 0, b = 5$.",
-      "Kiểm tra: Các đáp án khác có $a=0$, bậc $2$, hoặc ẩn ở mẫu.",
+      "Kiểm tra: Các đáp án khác có $a=0$, bậc $2$, hoặc phân thức.",
       "Kết luận: $5 - 2x = 0$."
     ],
     solution: "$5 - 2x = 0$ có dạng $ax + b = 0$ với $a = -2 \\neq 0$."
@@ -700,32 +700,32 @@ window.MATH8_DATA.exercises = [
   {
     id: "ex-46", topicKey: "hinh-khong-gian", chapter: "Chương 7: Hình học trực quan",
     level: "Nhận biết", type: "Trắc nghiệm",
-    question: "Các mặt bên của hình lăng trụ đứng là hình gì?",
-    options: ["Hình chữ nhật", "Hình tam giác cân", "Hình thang", "Hình thoi"],
+    question: "Các mặt bên của hình chóp tứ giác đều là hình gì?",
+    options: ["Hình tam giác cân bằng nhau", "Hình chữ nhật", "Hình thang cân", "Hình thoi"],
     answer: 0,
     hints: [
-      "Xác định dữ kiện: Tính chất hình lăng trụ đứng.",
-      "Chọn kiến thức: Các cạnh bên vuông góc với mặt đáy.",
-      "Lập luận: Mỗi mặt bên có các góc đều bằng $90^\\circ$.",
-      "Kiểm tra: Hình chóp đều mới có mặt bên là tam giác cân.",
-      "Kết luận: Hình chữ nhật."
+      "Xác định dữ kiện: Tính chất hình chóp tứ giác đều.",
+      "Chọn kiến thức: Đáy là hình vuông, chân đường cao trùng tâm đáy nên các cạnh bên bằng nhau.",
+      "Lập luận: 4 mặt bên là 4 tam giác cân bằng nhau chung đỉnh.",
+      "Kiểm tra: Đáy là hình vuông.",
+      "Kết luận: Hình tam giác cân bằng nhau."
     ],
-    solution: "Các mặt bên của hình lăng trụ đứng đều là hình chữ nhật."
+    solution: "Các mặt bên của hình chóp tứ giác đều là các tam giác cân bằng nhau chung đỉnh."
   },
   {
     id: "ex-47", topicKey: "hinh-khong-gian", chapter: "Chương 7: Hình học trực quan",
     level: "Thông hiểu", type: "Điền vào chỗ trống",
-    question: "Một hình lăng trụ đứng tam giác có chu vi đáy $18\\text{ cm}$ và chiều cao $10\\text{ cm}$. Diện tích xung quanh là ____ $\\text{cm}^2$.",
-    answerText: "180",
-    accepts: ["180"],
+    question: "Một hình chóp tam giác đều có chu vi đáy $18\\text{ cm}$ và trung đoạn $10\\text{ cm}$. Diện tích xung quanh là ____ $\\text{cm}^2$.",
+    answerText: "90",
+    accepts: ["90"],
     hints: [
-      "Xác định dữ kiện: $C_{\\text{đáy}} = 18\\text{ cm}, h = 10\\text{ cm}$.",
-      "Chọn công thức: $S_{\\text{xq}} = C_{\\text{đáy}} \\cdot h$.",
-      "Thay số: $18 \\cdot 10 = 180$.",
+      "Xác định dữ kiện: $C_{\\text{đáy}} = 18\\text{ cm} \\Rightarrow p = 9\\text{ cm}$, trung đoạn $d = 10\\text{ cm}$.",
+      "Chọn công thức: $S_{\\text{xq}} = p \\cdot d$.",
+      "Thay số: $9 \\cdot 10 = 90$.",
       "Kiểm tra: Đơn vị $\\text{cm}^2$.",
-      "Kết luận: $180\\text{ cm}^2$."
+      "Kết luận: $90\\text{ cm}^2$."
     ],
-    solution: "$S_{\\text{xq}} = 18 \\cdot 10 = 180\\text{ cm}^2$."
+    solution: "$S_{\\text{xq}} = p \\cdot d = 9 \\cdot 10 = 90\\text{ cm}^2$."
   },
   {
     id: "ex-48", topicKey: "hinh-khong-gian", chapter: "Chương 7: Hình học trực quan",
@@ -760,17 +760,17 @@ window.MATH8_DATA.exercises = [
   {
     id: "ex-50", topicKey: "hinh-khong-gian", chapter: "Chương 7: Hình học trực quan",
     level: "Vận dụng cao", type: "Bài toán thực tế",
-    question: "Một bể cá hình hộp chữ nhật (lăng trụ đứng tứ giác) dài $60\\text{ cm}$, rộng $30\\text{ cm}$, đang chứa nước cao $25\\text{ cm}$. Thể tích nước trong bể là ____ lít.",
-    answerText: "45",
-    accepts: ["45", "45 lít", "45l"],
+    question: "Một khối bê tông trang trí dạng hình chóp tứ giác đều có cạnh đáy $30\\text{ cm}$, chiều cao $40\\text{ cm}$. Thể tích khối bê tông là ____ lít (biết $1\\text{ lít} = 1000\\text{ cm}^3$).",
+    answerText: "12",
+    accepts: ["12", "12 lít", "12l"],
     hints: [
-      "Xác định dữ kiện: $60\\text{ cm}, 30\\text{ cm}, 25\\text{ cm}$. Nhớ đổi $1\\text{ lít} = 1000\\text{ cm}^3$.",
-      "Chọn công thức: $V = a \\cdot b \\cdot h$.",
-      "Thay số: $V = 60 \\cdot 30 \\cdot 25 = 45000\\text{ cm}^3$.",
-      "Kiểm tra: $45000 : 1000 = 45$ lít.",
-      "Kết luận: $45$ lít."
+      "Xác định dữ kiện: Đáy vuông cạnh $30\\text{ cm}$, chiều cao $h = 40\\text{ cm}$.",
+      "Chọn công thức: $V = \\frac{1}{3} S_{\\text{đáy}} \\cdot h$.",
+      "Thay số: $S_{\\text{đáy}} = 30^2 = 900\\text{ cm}^2$; $V = \\frac{1}{3} \\cdot 900 \\cdot 40 = 12000\\text{ cm}^3$.",
+      "Kiểm tra: $12000 : 1000 = 12$ lít.",
+      "Kết luận: $12$ lít."
     ],
-    solution: "$V = 60 \\cdot 30 \\cdot 25 = 45000\\text{ cm}^3 = 45\\text{ dm}^3 = 45\\text{ lít}$."
+    solution: "$V = \\frac{1}{3} \\cdot 30^2 \\cdot 40 = 12000\\text{ cm}^3 = 12\\text{ dm}^3 = 12\\text{ lít}$."
   },
 
   // === CHƯƠNG 8 & 9: THỐNG KÊ, XÁC SUẤT & KỸ NĂNG (6 bài) ===
@@ -837,22 +837,22 @@ window.MATH8_DATA.exercises = [
   {
     id: "ex-55", topicKey: "ky-nang", chapter: "Chương 9: Kỹ năng Giải toán & Chứng minh",
     level: "Thông hiểu", type: "Trắc nghiệm",
-    question: "Khi giải phương trình chứa ẩn ở mẫu, bước nào KHÔNG ĐƯỢC PHÉP bỏ qua để tránh nhận nghiệm ngoại lai?",
+    question: "Khi giải bài toán bằng cách lập phương trình bậc nhất một ẩn, bước cuối cùng KHÔNG ĐƯỢC PHÉP bỏ qua là gì?",
     options: [
-      "Tìm ĐKXĐ và đối chiếu nghiệm tìm được với ĐKXĐ",
-      "Vẽ đồ thị hàm số",
-      "Nhân chéo ngay lập tức không cần điều kiện",
-      "Dùng dấu tương đương $\\Leftrightarrow$ ở bước khử mẫu"
+      "Kiểm tra nghiệm tìm được với điều kiện của ẩn rồi mới kết luận",
+      "Vẽ đồ thị hàm số bậc hai",
+      "Thay số ngẫu nhiên vào đề bài",
+      "Bỏ qua đơn vị đo của đại lượng"
     ],
     answer: 0,
     hints: [
-      "Xác định dữ kiện: Quy trình 4 bước giải PT chứa ẩn ở mẫu.",
-      "Chọn bước then chốt: Bước 1 (ĐKXĐ) và Bước 4 (Đối chiếu ĐKXĐ).",
-      "Lập luận: Khử mẫu có thể sinh nghiệm làm mẫu bằng $0$.",
-      "Kiểm tra: Bước khử mẫu phải dùng dấu suy ra $\\Rightarrow$.",
-      "Kết luận: Tìm ĐKXĐ và đối chiếu."
+      "Xác định dữ kiện: Quy trình 3 bước giải bài toán bằng cách lập phương trình.",
+      "Chọn bước then chốt: Bước 3 (Đối chiếu điều kiện của ẩn).",
+      "Lập luận: Nghiệm đại số có thể âm hoặc không nguyên dù ẩn là số người/số sản phẩm.",
+      "Kiểm tra: Luôn kèm đơn vị khi kết luận.",
+      "Kết luận: Kiểm tra điều kiện và kết luận."
     ],
-    solution: "Luôn phải tìm ĐKXĐ ở bước 1 và đối chiếu nghiệm tìm được với ĐKXĐ ở bước cuối."
+    solution: "Luôn phải đối chiếu nghiệm tìm được với điều kiện đặt cho ẩn (nguyên dương, lớn hơn vận tốc dòng nước...) trước khi kết luận."
   },
   {
     id: "ex-56", topicKey: "ky-nang", chapter: "Chương 9: Kỹ năng Giải toán & Chứng minh",
