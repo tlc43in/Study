@@ -90,7 +90,7 @@
         if (!isObj(e) || typeof e.id !== "string" || typeof e.question !== "string") fail(w + ': thiếu "id" hoặc "question".');
         if (e.options != null) {
           if (!Array.isArray(e.options) || typeof e.answer !== "number" || e.answer < 0 || e.answer >= e.options.length) fail(w + ': "answer" phải là chỉ số trong "options".');
-        } else if (!Array.isArray(e.accepts) || !e.accepts.length) fail(w + ': câu điền cần mảng "accepts".');
+        } else if (!e.isOpenEnded && (!Array.isArray(e.accepts) || !e.accepts.length)) fail(w + ': câu điền cần mảng "accepts".');
       };
       if (s.exercises != null && !Array.isArray(s.exercises)) fail(where + ': "exercises" phải là mảng.');
       (s.exercises || []).forEach((e, i) => checkEx(e, i, "bài tập"));
@@ -98,6 +98,7 @@
       ((s.advanced && s.advanced.exercises) || []).forEach((e, i) => checkEx(e, i, "bài nâng cao"));
       (s.exams || []).forEach((x, i) => {
         if (!isObj(x) || typeof x.id !== "string" || !Array.isArray(x.questions) || !(x.durationMin > 0)) fail(`${where}, đề ${i + 1}: cần "id", "questions" (mảng) và "durationMin" > 0.`);
+        x.questions.forEach((q, qi) => { if (isObj(q)) checkEx(q, qi, `đề ${i + 1}, câu`); });
       });
       (s.simulations || []).forEach((m, i) => {
         if (!isObj(m) || typeof m.template !== "string" || !isObj(m.data || {})) fail(`${where}, mô phỏng ${i + 1}: cần "template" và "data".`);
@@ -620,7 +621,7 @@
       return {
         ...q,
         points: q.points || 1,
-        qType: q.options ? "mcq" : "fill"
+        qType: q.options ? "mcq" : (q.isOpenEnded ? "open" : "fill")
       };
     }).filter(Boolean);
   }
@@ -637,7 +638,11 @@
           <div class="card">
             <strong>Câu ${i + 1} (${q.points}đ)</strong>
             <p>${q.question}</p>
-            ${q.qType === "mcq" ? `<div class="grid grid-2">${q.options.map((o, oi) => `<label style="display:flex;gap:0.4rem;"><input type="radio" name="uq-${q.id}" value="${oi}" ${answers[q.id] === oi ? "checked" : ""} /><span>${o}</span></label>`).join("")}</div>` : `<input class="uq-fill" data-qid="${q.id}" type="text" value="${escapeHtml(answers[q.id] || "")}" aria-label="Đáp án câu ${i + 1}" placeholder="Nhập đáp án..." style="width:100%;" />`}
+            ${q.qType === "mcq"
+              ? `<div class="grid grid-2">${q.options.map((o, oi) => `<label style="display:flex;gap:0.4rem;"><input type="radio" name="uq-${q.id}" value="${oi}" ${answers[q.id] === oi ? "checked" : ""} /><span>${o}</span></label>`).join("")}</div>`
+              : q.qType === "open"
+                ? `<textarea class="uq-fill" data-qid="${q.id}" rows="3" aria-label="Bài làm câu ${i + 1}" placeholder="Trình bày lời giải tự luận (tự chấm theo bài mẫu)..." style="width:100%;">${escapeHtml(answers[q.id] || "")}</textarea>`
+                : `<input class="uq-fill" data-qid="${q.id}" type="text" value="${escapeHtml(answers[q.id] || "")}" aria-label="Đáp án câu ${i + 1}" placeholder="Nhập đáp án..." style="width:100%;" />`}
           </div>
         `).join("")}
       </div>
@@ -660,6 +665,7 @@
     const questions = resolveExamQuestions(getSubject(), exam);
     let score = 0, maxScore = 0;
     const rows = questions.map((q) => {
+      if (q.qType === "open") return { q, ok: null };
       maxScore += q.points;
       let ok = false;
       if (q.qType === "mcq") ok = answers[q.id] === q.answer;
@@ -674,13 +680,13 @@
     saveState();
     activeExam = null;
     if (opts.auto && currentRoute !== "exams") {
-      showToast(`⏱️ Hết giờ bài "${exam.title.replace(/<[^>]+>/g, "")}" – đã tự nộp: ${score}/${maxScore} điểm.`);
+      showToast(`⏱️ Hết giờ bài "${exam.title.replace(/<[^>]+>/g, "")}" – đã tự nộp: ${maxScore > 0 ? `${score}/${maxScore} điểm` : "Tự chấm theo bài mẫu"}.`);
       return;
     }
     mainEl().innerHTML = `
-      <div class="card"><h2>Kết quả: ${score} / ${maxScore}</h2><button class="btn btn-sm btn-primary" id="u-exm-back">Quay lại</button></div>
+      <div class="card"><h2>Kết quả: ${maxScore > 0 ? `${score} / ${maxScore}` : "Tự chấm theo bài mẫu"}</h2><button class="btn btn-sm btn-primary" id="u-exm-back">Quay lại</button></div>
       <div style="display:grid;gap:0.65rem;margin-top:0.75rem;">
-        ${rows.map((r, i) => `<div class="card"><div class="flex-between"><strong>Câu ${i + 1}</strong><span class="badge">${r.ok ? "Đúng" : "Sai"}</span></div><p>${r.q.question}</p><div class="callout ok">${r.q.solution}</div></div>`).join("")}
+        ${rows.map((r, i) => `<div class="card"><div class="flex-between"><strong>Câu ${i + 1}</strong><span class="badge">${r.ok === null ? "Tự chấm" : (r.ok ? "Đúng" : "Sai")}</span></div><p>${r.q.question}</p><div class="callout ok">${r.q.solution}</div></div>`).join("")}
       </div>
     `;
     mainEl().querySelector("#u-exm-back").addEventListener("click", () => { renderExams(); renderMath(mainEl()); });

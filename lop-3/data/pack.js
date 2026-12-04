@@ -512,12 +512,102 @@ window.APP_PACK = {
           "mode": "Cuối kỳ",
           "durationMin": 40,
           "questions": [
-            "t3-ex1",
-            "t3-ex2",
-            "t3-ex3",
-            "t3-ex4",
-            "t3-ex5",
-            "t3-ex6"
+            {
+              "id": "t3-hk-q1",
+              "topicKey": "so-tu-nhien",
+              "level": "Nhận biết",
+              "type": "Trắc nghiệm",
+              "question": "Số gồm 4 nghìn, 7 trăm, 0 chục và 5 đơn vị viết là:",
+              "options": [
+                "4750",
+                "4705",
+                "4075",
+                "7405"
+              ],
+              "answer": 1,
+              "hints": [
+                "Hàng nghìn là 4, hàng trăm là 7, hàng chục là 0, hàng đơn vị là 5."
+              ],
+              "solution": "Số đó viết là 4705."
+            },
+            {
+              "id": "t3-hk-q2",
+              "topicKey": "phep-tinh",
+              "level": "Thông hiểu",
+              "type": "Điền đáp án",
+              "question": "Kết quả của phép tính $2104 \\times 4$ là ____.",
+              "accepts": [
+                "8416"
+              ],
+              "hints": [
+                "Nhân lần lượt từ phải sang trái: $4\\times4=16$ viết 6 nhớ 1; $4\\times0+1=1$; $4\\times1=4$; $4\\times2=8$."
+              ],
+              "solution": "$2104 \\times 4 = 8416$."
+            },
+            {
+              "id": "t3-hk-q3",
+              "topicKey": "hinh-hoc",
+              "level": "Thông hiểu",
+              "type": "Điền đáp án",
+              "question": "Một hình chữ nhật có chiều dài $12\\text{ cm}$ và chiều rộng $6\\text{ cm}$. Diện tích hình chữ nhật đó là ____ $\\text{cm}^2$.",
+              "accepts": [
+                "72"
+              ],
+              "hints": [
+                "Diện tích hình chữ nhật = chiều dài $\\times$ chiều rộng."
+              ],
+              "solution": "Diện tích hình chữ nhật là $12 \\times 6 = 72\\text{ cm}^2$."
+            },
+            {
+              "id": "t3-hk-q4",
+              "topicKey": "do-luong",
+              "level": "Nhận biết",
+              "type": "Trắc nghiệm",
+              "question": "Đổi đơn vị: $3\\text{ m } 5\\text{ cm} = \\dots\\text{ cm}$. Số thích hợp điền vào chỗ chấm là:",
+              "options": [
+                "35",
+                "350",
+                "305",
+                "3005"
+              ],
+              "answer": 2,
+              "hints": [
+                "$1\\text{ m} = 100\\text{ cm}$, nên $3\\text{ m} = 300\\text{ cm}$."
+              ],
+              "solution": "$3\\text{ m } 5\\text{ cm} = 300\\text{ cm} + 5\\text{ cm} = 305\\text{ cm}$."
+            },
+            {
+              "id": "t3-hk-q5",
+              "topicKey": "giai-toan",
+              "level": "Vận dụng",
+              "type": "Điền đáp án",
+              "question": "Có 42 lít mật ong chia đều vào 7 can. Hỏi 4 can như thế có bao nhiêu lít mật ong?",
+              "accepts": [
+                "24"
+              ],
+              "hints": [
+                "Tìm số lít ở 1 can: $42 : 7 = 6$ (lít). Sau đó nhân với 4 can."
+              ],
+              "solution": "Mỗi can có $42 : 7 = 6$ lít. Vậy 4 can có $6 \\times 4 = 24$ lít."
+            },
+            {
+              "id": "t3-hk-q6",
+              "topicKey": "phep-tinh",
+              "level": "Thông hiểu",
+              "type": "Trắc nghiệm",
+              "question": "Giá trị của biểu thức $150 - 30 \\times 3$ là:",
+              "options": [
+                "360",
+                "60",
+                "90",
+                "120"
+              ],
+              "answer": 1,
+              "hints": [
+                "Thực hiện phép nhân trước, phép trừ sau."
+              ],
+              "solution": "$150 - 30 \\times 3 = 150 - 90 = 60$."
+            }
           ]
         },
         {
