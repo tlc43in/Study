@@ -12,8 +12,8 @@
       7) $A^3-B^3 = (A-B)(A^2+AB+B^2)$`
     },
     {
-      keys: ["ta-lét", "talet", "thales", "song song"],
-      reply: `<strong>Định lí Ta-lét trong tam giác:</strong><br/>
+      keys: ["ta-lét", "talet", "thales", "thalès", "song song"],
+      reply: `<strong>Định lí Thalès trong tam giác:</strong><br/>
       • <em>Điều kiện:</em> $MN \\parallel BC$ cắt $AB, AC$ tại $M, N$.<br/>
       • <em>Kết luận:</em> $\\frac{AM}{AB} = \\frac{AN}{AC} = \\frac{MN}{BC}$.`
     },
@@ -559,7 +559,7 @@
     return `Mình đã nhận câu hỏi: <em>"${window.Math8Utils.escapeHtml(userText)}"</em>.<br/>
     Bạn có thể hỏi mình về:<br/>
     • <strong>Ngữ văn 8:</strong> phân tích nhân vật (Lão Hạc, Chị Dậu, Bé Hồng), từ tượng hình/tượng thanh, nói quá/nói giảm, cách lập dàn ý, sửa lỗi câu.<br/>
-    • <strong>Toán 8:</strong> 7 hằng đẳng thức, phân thức, Ta-lét, điểm rơi Cauchy, PT nghiệm nguyên.<br/>
+    • <strong>Toán 8:</strong> 7 hằng đẳng thức, phân thức, Thalès, điểm rơi Cauchy, PT nghiệm nguyên.<br/>
     • Hoặc gõ <em>"Tạo câu hỏi luyện tập"</em> để mình ra đề theo môn đang học!`;
   }
 
@@ -648,7 +648,7 @@
         ]
       : [
           ["7 hằng đẳng thức", "Giải thích 7 hằng đẳng thức đáng nhớ"],
-          ["Định lí Ta-lét", "Định lí Ta-lét là gì và điều kiện áp dụng?"],
+          ["Định lí Thalès", "Định lí Thalès là gì và điều kiện áp dụng?"],
           ["Điểm rơi Cauchy", "Gợi ý kỹ thuật chọn điểm rơi BĐT Cauchy"],
           ["PT nghiệm nguyên", "Cách giải phương trình nghiệm nguyên"],
           ["Tạo câu hỏi Toán", "Tạo cho em 1 câu hỏi luyện tập nâng cao"]

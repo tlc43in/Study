@@ -1,9 +1,9 @@
 (function () {
   const SU_TOPICS = {
-    "the-gioi-can-dai": "Thế giới cận đại (XVI–XIX)",
-    "viet-nam-xvi-xviii": "Việt Nam (XVI–XVIII)",
-    "viet-nam-xix": "Triều Nguyễn & Kỹ năng Lịch sử",
-    "the-gioi-cuoi-xix-dau-xx": "Đế quốc, Thế chiến I & KHKT"
+    "the-gioi-can-dai": "Thế giới cận đại & Đông Nam Á (Chương 1–2)",
+    "viet-nam-xvi-xviii": "Việt Nam XVI–XVIII (Chương 3)",
+    "the-gioi-cuoi-xix-dau-xx": "Đế quốc, CTTG I, KHKT & châu Á (Chương 4–6)",
+    "viet-nam-xix": "Việt Nam XIX – đầu XX (Chương 7)"
   };
 
   let selectedLessonId = null;

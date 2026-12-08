@@ -1,98 +1,589 @@
 window.CN8_DATA = window.CN8_DATA || {};
 
 window.CN8_DATA.exams = {
-  coreExams: [
+  "coreExams": [
     {
-      id: "cn-15p",
-      title: "Kiểm tra 15 phút – Vẽ kĩ thuật (KNTT)",
-      mode: "15p",
-      durationMin: 15,
-      level: "Cơ bản",
-      description: "Đề kiểm tra nhanh 15 phút về khổ giấy, nét vẽ và 3 hình chiếu vuông góc.",
-      questions: [
-        { id: "c15-1", type: "mcq", topicKey: "ve-ki-thuat", points: 2, question: "Kích thước của khổ giấy A4 theo tiêu chuẩn là:", options: ["210 × 297 mm", "297 × 420 mm", "420 × 594 mm", "100 × 200 mm"], answer: 0, solution: "Khổ A4 có kích thước chuẩn $210 \\times 297\\text{ mm}$." },
-        { id: "c15-2", type: "mcq", topicKey: "ve-ki-thuat", points: 2, question: "Loại nét vẽ nào dùng để vẽ cạnh khuất, đường bao khuất?", options: ["Nét đứt mảnh", "Nét liền đậm", "Nét gạch dài chấm mảnh", "Nét lượn sóng"], answer: 0, solution: "Nét đứt mảnh biểu diễn cạnh khuất và đường bao khuất." },
-        { id: "c15-3", type: "mcq", topicKey: "ve-ki-thuat", points: 2, question: "Hình chiếu cạnh (chiếu từ trái sang) nằm ở vị trí nào?", options: ["Bên phải hình chiếu đứng", "Ngay dưới hình chiếu đứng", "Phía trên hình chiếu đứng", "Bên trái hình chiếu bằng"], answer: 0, solution: "Hình chiếu cạnh đặt bên phải hình chiếu đứng." },
-        { id: "c15-4", type: "fill", topicKey: "ve-ki-thuat", points: 2, question: "Tỉ lệ 1:1 trên bản vẽ được gọi là tỉ lệ ____.", accepts: ["nguyên hình"], solution: "1:1 là tỉ lệ nguyên hình; 1:2 là thu nhỏ; 2:1 là phóng to." },
-        { id: "c15-5", type: "fill", topicKey: "ve-ki-thuat", points: 2, question: "Một tờ giấy khổ A2 có diện tích bằng ____ tờ giấy khổ A4.", accepts: ["4", "bốn"], solution: "$A2 = 2 A3 = 4 A4$." }
+      "id": "cn-15p",
+      "title": "Kiểm tra 15 phút – Vẽ kĩ thuật (KNTT)",
+      "mode": "15p",
+      "durationMin": 15,
+      "level": "Cơ bản",
+      "description": "Đề kiểm tra nhanh 15 phút về khổ giấy, nét vẽ và 3 hình chiếu vuông góc.",
+      "questions": [
+        {
+          "id": "c15-1",
+          "type": "mcq",
+          "topicKey": "ve-ki-thuat",
+          "points": 2,
+          "question": "Kích thước của khổ giấy A4 theo tiêu chuẩn là:",
+          "options": [
+            "210 × 297 mm",
+            "297 × 420 mm",
+            "420 × 594 mm",
+            "100 × 200 mm"
+          ],
+          "answer": 0,
+          "solution": "Khổ A4 có kích thước chuẩn $210 \\times 297\\text{ mm}$."
+        },
+        {
+          "id": "c15-2",
+          "type": "mcq",
+          "topicKey": "ve-ki-thuat",
+          "points": 2,
+          "question": "Loại nét vẽ nào dùng để vẽ cạnh khuất, đường bao khuất?",
+          "options": [
+            "Nét đứt mảnh",
+            "Nét liền đậm",
+            "Nét gạch dài chấm mảnh",
+            "Nét lượn sóng"
+          ],
+          "answer": 0,
+          "solution": "Nét đứt mảnh biểu diễn cạnh khuất và đường bao khuất."
+        },
+        {
+          "id": "c15-3",
+          "type": "mcq",
+          "topicKey": "ve-ki-thuat",
+          "points": 2,
+          "question": "Hình chiếu cạnh (chiếu từ trái sang) nằm ở vị trí nào?",
+          "options": [
+            "Bên phải hình chiếu đứng",
+            "Ngay dưới hình chiếu đứng",
+            "Phía trên hình chiếu đứng",
+            "Bên trái hình chiếu bằng"
+          ],
+          "answer": 0,
+          "solution": "Hình chiếu cạnh đặt bên phải hình chiếu đứng."
+        },
+        {
+          "id": "c15-4",
+          "type": "fill",
+          "topicKey": "ve-ki-thuat",
+          "points": 2,
+          "question": "Tỉ lệ 1:1 trên bản vẽ được gọi là tỉ lệ ____.",
+          "accepts": [
+            "nguyên hình"
+          ],
+          "solution": "1:1 là tỉ lệ nguyên hình; 1:2 là thu nhỏ; 2:1 là phóng to."
+        },
+        {
+          "id": "c15-5",
+          "type": "fill",
+          "topicKey": "ve-ki-thuat",
+          "points": 2,
+          "question": "Một tờ giấy khổ A2 có diện tích bằng ____ tờ giấy khổ A4.",
+          "accepts": [
+            "4",
+            "bốn"
+          ],
+          "solution": "$A2 = 2 A3 = 4 A4$."
+        }
       ]
     },
     {
-      id: "cn-45p",
-      title: "Kiểm tra 45 phút – Vẽ kĩ thuật & Cơ khí (KNTT)",
-      mode: "45p",
-      durationMin: 45,
-      level: "Trung bình – Khá",
-      description: "Đề 1 tiết gồm Bản vẽ kĩ thuật, Vật liệu cơ khí, Dụng cụ gia công và Tính tỉ số truyền.",
-      questions: [
-        { id: "c45-1", type: "mcq", topicKey: "ve-ki-thuat", points: 2, question: "Bản vẽ nào có thêm bảng kê để phục vụ việc lắp ghép các chi tiết?", options: ["Bản vẽ lắp", "Bản vẽ chi tiết", "Bản vẽ phác thảo", "Sơ đồ mạch điện"], answer: 0, solution: "Bản vẽ lắp có bảng kê liệt kê tên, số lượng, vật liệu các chi tiết." },
-        { id: "c45-2", type: "mcq", topicKey: "co-khi", points: 2, question: "Trong nhóm kim loại đen, thép khác gang ở điểm nào?", options: ["Thép có tỉ lệ cacbon ≤ 2,14% nên dẻo dai hơn gang", "Thép làm từ nhựa", "Gang dẫn điện tốt hơn đồng", "Thép chỉ có màu đỏ"], answer: 0, solution: "Thép ($C \\le 2{,}14\\%$) dẻo dai; Gang ($C > 2{,}14\\%$) giòn hơn." },
-        { id: "c45-3", type: "mcq", topicKey: "co-khi", points: 2, question: "Cơ cấu tay quay – con trượt biến đổi chuyển động như thế nào?", options: ["Quay tròn thành tịnh tiến qua lại (hoặc ngược lại)", "Tịnh tiến thành đứng yên", "Lắc qua lại thành đứng yên", "Không biến đổi chuyển động"], answer: 0, solution: "Tay quay – con trượt biến chuyển động quay tròn thành tịnh tiến (như pít-tông xi-lanh)." },
-        { id: "c45-4", type: "fill", topicKey: "co-khi", points: 2, question: "Đĩa xe đạp có $Z_1 = 44$ răng quay $50\\text{ vòng/phút}$, líp có $Z_2 = 22$ răng. Tốc độ quay của líp là ____ vòng/phút.", accepts: ["100"], solution: "$i = 44/22 = 2 \\Rightarrow n_2 = 2 \\times 50 = 100\\text{ vòng/phút}$." },
-        { id: "c45-5", type: "essay", topicKey: "co-khi", points: 2, question: "Nêu 3 quy tắc an toàn khi sử dụng dụng cụ gia công cơ khí cầm tay (cưa, đục, dũa).", rubric: ["Kẹp chặt vật gia công bằng ê tô.", "Đeo kính/găng tay bảo hộ phù hợp, không thổi phoi bằng miệng.", "Kiểm tra cán búa/dũa chắc chắn trước khi làm."], solution: "Kẹp chặt phôi trên ê tô, kiểm tra độ chắc chắn của cán dụng cụ, mang bảo hộ và dùng chổi quét phoi thay vì thổi bằng miệng." }
+      "id": "cn-45p",
+      "title": "Kiểm tra 45 phút – Vẽ kĩ thuật & Cơ khí (KNTT)",
+      "mode": "45p",
+      "durationMin": 45,
+      "level": "Trung bình – Khá",
+      "description": "Đề 1 tiết gồm Bản vẽ kĩ thuật, Vật liệu cơ khí, Dụng cụ gia công và Tính tỉ số truyền.",
+      "questions": [
+        {
+          "id": "c45-1",
+          "type": "mcq",
+          "topicKey": "ve-ki-thuat",
+          "points": 2,
+          "question": "Bản vẽ nào có thêm bảng kê để phục vụ việc lắp ghép các chi tiết?",
+          "options": [
+            "Bản vẽ lắp",
+            "Bản vẽ chi tiết",
+            "Bản vẽ phác thảo",
+            "Sơ đồ mạch điện"
+          ],
+          "answer": 0,
+          "solution": "Bản vẽ lắp có bảng kê liệt kê tên, số lượng, vật liệu các chi tiết."
+        },
+        {
+          "id": "c45-2",
+          "type": "mcq",
+          "topicKey": "co-khi",
+          "points": 2,
+          "question": "Trong nhóm kim loại đen, thép khác gang ở điểm nào?",
+          "options": [
+            "Thép có tỉ lệ cacbon ≤ 2,14% nên dẻo dai hơn gang",
+            "Thép làm từ nhựa",
+            "Gang dẫn điện tốt hơn đồng",
+            "Thép chỉ có màu đỏ"
+          ],
+          "answer": 0,
+          "solution": "Thép ($C \\le 2{,}14\\%$) dẻo dai; Gang ($C > 2{,}14\\%$) giòn hơn."
+        },
+        {
+          "id": "c45-3",
+          "type": "mcq",
+          "topicKey": "co-khi",
+          "points": 2,
+          "question": "Cơ cấu tay quay – con trượt biến đổi chuyển động như thế nào?",
+          "options": [
+            "Quay tròn thành tịnh tiến qua lại (hoặc ngược lại)",
+            "Tịnh tiến thành đứng yên",
+            "Lắc qua lại thành đứng yên",
+            "Không biến đổi chuyển động"
+          ],
+          "answer": 0,
+          "solution": "Tay quay – con trượt biến chuyển động quay tròn thành tịnh tiến (như pít-tông xi-lanh)."
+        },
+        {
+          "id": "c45-4",
+          "type": "fill",
+          "topicKey": "co-khi",
+          "points": 2,
+          "question": "Đĩa xe đạp có $Z_1 = 44$ răng quay $50\\text{ vòng/phút}$, líp có $Z_2 = 22$ răng. Tốc độ quay của líp là ____ vòng/phút.",
+          "accepts": [
+            "100"
+          ],
+          "solution": "$i = 44/22 = 2 \\Rightarrow n_2 = 2 \\times 50 = 100\\text{ vòng/phút}$."
+        },
+        {
+          "id": "c45-5",
+          "type": "essay",
+          "topicKey": "co-khi",
+          "points": 2,
+          "question": "Nêu 3 quy tắc an toàn khi sử dụng dụng cụ gia công cơ khí cầm tay (cưa, đục, dũa).",
+          "rubric": [
+            "Kẹp chặt vật gia công bằng ê tô.",
+            "Đeo kính/găng tay bảo hộ phù hợp, không thổi phoi bằng miệng.",
+            "Kiểm tra cán búa/dũa chắc chắn trước khi làm."
+          ],
+          "solution": "Kẹp chặt phôi trên ê tô, kiểm tra độ chắc chắn của cán dụng cụ, mang bảo hộ và dùng chổi quét phoi thay vì thổi bằng miệng."
+        }
       ]
     },
     {
-      id: "cn-chuong",
-      title: "Đề ôn tập Chương 3 & 4 – Kĩ thuật điện & Thiết kế kĩ thuật",
-      mode: "chapter",
-      durationMin: 45,
-      level: "Khá",
-      description: "Tổng ôn An toàn điện, Sơ cứu điện giật, Mạch điều khiển cảm biến và Quy trình thiết kế 5 bước.",
-      questions: [
-        { id: "cc-1", type: "mcq", topicKey: "ki-thuat-dien", points: 2, question: "Khi thấy bạn bị điện giật, việc đầu tiên cần làm là:", options: ["Ngắt ngay cầu dao/aptomat hoặc dùng gậy gỗ khô gạt dây điện ra", "Nắm tay kéo bạn ra", "Dùng thanh sắt gạt dây điện", "Tạt nước lên người bạn"], answer: 0, solution: "Phải cắt nguồn điện hoặc dùng vật cách điện khô." },
-        { id: "cc-2", type: "mcq", topicKey: "ki-thuat-dien", points: 2, question: "Để máy bơm tự động tưới khi đất khô, ta dùng loại mô đun cảm biến nào?", options: ["Cảm biến độ ẩm đất", "Cảm biến ánh sáng", "Cảm biến âm thanh", "Cảm biến áp suất lốp"], answer: 0, solution: "Cảm biến độ ẩm đất đo lượng ẩm để bật/tắt máy bơm." },
-        { id: "cc-3", type: "mcq", topicKey: "thiet-ke-ki-thuat", points: 2, question: "Trong quy trình thiết kế kĩ thuật, bước 'Chế tạo nguyên mẫu' nằm ngay sau bước nào?", options: ["Lập hồ sơ/bản vẽ thiết kế giải pháp đã chọn", "Đem bán hàng loạt", "Vứt bỏ ý tưởng", "Thử nghiệm"], answer: 0, solution: "Quy trình: Vấn đề → Giải pháp → Bản vẽ/Hồ sơ → Chế tạo nguyên mẫu → Thử nghiệm." },
-        { id: "cc-4", type: "fill", topicKey: "ki-thuat-dien", points: 2, question: "Sơ đồ khối mạch điện điều khiển gồm: Nguồn điện → Cảm biến → Khối xử lí → ____.", accepts: ["phụ tải", "thiết bị tiêu thụ"], solution: "Khối cuối cùng thực hiện công việc (đèn, bơm, còi) gọi là phụ tải." },
-        { id: "cc-5", type: "essay", topicKey: "thiet-ke-ki-thuat", points: 2, question: "Em hãy đề xuất ý tưởng thiết kế 1 sản phẩm đơn giản thân thiện môi trường cho góc học tập và nêu 2 tiêu chí đánh giá.", rubric: ["Nêu tên sản phẩm rõ ràng (vd: hộp bút từ chai nhựa/gỗ vụn, đèn học tự tắt).", "Nêu ít nhất 2 tiêu chí: an toàn, tiết kiệm, tái chế, thẩm mĩ."], solution: "Ví dụ: Thiết kế giá đỡ sách/hộp bút từ bìa cứng và gỗ tái chế; đánh giá theo tiêu chí độ bền chắc, an toàn không cạnh sắc và thân thiện môi trường." }
+      "id": "cn-chuong",
+      "title": "Đề ôn tập Chương 3 & 4 – Kĩ thuật điện & Thiết kế kĩ thuật",
+      "mode": "chapter",
+      "durationMin": 45,
+      "level": "Khá",
+      "description": "Tổng ôn An toàn điện, Sơ cứu điện giật, Mạch điều khiển cảm biến và Quy trình thiết kế 5 bước.",
+      "questions": [
+        {
+          "id": "cc-1",
+          "type": "mcq",
+          "topicKey": "an-toan-dien",
+          "points": 2,
+          "question": "Khi thấy bạn bị điện giật, việc đầu tiên cần làm là:",
+          "options": [
+            "Ngắt ngay cầu dao/aptomat hoặc dùng gậy gỗ khô gạt dây điện ra",
+            "Nắm tay kéo bạn ra",
+            "Dùng thanh sắt gạt dây điện",
+            "Tạt nước lên người bạn"
+          ],
+          "answer": 0,
+          "solution": "Phải cắt nguồn điện hoặc dùng vật cách điện khô."
+        },
+        {
+          "id": "cc-2",
+          "type": "mcq",
+          "topicKey": "ki-thuat-dien",
+          "points": 2,
+          "question": "Để máy bơm tự động tưới khi đất khô, ta dùng loại mô đun cảm biến nào?",
+          "options": [
+            "Cảm biến độ ẩm đất",
+            "Cảm biến ánh sáng",
+            "Cảm biến âm thanh",
+            "Cảm biến áp suất lốp"
+          ],
+          "answer": 0,
+          "solution": "Cảm biến độ ẩm đất đo lượng ẩm để bật/tắt máy bơm."
+        },
+        {
+          "id": "cc-3",
+          "type": "mcq",
+          "topicKey": "thiet-ke-ki-thuat",
+          "points": 2,
+          "question": "Trong 5 bước cơ bản của thiết kế kĩ thuật, bước nào đứng ngay trước bước 'Xây dựng nguyên mẫu'?",
+          "options": [
+            "Tìm hiểu tổng quan, đề xuất và lựa chọn giải pháp",
+            "Lập hồ sơ kĩ thuật",
+            "Thử nghiệm và đánh giá",
+            "Không có bước nào"
+          ],
+          "answer": 0,
+          "solution": "Thứ tự đúng: (1) Xác định vấn đề, xây dựng tiêu chí cần đạt của sản phẩm → (2) Tìm hiểu tổng quan, đề xuất và lựa chọn giải pháp → (3) Xây dựng nguyên mẫu → (4) Thử nghiệm và đánh giá → (5) Lập hồ sơ kĩ thuật. Lập hồ sơ kĩ thuật là bước cuối cùng, không đứng trước nguyên mẫu."
+        },
+        {
+          "id": "cc-4",
+          "type": "fill",
+          "topicKey": "ki-thuat-dien",
+          "points": 2,
+          "question": "Sơ đồ khối mạch điện điều khiển gồm: Nguồn điện → Cảm biến → Khối xử lí → ____.",
+          "accepts": [
+            "phụ tải",
+            "thiết bị tiêu thụ"
+          ],
+          "solution": "Khối cuối cùng thực hiện công việc (đèn, bơm, còi) gọi là phụ tải."
+        },
+        {
+          "id": "cc-5",
+          "type": "essay",
+          "topicKey": "thiet-ke-ki-thuat",
+          "points": 2,
+          "question": "Em hãy đề xuất ý tưởng thiết kế 1 sản phẩm đơn giản thân thiện môi trường cho góc học tập và nêu 2 tiêu chí đánh giá.",
+          "rubric": [
+            "Nêu tên sản phẩm rõ ràng (vd: hộp bút từ chai nhựa/gỗ vụn, đèn học tự tắt).",
+            "Nêu ít nhất 2 tiêu chí: an toàn, tiết kiệm, tái chế, thẩm mĩ."
+          ],
+          "solution": "Ví dụ: Thiết kế giá đỡ sách/hộp bút từ bìa cứng và gỗ tái chế; đánh giá theo tiêu chí độ bền chắc, an toàn không cạnh sắc và thân thiện môi trường."
+        }
       ]
     },
     {
-      id: "cn-final",
-      title: "Đề Thi Tổng Hợp Hết Môn Công Nghệ Lớp 8 (KNTT)",
-      mode: "final",
-      durationMin: 45,
-      level: "Tổng hợp",
-      description: "Đề thi cuối năm bao phủ Vẽ kĩ thuật, Cơ khí, Kĩ thuật điện và Thiết kế kĩ thuật.",
-      questions: [
-        { id: "cf-1", type: "mcq", topicKey: "ve-ki-thuat", points: 1.5, question: "Nét gạch dài chấm mảnh dùng để vẽ đối tượng nào trên bản vẽ kĩ thuật?", options: ["Đường tâm và đường trục đối xứng", "Cạnh thấy", "Cạnh khuất", "Đường kích thước"], answer: 0, solution: "Nét gạch dài chấm mảnh biểu diễn đường tâm, trục đối xứng." },
-        { id: "cf-2", type: "mcq", topicKey: "co-khi", points: 1.5, question: "Kim loại nào sau đây thuộc nhóm kim loại màu, nhẹ và chống ăn mòn tốt?", options: ["Nhôm (Al)", "Gang", "Thép cacbon", "Cao su"], answer: 0, solution: "Nhôm và đồng là các kim loại màu tiêu biểu." },
-        { id: "cf-3", type: "mcq", topicKey: "co-khi", points: 1.5, question: "Bộ truyền động nào truyền chuyển động êm, không ồn nhưng có thể bị trượt khi quá tải?", options: ["Truyền động đai", "Truyền động bánh răng", "Truyền động xích", "Tay quay con trượt"], answer: 0, solution: "Truyền động đai nhờ lực ma sát nên êm và chống quá tải bằng cách trượt." },
-        { id: "cf-4", type: "mcq", topicKey: "ki-thuat-dien", points: 1.5, question: "Vật liệu nào sau đây là vật liệu CÁCH ĐIỆN an toàn để làm vỏ bọc dây dẫn?", options: ["Nhựa PVC / Cao su", "Đồng", "Nhôm", "Sắt"], answer: 0, solution: "Nhựa và cao su là vật liệu cách điện." },
-        { id: "cf-5", type: "fill", topicKey: "co-khi", points: 2, question: "Bánh dẫn đường kính $D_1 = 20\\text{ cm}$ kéo bánh bị dẫn $D_2 = 10\\text{ cm}$. Tỉ số truyền $i =$ ____.", accepts: ["2"], solution: "$i = D_1 / D_2 = 20 / 10 = 2$." },
-        { id: "cf-6", type: "essay", topicKey: "ki-thuat-dien", points: 2, question: "Giải thích vì sao trước khi sửa chữa ổ cắm điện trong nhà ta bắt buộc phải ngắt aptomat tổng và dùng bút thử điện kiểm tra lại.", rubric: ["Ngắt aptomat để cắt hoàn toàn nguồn điện 220V.", "Dùng bút thử điện kiểm tra lại để chắc chắn không còn điện rò hoặc nhầm nhánh mạch, đảm bảo an toàn tính mạng."], solution: "Ngắt aptomat giúp loại bỏ điện áp nguy hiểm 220V và bút thử điện giúp xác nhận mạch đã thực sự mất điện trước khi chạm tay vào dây dẫn." },
-        { id: "cf-7", type: "mcq", topicKey: "ve-ki-thuat", points: 1, question: "Mặt cắt (hình cắt) trong bản vẽ nhà giúp kĩ sư xây dựng quan sát rõ nhất yếu tố nào?", options: ["Chiều cao các tầng, chiều cao cửa, kết cấu cầu thang và độ dốc mái", "Chỉ màu sơn tường bên ngoài", "Tên chủ nhà", "Hướng gió mùa đông"], answer: 0, solution: "Mặt cắt biểu diễn các kích thước theo phương thẳng đứng bên trong ngôi nhà." },
-        { id: "cf-8", type: "mcq", topicKey: "thiet-ke-ki-thuat", points: 1, question: "Bước cuối cùng của quy trình thiết kế kĩ thuật gồm 5 bước là gì?", options: ["Thử nghiệm nguyên mẫu, đánh giá và hoàn thiện thiết kế", "Xác định vấn đề", "Lập bản vẽ sơ bộ", "Mua dụng cụ"], answer: 0, solution: "Sau khi chế tạo nguyên mẫu cần thử nghiệm, đánh giá tiêu chí để cải tiến hoàn thiện." },
-        { id: "cf-9", type: "mcq", topicKey: "ki-thuat-dien", points: 1, question: "Cảm biến nào dùng để tự động bật còi báo khi phát hiện có người lạ đi qua hành lang vào ban đêm?", options: ["Cảm biến chuyển động / tiệm cận hồng ngoại", "Cảm biến độ ẩm đất", "Nhiệt kế thủy ngân", "Đồng hồ bấm giờ"], answer: 0, solution: "Cảm biến hồng ngoại phát hiện chuyển động của người." },
-        { id: "cf-10", type: "fill", topicKey: "ve-ki-thuat", points: 1, question: "Một tờ giấy khổ A0 có diện tích bằng ____ tờ giấy khổ A3.", accepts: ["8", "tám"], solution: "$A0 = 2 A1 = 4 A2 = 8 A3$." }
+      "id": "cn-final",
+      "title": "Đề Thi Tổng Hợp Hết Môn Công Nghệ Lớp 8 (KNTT)",
+      "mode": "final",
+      "durationMin": 45,
+      "level": "Tổng hợp",
+      "description": "Đề thi cuối năm bao phủ Vẽ kĩ thuật, Cơ khí, Kĩ thuật điện và Thiết kế kĩ thuật.",
+      "questions": [
+        {
+          "id": "cf-1",
+          "type": "mcq",
+          "topicKey": "ve-ki-thuat",
+          "points": 1.5,
+          "question": "Nét gạch dài chấm mảnh dùng để vẽ đối tượng nào trên bản vẽ kĩ thuật?",
+          "options": [
+            "Đường tâm và đường trục đối xứng",
+            "Cạnh thấy",
+            "Cạnh khuất",
+            "Đường kích thước"
+          ],
+          "answer": 0,
+          "solution": "Nét gạch dài chấm mảnh biểu diễn đường tâm, trục đối xứng."
+        },
+        {
+          "id": "cf-2",
+          "type": "mcq",
+          "topicKey": "co-khi",
+          "points": 1.5,
+          "question": "Kim loại nào sau đây thuộc nhóm kim loại màu, nhẹ và chống ăn mòn tốt?",
+          "options": [
+            "Nhôm (Al)",
+            "Gang",
+            "Thép cacbon",
+            "Cao su"
+          ],
+          "answer": 0,
+          "solution": "Nhôm và đồng là các kim loại màu tiêu biểu."
+        },
+        {
+          "id": "cf-3",
+          "type": "mcq",
+          "topicKey": "co-khi",
+          "points": 1.5,
+          "question": "Bộ truyền động nào truyền chuyển động êm, không ồn nhưng có thể bị trượt khi quá tải?",
+          "options": [
+            "Truyền động đai",
+            "Truyền động bánh răng",
+            "Truyền động xích",
+            "Tay quay con trượt"
+          ],
+          "answer": 0,
+          "solution": "Truyền động đai nhờ lực ma sát nên êm và chống quá tải bằng cách trượt."
+        },
+        {
+          "id": "cf-4",
+          "type": "mcq",
+          "topicKey": "an-toan-dien",
+          "points": 1.5,
+          "question": "Vật liệu nào sau đây là vật liệu CÁCH ĐIỆN an toàn để làm vỏ bọc dây dẫn?",
+          "options": [
+            "Nhựa PVC / Cao su",
+            "Đồng",
+            "Nhôm",
+            "Sắt"
+          ],
+          "answer": 0,
+          "solution": "Nhựa và cao su là vật liệu cách điện."
+        },
+        {
+          "id": "cf-5",
+          "type": "fill",
+          "topicKey": "co-khi",
+          "points": 2,
+          "question": "Bánh dẫn đường kính $D_1 = 20\\text{ cm}$ kéo bánh bị dẫn $D_2 = 10\\text{ cm}$. Tỉ số truyền $i =$ ____.",
+          "accepts": [
+            "2"
+          ],
+          "solution": "$i = D_1 / D_2 = 20 / 10 = 2$."
+        },
+        {
+          "id": "cf-6",
+          "type": "essay",
+          "topicKey": "an-toan-dien",
+          "points": 2,
+          "question": "Giải thích vì sao trước khi sửa chữa ổ cắm điện trong nhà ta bắt buộc phải ngắt aptomat tổng và dùng bút thử điện kiểm tra lại.",
+          "rubric": [
+            "Ngắt aptomat để cắt hoàn toàn nguồn điện 220V.",
+            "Dùng bút thử điện kiểm tra lại để chắc chắn không còn điện rò hoặc nhầm nhánh mạch, đảm bảo an toàn tính mạng."
+          ],
+          "solution": "Ngắt aptomat giúp loại bỏ điện áp nguy hiểm 220V và bút thử điện giúp xác nhận mạch đã thực sự mất điện trước khi chạm tay vào dây dẫn."
+        },
+        {
+          "id": "cf-7",
+          "type": "mcq",
+          "topicKey": "ve-ki-thuat",
+          "points": 1,
+          "question": "Mặt cắt (hình cắt) trong bản vẽ nhà giúp kĩ sư xây dựng quan sát rõ nhất yếu tố nào?",
+          "options": [
+            "Chiều cao các tầng, chiều cao cửa, kết cấu cầu thang và độ dốc mái",
+            "Chỉ màu sơn tường bên ngoài",
+            "Tên chủ nhà",
+            "Hướng gió mùa đông"
+          ],
+          "answer": 0,
+          "solution": "Mặt cắt biểu diễn các kích thước theo phương thẳng đứng bên trong ngôi nhà."
+        },
+        {
+          "id": "cf-8",
+          "type": "mcq",
+          "topicKey": "thiet-ke-ki-thuat",
+          "points": 1,
+          "question": "Bước cuối cùng của quy trình thiết kế kĩ thuật gồm 5 bước là gì?",
+          "options": [
+            "Lập hồ sơ kĩ thuật",
+            "Xác định vấn đề, xây dựng tiêu chí",
+            "Thử nghiệm và đánh giá",
+            "Xây dựng nguyên mẫu"
+          ],
+          "answer": 0,
+          "solution": "Bước cuối cùng là Lập hồ sơ kĩ thuật. Thứ tự: (1) Xác định vấn đề, xây dựng tiêu chí cần đạt của sản phẩm → (2) Tìm hiểu tổng quan, đề xuất và lựa chọn giải pháp → (3) Xây dựng nguyên mẫu → (4) Thử nghiệm và đánh giá → (5) Lập hồ sơ kĩ thuật."
+        },
+        {
+          "id": "cf-9",
+          "type": "mcq",
+          "topicKey": "ki-thuat-dien",
+          "points": 1,
+          "question": "Cảm biến nào dùng để tự động bật còi báo khi phát hiện có người lạ đi qua hành lang vào ban đêm?",
+          "options": [
+            "Cảm biến chuyển động / tiệm cận hồng ngoại",
+            "Cảm biến độ ẩm đất",
+            "Nhiệt kế thủy ngân",
+            "Đồng hồ bấm giờ"
+          ],
+          "answer": 0,
+          "solution": "Cảm biến hồng ngoại phát hiện chuyển động của người."
+        },
+        {
+          "id": "cf-10",
+          "type": "fill",
+          "topicKey": "ve-ki-thuat",
+          "points": 1,
+          "question": "Một tờ giấy khổ A0 có diện tích bằng ____ tờ giấy khổ A3.",
+          "accepts": [
+            "8",
+            "tám"
+          ],
+          "solution": "$A0 = 2 A1 = 4 A2 = 8 A3$."
+        }
       ]
     },
     {
-      id: "cn-hsg",
-      title: "Đề Bồi dưỡng HSG & Thiết kế Kĩ thuật – Công Nghệ 8",
-      mode: "hsg",
-      durationMin: 45,
-      level: "Vận dụng cao (HSG)",
-      description: "Bài toán hình chiếu vuông góc, tính tỉ số truyền động liên hợp, mạch cảm biến thông minh và thiết kế sản phẩm.",
-      questions: [
-        { id: "chsg-1", type: "mcq", topicKey: "ve-ki-thuat", points: 1.5, question: "Một chi tiết có hình dạng là khối nón cụt đặt đứng thẳng trên đáy lớn. Hình chiếu đứng và hình chiếu bằng của khối này lần lượt là:", options: ["Hình thang cân và hai đường tròn đồng tâm", "Hình chữ nhật và hình tròn", "Hai hình vuông bằng nhau", "Hình tam giác và hình vuông"], answer: 0, solution: "Nhìn từ trước (Đứng) thấy hình thang cân; nhìn từ trên xuống (Bằng) thấy hai đường tròn đồng tâm của đáy nhỏ và đáy lớn." },
-        { id: "chsg-2", type: "fill", topicKey: "co-khi", points: 1.5, question: "Một hệ truyền động ăn khớp có bánh dẫn $Z_1 = 20$ răng quay $150\\text{ vòng/phút}$ kéo bánh bị dẫn $Z_2 = 50$ răng. Tốc độ quay của bánh bị dẫn bằng ____ vòng/phút.", accepts: ["60"], solution: "$n_2 = n_1 \\cdot \\frac{Z_1}{Z_2} = 150 \\cdot \\frac{20}{50} = 60\\text{ vòng/phút}$." },
-        { id: "chsg-3", type: "mcq", topicKey: "ki-thuat-dien", points: 1.5, question: "Khi thiết kế mạch điện tự động tưới cây thông minh (nguồn → cảm biến độ ẩm đất → mô đun điều khiển rơ-le → máy bơm nước 12V), hiện tượng gì xảy ra nếu đấu sai cực dương/âm của mô đun cảm biến?", options: ["Mạch không hoạt động đúng hoặc có thể cháy hỏng vi mạch điện tử bên trong", "Máy bơm phun nước mạnh gấp đôi", "Đất tự động ướt ngay cả khi mất điện", "Cảm biến đo được nhiệt độ không khí thay cho độ ẩm"], answer: 0, solution: "Các mô đun điện tử DC phân cực (+/-) rất dễ hư hỏng nếu cấp ngược nguồn." },
-        { id: "chsg-4", type: "mcq", topicKey: "co-khi", points: 1.5, question: "Tại sao trong hộp số xe máy hoặc ô tô người ta dùng các cặp bánh răng kích thước khác nhau ăn khớp thay vì dùng dây đai cao su?", options: ["Vì truyền động bánh răng chịu tải rất lớn, truyền mô-men xoắn cao và tỉ số truyền chính xác không bị trượt", "Vì dây đai không thể truyền chuyển động quay", "Vì bánh răng không cần bôi trơn", "Vì bánh răng nhẹ hơn cao su"], answer: 0, solution: "Truyền động bánh răng ăn khớp truyền được công suất lớn và tỉ số truyền chính xác tuyệt đối." },
-        { id: "chsg-5", type: "mcq", topicKey: "thiet-ke-ki-thuat", points: 1.5, question: "Nếu mô hình cầu giấy trong thử nghiệm chịu tải bị võng ở giữa khi đặt vật nặng 500g, bước cải tiến hợp lí nhất theo tư duy kĩ thuật là gì?", options: ["Gia cố kết cấu bằng cách gấp nếp tam giác/thanh giằng hoặc tăng số lớp chịu lực ở dầm giữa rồi thử nghiệm lại", "Bỏ luôn bước thử nghiệm và giữ nguyên bản cũ", "Chỉ tô lại màu sơn cho đẹp hơn", "Giảm độ dày giấy xuống"], answer: 0, solution: "Kết cấu tam giác / gấp gân tăng độ cứng vững rất hiệu quả trong thiết kế kĩ thuật." },
-        { id: "chsg-6", type: "essay", topicKey: "ki-thuat-dien", points: 2.5, question: "Thiết kế sơ đồ khối và giải thích nguyên lí hoạt động của hệ thống đèn hành lang tự động bật khi trời tối VÀ có người đi qua (kết hợp cả an toàn điện).", rubric: ["Nêu đúng 4 khối: Nguồn điện → Khối cảm biến (Ánh sáng + Chuyển động) → Khối xử lí/điều khiển → Phụ tải (Đèn LED) (1 điểm).", "Giải thích logic kết hợp: Trời tối (Cảm biến ánh sáng kích hoạt) VÀ có người (Cảm biến chuyển động phát hiện) thì đèn bật, sau vài chục giây hết người tự tắt (1 điểm).", "Nêu biện pháp an toàn (dùng nguồn hạ áp DC hoặc bọc cách điện kĩ, có cầu dao/aptomat bảo vệ) (0.5 điểm)."], solution: "Sơ đồ khối gồm Nguồn → Cảm biến ánh sáng + Cảm biến hồng ngoại → Mạch xử lí → Đèn. Đèn chỉ bật khi cả hai điều kiện 'trời tối' và 'có chuyển động' cùng thỏa mãn, giúp tiết kiệm điện tối đa và đảm bảo an toàn khi cách điện tốt." }
+      "id": "cn-hsg",
+      "title": "Đề Bồi dưỡng HSG & Thiết kế Kĩ thuật – Công Nghệ 8",
+      "mode": "hsg",
+      "durationMin": 45,
+      "level": "Vận dụng cao (HSG)",
+      "description": "Bài toán hình chiếu vuông góc, tính tỉ số truyền động liên hợp, mạch cảm biến thông minh và thiết kế sản phẩm.",
+      "questions": [
+        {
+          "id": "chsg-1",
+          "type": "mcq",
+          "topicKey": "ve-ki-thuat",
+          "points": 1.5,
+          "question": "Một chi tiết có hình dạng là khối nón cụt đặt đứng thẳng trên đáy lớn. Hình chiếu đứng và hình chiếu bằng của khối này lần lượt là:",
+          "options": [
+            "Hình thang cân và hai đường tròn đồng tâm",
+            "Hình chữ nhật và hình tròn",
+            "Hai hình vuông bằng nhau",
+            "Hình tam giác và hình vuông"
+          ],
+          "answer": 0,
+          "solution": "Nhìn từ trước (Đứng) thấy hình thang cân; nhìn từ trên xuống (Bằng) thấy hai đường tròn đồng tâm của đáy nhỏ và đáy lớn."
+        },
+        {
+          "id": "chsg-2",
+          "type": "fill",
+          "topicKey": "co-khi",
+          "points": 1.5,
+          "question": "Một hệ truyền động ăn khớp có bánh dẫn $Z_1 = 20$ răng quay $150\\text{ vòng/phút}$ kéo bánh bị dẫn $Z_2 = 50$ răng. Tốc độ quay của bánh bị dẫn bằng ____ vòng/phút.",
+          "accepts": [
+            "60"
+          ],
+          "solution": "$n_2 = n_1 \\cdot \\frac{Z_1}{Z_2} = 150 \\cdot \\frac{20}{50} = 60\\text{ vòng/phút}$."
+        },
+        {
+          "id": "chsg-3",
+          "type": "mcq",
+          "topicKey": "ki-thuat-dien",
+          "points": 1.5,
+          "question": "Khi thiết kế mạch điện tự động tưới cây thông minh (nguồn → cảm biến độ ẩm đất → mô đun điều khiển rơ-le → máy bơm nước 12V), hiện tượng gì xảy ra nếu đấu sai cực dương/âm của mô đun cảm biến?",
+          "options": [
+            "Mạch không hoạt động đúng hoặc có thể cháy hỏng vi mạch điện tử bên trong",
+            "Máy bơm phun nước mạnh gấp đôi",
+            "Đất tự động ướt ngay cả khi mất điện",
+            "Cảm biến đo được nhiệt độ không khí thay cho độ ẩm"
+          ],
+          "answer": 0,
+          "solution": "Các mô đun điện tử DC phân cực (+/-) rất dễ hư hỏng nếu cấp ngược nguồn."
+        },
+        {
+          "id": "chsg-4",
+          "type": "mcq",
+          "topicKey": "co-khi",
+          "points": 1.5,
+          "question": "Tại sao trong hộp số xe máy hoặc ô tô người ta dùng các cặp bánh răng kích thước khác nhau ăn khớp thay vì dùng dây đai cao su?",
+          "options": [
+            "Vì truyền động bánh răng chịu tải rất lớn, truyền mô-men xoắn cao và tỉ số truyền chính xác không bị trượt",
+            "Vì dây đai không thể truyền chuyển động quay",
+            "Vì bánh răng không cần bôi trơn",
+            "Vì bánh răng nhẹ hơn cao su"
+          ],
+          "answer": 0,
+          "solution": "Truyền động bánh răng ăn khớp truyền được công suất lớn và tỉ số truyền chính xác tuyệt đối."
+        },
+        {
+          "id": "chsg-5",
+          "type": "mcq",
+          "topicKey": "thiet-ke-ki-thuat",
+          "points": 1.5,
+          "question": "Nếu mô hình cầu giấy trong thử nghiệm chịu tải bị võng ở giữa khi đặt vật nặng 500g, bước cải tiến hợp lí nhất theo tư duy kĩ thuật là gì?",
+          "options": [
+            "Gia cố kết cấu bằng cách gấp nếp tam giác/thanh giằng hoặc tăng số lớp chịu lực ở dầm giữa rồi thử nghiệm lại",
+            "Bỏ luôn bước thử nghiệm và giữ nguyên bản cũ",
+            "Chỉ tô lại màu sơn cho đẹp hơn",
+            "Giảm độ dày giấy xuống"
+          ],
+          "answer": 0,
+          "solution": "Kết cấu tam giác / gấp gân tăng độ cứng vững rất hiệu quả trong thiết kế kĩ thuật."
+        },
+        {
+          "id": "chsg-6",
+          "type": "essay",
+          "topicKey": "an-toan-dien",
+          "points": 2.5,
+          "question": "Thiết kế sơ đồ khối và giải thích nguyên lí hoạt động của hệ thống đèn hành lang tự động bật khi trời tối VÀ có người đi qua (kết hợp cả an toàn điện).",
+          "rubric": [
+            "Nêu đúng 4 khối: Nguồn điện → Khối cảm biến (Ánh sáng + Chuyển động) → Khối xử lí/điều khiển → Phụ tải (Đèn LED) (1 điểm).",
+            "Giải thích logic kết hợp: Trời tối (Cảm biến ánh sáng kích hoạt) VÀ có người (Cảm biến chuyển động phát hiện) thì đèn bật, sau vài chục giây hết người tự tắt (1 điểm).",
+            "Nêu biện pháp an toàn (dùng nguồn hạ áp DC hoặc bọc cách điện kĩ, có cầu dao/aptomat bảo vệ) (0.5 điểm)."
+          ],
+          "solution": "Sơ đồ khối gồm Nguồn → Cảm biến ánh sáng + Cảm biến hồng ngoại → Mạch xử lí → Đèn. Đèn chỉ bật khi cả hai điều kiện 'trời tối' và 'có chuyển động' cùng thỏa mãn, giúp tiết kiệm điện tối đa và đảm bảo an toàn khi cách điện tốt."
+        }
       ]
     }
   ]
 };
 
 window.CN8_DATA.advanced = {
-  exercises: [
-    { id: "cadv-1", topicKey: "ve-ki-thuat", level: "Vận dụng cao", type: "Trắc nghiệm", question: "Một chi tiết có kích thước dài thực tế $150\\text{ mm}$ được vẽ với chiều dài $30\\text{ mm}$ trên bản vẽ. Tỉ lệ bản vẽ và con số ghi trên đường kích thước lần lượt là:", options: ["Tỉ lệ 1:5 và con số ghi kích thước là 150", "Tỉ lệ 5:1 và con số ghi 30", "Tỉ lệ 1:5 và con số ghi 30", "Tỉ lệ 1:2 và con số ghi 150"], answer: 0, hints: ["$30 : 150 = 1 : 5$ (thu nhỏ), nhưng con số ghi trên bản vẽ LUÔN là kích thước THẬT."], solution: "Tỉ lệ thu nhỏ $1:5$ và ghi kích thước thật $150$ (mm)." },
-    { id: "cadv-2", topicKey: "co-khi", level: "Vận dụng cao", type: "Điền từ", question: "Bánh dẫn quay $120\\text{ vòng/phút}$ với tỉ số truyền $i = \\frac{n_1}{n_2} = 0.5$. Tốc độ quay của bánh bị dẫn $n_2$ bằng ____ vòng/phút.", accepts: ["240"], hints: ["$n_2 = n_1 / i = 120 / 0.5$ (đây là bộ truyền tăng tốc)."], solution: "$n_2 = 120 / 0.5 = 240\\text{ vòng/phút}$." },
-    { id: "cadv-3", topicKey: "ki-thuat-dien", level: "Vận dụng cao", type: "Trắc nghiệm", question: "Khi sử dụng kìm điện để cắt dây đồng, phần tay cầm kìm phải đảm bảo điều kiện nào?", options: ["Có lớp vỏ nhựa/cao su bọc kín nguyên vẹn chịu điện áp quy định, không bị rách nứt", "Để trần kim loại cho dễ cầm", "Ngâm kìm vào nước cho sạch", "Dùng kìm thay bút thử điện"], answer: 0, hints: ["Vật liệu cách điện ở chuôi cầm ngăn dòng điện truyền qua tay người."], solution: "Tay cầm phải bọc cách điện nguyên vẹn và luôn ngắt nguồn trước khi sửa chữa." },
-    { id: "cadv-4", topicKey: "thiet-ke-ki-thuat", level: "Vận dụng cao", type: "Trắc nghiệm", question: "Trong thiết kế cầu chịu lực từ que gỗ nhỏ, dạng hình học cơ bản nào giúp kết cấu giàn chịu tải tốt nhất và ít biến dạng nhất?", options: ["Hệ khung tam giác ghép liên hoàn", "Khung hình chữ nhật rỗng không thanh chéo", "Chỉ dùng 1 que đặt ngang", "Khung ngũ giác lỏng lẻo"], answer: 0, hints: ["Tam giác là hình đa giác cứng vững nhất về mặt kết cấu (không tự xô lệch khi giữ nguyên độ dài cạnh)."], solution: "Kết cấu tam giác phân tán lực đều và giữ hình dạng ổn định khi chịu tải." },
-    { id: "cadv-5", topicKey: "ve-ki-thuat", level: "Vận dụng cao", type: "Trắc nghiệm", question: "Nếu một vật thể có rãnh khuất nằm bên trong không nhìn thấy từ mặt ngoài, người vẽ kĩ thuật dùng loại nét nào trên hình chiếu đứng để biểu diễn cạnh của rãnh khuất đó?", options: ["Nét đứt mảnh", "Nét liền đậm", "Nét gạch dài chấm mảnh", "Không vẽ"], answer: 0, hints: ["Phân biệt cạnh thấy (nét liền đậm) và cạnh khuất (nét đứt mảnh)."], solution: "Nét đứt mảnh biểu diễn cạnh khuất và đường bao khuất." },
-    { id: "cadv-6", topicKey: "thiet-ke-ki-thuat", level: "Vận dụng cao", type: "Tự luận", isOpenEnded: true, question: "Nếu gia đình em muốn tiết kiệm nước sạch và tự động tưới cây ban công mỗi khi đi vắng 5 ngày, em hãy đề xuất 2 phương án kĩ thuật (1 không dùng điện và 1 dùng cảm biến) và so sánh ưu – nhược điểm.", hints: ["Phương án 1: hệ thống nhỏ giọt trọng lực từ bình nước; Phương án 2: mạch cảm biến độ ẩm + bơm mini 12V."], solution: "Bài mẫu: (1) Không dùng điện: hệ thống nhỏ giọt từ chai nước đục lỗ điều chỉnh van dây chuyền dịch — ưu điểm rẻ, an toàn tuyệt đối, không cần nguồn; nhược điểm lượng nước cố định không theo thời tiết. (2) Dùng cảm biến độ ẩm + bơm 12V: ưu điểm tự động tưới đúng lúc đất khô; nhược điểm chi phí cao hơn và cần nguồn điện/pin ổn định." }
+  "exercises": [
+    {
+      "id": "cadv-1",
+      "topicKey": "ve-ki-thuat",
+      "level": "Vận dụng cao",
+      "type": "Trắc nghiệm",
+      "question": "Một chi tiết có kích thước dài thực tế $150\\text{ mm}$ được vẽ với chiều dài $30\\text{ mm}$ trên bản vẽ. Tỉ lệ bản vẽ và con số ghi trên đường kích thước lần lượt là:",
+      "options": [
+        "Tỉ lệ 1:5 và con số ghi kích thước là 150",
+        "Tỉ lệ 5:1 và con số ghi 30",
+        "Tỉ lệ 1:5 và con số ghi 30",
+        "Tỉ lệ 1:2 và con số ghi 150"
+      ],
+      "answer": 0,
+      "hints": [
+        "$30 : 150 = 1 : 5$ (thu nhỏ), nhưng con số ghi trên bản vẽ LUÔN là kích thước THẬT."
+      ],
+      "solution": "Tỉ lệ thu nhỏ $1:5$ và ghi kích thước thật $150$ (mm)."
+    },
+    {
+      "id": "cadv-2",
+      "topicKey": "co-khi",
+      "level": "Vận dụng cao",
+      "type": "Điền từ",
+      "question": "Bánh dẫn quay $120\\text{ vòng/phút}$ với tỉ số truyền $i = \\frac{n_1}{n_2} = 0.5$. Tốc độ quay của bánh bị dẫn $n_2$ bằng ____ vòng/phút.",
+      "accepts": [
+        "240"
+      ],
+      "hints": [
+        "$n_2 = n_1 / i = 120 / 0.5$ (đây là bộ truyền tăng tốc)."
+      ],
+      "solution": "$n_2 = 120 / 0.5 = 240\\text{ vòng/phút}$."
+    },
+    {
+      "id": "cadv-3",
+      "topicKey": "ki-thuat-dien",
+      "level": "Vận dụng cao",
+      "type": "Trắc nghiệm",
+      "question": "Khi sử dụng kìm điện để cắt dây đồng, phần tay cầm kìm phải đảm bảo điều kiện nào?",
+      "options": [
+        "Có lớp vỏ nhựa/cao su bọc kín nguyên vẹn chịu điện áp quy định, không bị rách nứt",
+        "Để trần kim loại cho dễ cầm",
+        "Ngâm kìm vào nước cho sạch",
+        "Dùng kìm thay bút thử điện"
+      ],
+      "answer": 0,
+      "hints": [
+        "Vật liệu cách điện ở chuôi cầm ngăn dòng điện truyền qua tay người."
+      ],
+      "solution": "Tay cầm phải bọc cách điện nguyên vẹn và luôn ngắt nguồn trước khi sửa chữa."
+    },
+    {
+      "id": "cadv-4",
+      "topicKey": "thiet-ke-ki-thuat",
+      "level": "Vận dụng cao",
+      "type": "Trắc nghiệm",
+      "question": "Trong thiết kế cầu chịu lực từ que gỗ nhỏ, dạng hình học cơ bản nào giúp kết cấu giàn chịu tải tốt nhất và ít biến dạng nhất?",
+      "options": [
+        "Hệ khung tam giác ghép liên hoàn",
+        "Khung hình chữ nhật rỗng không thanh chéo",
+        "Chỉ dùng 1 que đặt ngang",
+        "Khung ngũ giác lỏng lẻo"
+      ],
+      "answer": 0,
+      "hints": [
+        "Tam giác là hình đa giác cứng vững nhất về mặt kết cấu (không tự xô lệch khi giữ nguyên độ dài cạnh)."
+      ],
+      "solution": "Kết cấu tam giác phân tán lực đều và giữ hình dạng ổn định khi chịu tải."
+    },
+    {
+      "id": "cadv-5",
+      "topicKey": "ve-ki-thuat",
+      "level": "Vận dụng cao",
+      "type": "Trắc nghiệm",
+      "question": "Nếu một vật thể có rãnh khuất nằm bên trong không nhìn thấy từ mặt ngoài, người vẽ kĩ thuật dùng loại nét nào trên hình chiếu đứng để biểu diễn cạnh của rãnh khuất đó?",
+      "options": [
+        "Nét đứt mảnh",
+        "Nét liền đậm",
+        "Nét gạch dài chấm mảnh",
+        "Không vẽ"
+      ],
+      "answer": 0,
+      "hints": [
+        "Phân biệt cạnh thấy (nét liền đậm) và cạnh khuất (nét đứt mảnh)."
+      ],
+      "solution": "Nét đứt mảnh biểu diễn cạnh khuất và đường bao khuất."
+    },
+    {
+      "id": "cadv-6",
+      "topicKey": "thiet-ke-ki-thuat",
+      "level": "Vận dụng cao",
+      "type": "Tự luận",
+      "isOpenEnded": true,
+      "question": "Nếu gia đình em muốn tiết kiệm nước sạch và tự động tưới cây ban công mỗi khi đi vắng 5 ngày, em hãy đề xuất 2 phương án kĩ thuật (1 không dùng điện và 1 dùng cảm biến) và so sánh ưu – nhược điểm.",
+      "hints": [
+        "Phương án 1: hệ thống nhỏ giọt trọng lực từ bình nước; Phương án 2: mạch cảm biến độ ẩm + bơm mini 12V."
+      ],
+      "solution": "Bài mẫu: (1) Không dùng điện: hệ thống nhỏ giọt từ chai nước đục lỗ điều chỉnh van dây chuyền dịch — ưu điểm rẻ, an toàn tuyệt đối, không cần nguồn; nhược điểm lượng nước cố định không theo thời tiết. (2) Dùng cảm biến độ ẩm + bơm 12V: ưu điểm tự động tưới đúng lúc đất khô; nhược điểm chi phí cao hơn và cần nguồn điện/pin ổn định."
+    }
   ]
 };

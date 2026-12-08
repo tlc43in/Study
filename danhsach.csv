@@ -183,112 +183,165 @@
 7,"Kết nối tri thức","tinhoc7","Tin học 7","th7-c1","Chủ đề: Bảng tính điện tử (Excel) & An toàn mạng xã hội","th7-b2","Bài 2: Hệ điều hành, Phần mềm ứng dụng & Thuật toán tìm kiếm, sắp xếp",5,0,1,5
 7,"Kết nối tri thức","congnghe7","Công nghệ 7","cn7-c1","Chủ đề: Trồng trọt, Bảo vệ rừng & Chăn nuôi – Thủy sản","cn7-b1","Bài 1: Quy trình trồng trọt & Bảo vệ rừng",5,0,1,5
 7,"Kết nối tri thức","congnghe7","Công nghệ 7","cn7-c1","Chủ đề: Trồng trọt, Bảo vệ rừng & Chăn nuôi – Thủy sản","cn7-b2","Bài 2: Chăn nuôi & Thủy sản bền vững",5,0,1,5
-8,"Kết nối tri thức","toan8","Toán học 8","ch1","Chương 1: Đa thức & Hằng đẳng thức đáng nhớ","ch1-b1","Bài 1: Đơn thức, Đa thức và Phép nhân chia đa thức",56,104,9,5
-8,"Kết nối tri thức","toan8","Toán học 8","ch1","Chương 1: Đa thức & Hằng đẳng thức đáng nhớ","ch1-b2","Bài 2: 7 Hằng đẳng thức đáng nhớ & Phân tích đa thức thành nhân tử",56,104,9,5
-8,"Kết nối tri thức","toan8","Toán học 8","ch2","Chương 2: Phân thức đại số","ch2-b1","Bài 3: Tính chất cơ bản & Rút gọn phân thức đại số",56,104,9,5
-8,"Kết nối tri thức","toan8","Toán học 8","ch2","Chương 2: Phân thức đại số","ch2-b2","Bài 4: Cộng, trừ, nhân, chia phân thức đại số",56,104,9,5
-8,"Kết nối tri thức","toan8","Toán học 8","ch3","Chương 3: Phương trình bậc nhất một ẩn","ch3-b1","Bài 5: Phương trình bậc nhất một ẩn & Phương trình tích",56,104,9,5
-8,"Kết nối tri thức","toan8","Toán học 8","ch3","Chương 3: Phương trình bậc nhất một ẩn","ch3-b2","Bài 6: Giải bài toán bằng cách lập phương trình bậc nhất một ẩn",56,104,9,5
-8,"Kết nối tri thức","toan8","Toán học 8","ch4","Chương 4: Hàm số bậc nhất y = ax + b (Chương 7 SGK KNTT)","ch4-b1","Bài 7: Hàm số bậc nhất y = ax + b & Hệ số góc của đường thẳng",56,104,9,5
-8,"Kết nối tri thức","toan8","Toán học 8","ch5","Chương 5: Tứ giác & Các hình đặc biệt","ch5-b1","Bài 8: Tứ giác, Hình thang & Hình bình hành",56,104,9,5
-8,"Kết nối tri thức","toan8","Toán học 8","ch5","Chương 5: Tứ giác & Các hình đặc biệt","ch5-b2","Bài 9: Hình chữ nhật, Hình thoi & Hình vuông",56,104,9,5
-8,"Kết nối tri thức","toan8","Toán học 8","ch6","Chương 6: Định lí Ta-lét & Tam giác đồng dạng","ch6-b1","Bài 10: Định lí Ta-lét trong tam giác & Đường phân giác",56,104,9,5
-8,"Kết nối tri thức","toan8","Toán học 8","ch6","Chương 6: Định lí Ta-lét & Tam giác đồng dạng","ch6-b2","Bài 11: Tam giác đồng dạng & Ứng dụng",56,104,9,5
-8,"Kết nối tri thức","toan8","Toán học 8","ch7","Chương 7: Hình học trực quan (Hình chóp tam giác đều & Hình chóp tứ giác đều)","ch7-b1","Bài 12: Hình chóp tam giác đều & Hình chóp tứ giác đều",56,104,9,5
-8,"Kết nối tri thức","toan8","Toán học 8","ch8","Chương 8: Thống kê và Xác suất cơ bản","ch8-b1","Bài 13: Thu thập dữ liệu, Biểu đồ & Xác suất",56,104,9,5
-8,"Kết nối tri thức","toan8","Toán học 8","ch9","Chương 9: Kỹ năng Giải toán, Chứng minh & Trình bày","ch9-b1","Bài 14: Chiến lược đọc đề, Chứng minh & Trình bày bài thi",56,104,9,5
-8,"Kết nối tri thức","nguvan8","Ngữ văn 8","v-ch1","Chương 1: Câu chuyện của lịch sử & Truyện hiện đại (KNTT)","v-ch1-b1","Bài 1: Lá cờ thêu sáu chữ vàng (Nguyễn Huy Tưởng) & Quang Trung đại phá quân Thanh",62,6,5,5
-8,"Kết nối tri thức","nguvan8","Ngữ văn 8","v-ch1","Chương 1: Câu chuyện của lịch sử & Truyện hiện đại (KNTT)","v-ch1-b2","Bài 2: Mắt sói (Đa-ni-en Pen-nắc) & Chiếc lá cuối cùng (O. Hen-ri)",62,6,5,5
-8,"Kết nối tri thức","nguvan8","Ngữ văn 8","v-ch2","Chương 2: Thơ Đường luật & Thơ bảy chữ, Thơ tự do (KNTT)","v-ch2-b1","Bài 3: Thơ Đường luật – Thu điếu (Nguyễn Khuyến) & Qua Đèo Ngang (Bà Huyện Thanh Quan)",62,6,5,5
-8,"Kết nối tri thức","nguvan8","Ngữ văn 8","v-ch2","Chương 2: Thơ Đường luật & Thơ bảy chữ, Thơ tự do (KNTT)","v-ch2-b2","Bài 4: Thơ hiện đại – Nắng mới (Lưu Trọng Lư) & Bếp lửa (Bằng Việt)",62,6,5,5
-8,"Kết nối tri thức","nguvan8","Ngữ văn 8","v-ch3","Chương 3: Văn bản Nghị luận & Văn bản Thông tin (KNTT)","v-ch3-b1","Bài 5: Hịch tướng sĩ (Trần Quốc Tuấn) & Tinh thần yêu nước của nhân dân ta",62,6,5,5
-8,"Kết nối tri thức","nguvan8","Ngữ văn 8","v-ch3","Chương 3: Văn bản Nghị luận & Văn bản Thông tin (KNTT)","v-ch3-b2","Bài 6: Văn bản thông tin – Sao băng & Thích ứng biến đổi khí hậu",62,6,5,5
-8,"Kết nối tri thức","nguvan8","Ngữ văn 8","v-ch4","Chương 4: Kiến thức Tiếng Việt (Từ vựng, Ngữ pháp & Tu từ)","v-ch4-b1","Bài 7: Từ tượng hình, Tượng thanh & Biện pháp tu từ (Nói quá, Nói giảm nói tránh)",62,6,5,5
-8,"Kết nối tri thức","nguvan8","Ngữ văn 8","v-ch4","Chương 4: Kiến thức Tiếng Việt (Từ vựng, Ngữ pháp & Tu từ)","v-ch4-b2","Bài 8: Trợ từ, Thán từ, Tình thái từ & Câu ghép, Dấu câu, Liên kết đoạn",62,6,5,5
-8,"Kết nối tri thức","nguvan8","Ngữ văn 8","v-ch5","Chương 5: Thực hành Viết (Tự sự, Biểu cảm, Nghị luận, Thuyết minh)","v-ch5-b1","Bài 9: Viết đoạn văn & Bài văn Tự sự – Biểu cảm",62,6,5,5
-8,"Kết nối tri thức","nguvan8","Ngữ văn 8","v-ch5","Chương 5: Thực hành Viết (Tự sự, Biểu cảm, Nghị luận, Thuyết minh)","v-ch5-b2","Bài 10: Viết bài văn Nghị luận & Thuyết minh",62,6,5,5
-8,"Kết nối tri thức","nguvan8","Ngữ văn 8","v-ch6","Chương 6: Nói & Nghe, Cảm thụ văn học & Vận dụng đời sống","v-ch6-b1","Bài 11: Nói & Nghe – Thuyết trình, Thảo luận & Phản biện văn minh",62,6,5,5
-8,"Kết nối tri thức","tienganh8","Tiếng Anh 8","e-ch1","Module 1 (Global Success U1–U3): Leisure Time, Countryside & Teenagers","e-u1","Unit 1: Life in the Countryside vs City + Phonetics Basics",64,43,9,5
-8,"Kết nối tri thức","tienganh8","Tiếng Anh 8","e-ch1","Module 1 (Global Success U1–U3): Leisure Time, Countryside & Teenagers","e-u2","Unit 2: Customs, Traditions & Ethnic Groups of Viet Nam",64,43,9,5
-8,"Kết nối tri thức","tienganh8","Tiếng Anh 8","e-ch2","Unit 3–4: Environment, Natural Disasters & Technology","e-u3","Unit 3: Protecting the Environment & Natural Disasters",64,43,9,5
-8,"Kết nối tri thức","tienganh8","Tiếng Anh 8","e-ch2","Unit 3–4: Environment, Natural Disasters & Technology","e-u4","Unit 4: Communication, Science & Technology + Passive & Conditionals",64,43,9,5
-8,"Kết nối tri thức","tienganh8","Tiếng Anh 8","e-ch3","Unit 5–6: Modals, Relative Clauses & English-Speaking Cultures","e-u5","Unit 5: Relative Clauses & Modal Verbs in Communication",64,43,9,5
-8,"Kết nối tri thức","tienganh8","Tiếng Anh 8","e-ch3","Unit 5–6: Modals, Relative Clauses & English-Speaking Cultures","e-u6","Unit 6: English-Speaking Countries & Academic Writing",64,43,9,5
-8,"Kết nối tri thức","tienganh8","Tiếng Anh 8","e-ch4","Unit 7–8: Integrated Skills & Exam Mastery (Listening – Speaking – Reading – Writing)","e-u7","Unit 7: Listening & Reading Comprehension Strategies",64,43,9,5
-8,"Kết nối tri thức","tienganh8","Tiếng Anh 8","e-ch4","Unit 7–8: Integrated Skills & Exam Mastery (Listening – Speaking – Reading – Writing)","e-u8","Unit 8: Speaking, Pronunciation Stress & Sentence Transformation",64,43,9,5
-8,"Kết nối tri thức","ly8","Vật lí 8 (KHTN)","l-ch1","Chương 1: Cơ học – Chuyển động, Vận tốc, Lực & Quán tính","l-ch1-b1","Bài 1: Chuyển động cơ học & Vận tốc",68,6,5,5
-8,"Kết nối tri thức","ly8","Vật lí 8 (KHTN)","l-ch1","Chương 1: Cơ học – Chuyển động, Vận tốc, Lực & Quán tính","l-ch1-b2","Bài 2: Biểu diễn Lực, Hai lực cân bằng, Quán tính & Lực ma sát",68,6,5,5
-8,"Kết nối tri thức","ly8","Vật lí 8 (KHTN)","l-ch2","Chương 2: Áp suất & Lực đẩy Ác-si-mét","l-ch2-b1","Bài 3: Áp suất chất rắn, Chất lỏng & Áp suất khí quyển",68,6,5,5
-8,"Kết nối tri thức","ly8","Vật lí 8 (KHTN)","l-ch2","Chương 2: Áp suất & Lực đẩy Ác-si-mét","l-ch2-b2","Bài 4: Lực đẩy Ác-si-mét & Điều kiện vật nổi, vật chìm",68,6,5,5
-8,"Kết nối tri thức","ly8","Vật lí 8 (KHTN)","l-ch3","Chương 3: Công cơ học, Công suất & Cơ năng","l-ch3-b1","Bài 5: Công cơ học, Định luật về Công & Công suất",68,6,5,5
-8,"Kết nối tri thức","ly8","Vật lí 8 (KHTN)","l-ch3","Chương 3: Công cơ học, Công suất & Cơ năng","l-ch3-b2","Bài 6: Cơ năng (Động năng, Thế năng) & Chuyển hóa năng lượng",68,6,5,5
-8,"Kết nối tri thức","ly8","Vật lí 8 (KHTN)","l-ch4","Chương 4: Nhiệt học & Kỹ năng Thực hành đo đạc","l-ch4-b1","Bài 7: Cấu tạo chất, Nhiệt năng & Dẫn nhiệt – Đối lưu – Bức xạ nhiệt",68,6,5,5
-8,"Kết nối tri thức","ly8","Vật lí 8 (KHTN)","l-ch4","Chương 4: Nhiệt học & Kỹ năng Thực hành đo đạc","l-ch4-b2","Bài 8: Công thức Nhiệt lượng, Cân bằng nhiệt & Thực hành đo đạc",68,6,5,5
-8,"Kết nối tri thức","ly8","Vật lí 8 (KHTN)","l-ch5","Chương 5: Khối lượng riêng, Moment lực & Điện học (KHTN 8 KNTT)","l-ch5-b1","Bài 9: Khối lượng riêng & Tác dụng làm quay của lực (Moment lực, Đòn bẩy)",68,6,5,5
-8,"Kết nối tri thức","ly8","Vật lí 8 (KHTN)","l-ch5","Chương 5: Khối lượng riêng, Moment lực & Điện học (KHTN 8 KNTT)","l-ch5-b2","Bài 10: Hiện tượng nhiễm điện, Dòng điện & Mạch điện đơn giản",68,6,5,5
-8,"Kết nối tri thức","hoa8","Hóa học 8 (KHTN)","h-ch1","Chương 1: Nguyên tử, Phân tử khối, Hóa trị & Công thức hóa học (KHTN 8)","h-ch1-b1","Bài 1: Nguyên tử, Đơn chất – Hợp chất & Phân tử khối (amu)",62,6,5,5
-8,"Kết nối tri thức","hoa8","Hóa học 8 (KHTN)","h-ch1","Chương 1: Nguyên tử, Phân tử khối, Hóa trị & Công thức hóa học (KHTN 8)","h-ch1-b2","Bài 2: Hóa trị & Lập Công thức hóa học (CTHH)",62,6,5,5
-8,"Kết nối tri thức","hoa8","Hóa học 8 (KHTN)","h-ch2","Chương 2: Phản ứng hóa học & Bảo toàn khối lượng","h-ch2-b1","Bài 3: Sự biến đổi chất & Phản ứng hóa học",62,6,5,5
-8,"Kết nối tri thức","hoa8","Hóa học 8 (KHTN)","h-ch2","Chương 2: Phản ứng hóa học & Bảo toàn khối lượng","h-ch2-b2","Bài 4: Định luật Bảo toàn khối lượng & Phương trình hóa học",62,6,5,5
-8,"Kết nối tri thức","hoa8","Hóa học 8 (KHTN)","h-ch2","Chương 2: Phản ứng hóa học & Bảo toàn khối lượng","h-ch2-b3","Bài 4b: Tốc độ phản ứng & Chất xúc tác",62,6,5,5
-8,"Kết nối tri thức","hoa8","Hóa học 8 (KHTN)","h-ch3","Chương 3: Mol & Tính toán Hóa học","h-ch3-b1","Bài 5: Mol, Khối lượng mol, Thể tích mol & Tỉ khối chất khí",62,6,5,5
-8,"Kết nối tri thức","hoa8","Hóa học 8 (KHTN)","h-ch3","Chương 3: Mol & Tính toán Hóa học","h-ch3-b2","Bài 6: Tính theo Công thức hóa học & Phương trình hóa học",62,6,5,5
-8,"Kết nối tri thức","hoa8","Hóa học 8 (KHTN)","h-ch4","Chương 4: Dung dịch, Độ tan & Nồng độ","h-ch4-b1","Bài 7: Dung dịch, Độ tan & Nồng độ phần trăm (C%)",62,6,5,5
-8,"Kết nối tri thức","hoa8","Hóa học 8 (KHTN)","h-ch4","Chương 4: Dung dịch, Độ tan & Nồng độ","h-ch4-b2","Bài 8: Nồng độ Mol ($C_M$) & Pha chế dung dịch",62,6,5,5
-8,"Kết nối tri thức","hoa8","Hóa học 8 (KHTN)","h-ch5","Chương 5: Oxit, Axit, Bazơ, Muối & An toàn Thí nghiệm","h-ch5-b1","Bài 9: Oxit, Axit, Bazơ, Muối & Thang đo pH",62,6,5,5
-8,"Kết nối tri thức","hoa8","Hóa học 8 (KHTN)","h-ch5","Chương 5: Oxit, Axit, Bazơ, Muối & An toàn Thí nghiệm","h-ch5-b2","Bài 10: Thực hành An toàn Phòng thí nghiệm & Hóa học Đời sống",62,6,5,5
-8,"Kết nối tri thức","sinh8","Sinh học 8 (KHTN)","s-ch1","Chương 1: Khái quát cơ thể người & Hệ vận động","s-ch1-b1","Bài 1: Khái quát về cơ thể người – Tế bào, Mô & Hệ cơ quan",66,6,5,5
-8,"Kết nối tri thức","sinh8","Sinh học 8 (KHTN)","s-ch1","Chương 1: Khái quát cơ thể người & Hệ vận động","s-ch1-b2","Bài 2: Hệ vận động – Bộ xương, Hệ cơ & Phòng cong vẹo cột sống",66,6,5,5
-8,"Kết nối tri thức","sinh8","Sinh học 8 (KHTN)","s-ch2","Chương 2: Tuần hoàn & Hô hấp","s-ch2-b3","Bài 3: Tuần hoàn – Máu, Tim, Hệ mạch & Lưu thông máu",66,6,5,5
-8,"Kết nối tri thức","sinh8","Sinh học 8 (KHTN)","s-ch2","Chương 2: Tuần hoàn & Hô hấp","s-ch2-b4","Bài 4: Hô hấp – Đường dẫn khí, Phổi & Trao đổi khí",66,6,5,5
-8,"Kết nối tri thức","sinh8","Sinh học 8 (KHTN)","s-ch3","Chương 3: Tiêu hóa, Trao đổi chất & Năng lượng","s-ch3-b5","Bài 5: Tiêu hóa – Biến đổi thức ăn & Hấp thụ chất dinh dưỡng",66,6,5,5
-8,"Kết nối tri thức","sinh8","Sinh học 8 (KHTN)","s-ch3","Chương 3: Tiêu hóa, Trao đổi chất & Năng lượng","s-ch3-b6","Bài 6: Trao đổi chất, Năng lượng, Vitamin & Muối khoáng",66,6,5,5
-8,"Kết nối tri thức","sinh8","Sinh học 8 (KHTN)","s-ch4","Chương 4: Bài tiết & Da","s-ch4-b7","Bài 7: Bài tiết nước tiểu – Cấu tạo thận & Quá trình tạo nước tiểu",66,6,5,5
-8,"Kết nối tri thức","sinh8","Sinh học 8 (KHTN)","s-ch4","Chương 4: Bài tiết & Da","s-ch4-b8","Bài 8: Da & Điều hòa thân nhiệt",66,6,5,5
-8,"Kết nối tri thức","sinh8","Sinh học 8 (KHTN)","s-ch5","Chương 5: Thần kinh, Giác quan, Nội tiết & Sinh sản","s-ch5-b9","Bài 9: Hệ thần kinh, Phản xạ & Các giác quan (Mắt, Tai)",66,6,5,5
-8,"Kết nối tri thức","sinh8","Sinh học 8 (KHTN)","s-ch5","Chương 5: Thần kinh, Giác quan, Nội tiết & Sinh sản","s-ch5-b10","Bài 10: Nội tiết, Sinh sản & Sức khỏe vị thành niên",66,6,5,5
-8,"Kết nối tri thức","sinh8","Sinh học 8 (KHTN)","s-ch6","Chương 6: Sinh vật và Môi trường (KHTN 8 KNTT)","s-ch6-b1","Bài 11: Môi trường, Nhân tố sinh thái & Quần thể – Quần xã sinh vật",66,6,5,5
-8,"Kết nối tri thức","sinh8","Sinh học 8 (KHTN)","s-ch6","Chương 6: Sinh vật và Môi trường (KHTN 8 KNTT)","s-ch6-b2","Bài 12: Hệ sinh thái, Chuỗi thức ăn & Bảo vệ đa dạng sinh học",66,6,5,5
-8,"Kết nối tri thức","lichsu8","Lịch sử 8","su-ch1","Chương 1: Châu Âu, Bắc Mỹ (XVI–XVIII) & Đông Nam Á (XVI–XIX)","su-ch1-b1","Bài 1: Cách mạng tư sản (Anh, Bắc Mỹ, Pháp) & Cách mạng công nghiệp",62,6,5,5
-8,"Kết nối tri thức","lichsu8","Lịch sử 8","su-ch1","Chương 1: Châu Âu, Bắc Mỹ (XVI–XVIII) & Đông Nam Á (XVI–XIX)","su-ch1-b2","Bài 2: Đông Nam Á từ nửa sau thế kỉ XVI đến thế kỉ XIX",62,6,5,5
-8,"Kết nối tri thức","lichsu8","Lịch sử 8","su-ch2","Chương 2: Việt Nam từ đầu thế kỉ XVI đến thế kỉ XVIII","su-ch2-b3","Bài 3: Xung đột Trịnh – Nguyễn, Khai phá Đàng Trong & Phong trào Tây Sơn",62,6,5,5
-8,"Kết nối tri thức","lichsu8","Lịch sử 8","su-ch2","Chương 2: Việt Nam từ đầu thế kỉ XVI đến thế kỉ XVIII","su-ch2-b4","Bài 4: Văn hóa, Nghệ thuật & Chữ Quốc ngữ thế kỉ XVI – XVIII",62,6,5,5
-8,"Kết nối tri thức","lichsu8","Lịch sử 8","su-ch3","Chương 3: Việt Nam nửa đầu thế kỉ XIX & Kỹ năng Lịch sử","su-ch3-b5","Bài 5: Việt Nam nửa đầu thế kỉ XIX – Triều Nguyễn",62,6,5,5
-8,"Kết nối tri thức","lichsu8","Lịch sử 8","su-ch3","Chương 3: Việt Nam nửa đầu thế kỉ XIX & Kỹ năng Lịch sử","su-ch3-b6","Bài 6: Kỹ năng Lịch sử – Đọc tư liệu, So sánh & Đánh giá nhân vật",62,6,5,5
-8,"Kết nối tri thức","lichsu8","Lịch sử 8","su-ch4","Chương 4: Thế giới cuối XIX – đầu XX & Khoa học – Văn hóa XVIII–XIX","su-ch4-b7","Bài 7: Chủ nghĩa đế quốc, Phong trào công nhân & Thế chiến I (1914–1918)",62,6,5,5
-8,"Kết nối tri thức","lichsu8","Lịch sử 8","su-ch4","Chương 4: Thế giới cuối XIX – đầu XX & Khoa học – Văn hóa XVIII–XIX","su-ch4-b8","Bài 8: Thành tựu Khoa học, Kĩ thuật, Văn học & Nghệ thuật (XVIII–XIX)",62,6,5,5
-8,"Kết nối tri thức","diali8","Địa lí 8","d-ch1","Chương 1: Vị trí địa lí, Phạm vi lãnh thổ & Địa hình Việt Nam","d-ch1-b1","Bài 1: Vị trí địa lí, phạm vi lãnh thổ & hình dạng Việt Nam",62,6,5,5
-8,"Kết nối tri thức","diali8","Địa lí 8","d-ch1","Chương 1: Vị trí địa lí, Phạm vi lãnh thổ & Địa hình Việt Nam","d-ch1-b2","Bài 2: Địa hình Việt Nam – Đồi núi, Đồng bằng & Bờ biển",62,6,5,5
-8,"Kết nối tri thức","diali8","Địa lí 8","d-ch2","Chương 2: Khí hậu & Thủy văn Việt Nam","d-ch2-b3","Bài 3: Khí hậu Việt Nam – Gió mùa & Sự phân hóa đa dạng",62,6,5,5
-8,"Kết nối tri thức","diali8","Địa lí 8","d-ch2","Chương 2: Khí hậu & Thủy văn Việt Nam","d-ch2-b4","Bài 4: Thủy văn Việt Nam – Sông ngòi, Hồ & Chế độ nước",62,6,5,5
-8,"Kết nối tri thức","diali8","Địa lí 8","d-ch3","Chương 3: Đất, Sinh vật & Kỹ năng Địa lí","d-ch3-b5","Bài 5: Đất, Sinh vật & Bảo vệ tài nguyên thiên nhiên",62,6,5,5
-8,"Kết nối tri thức","diali8","Địa lí 8","d-ch3","Chương 3: Đất, Sinh vật & Kỹ năng Địa lí","d-ch3-b6","Bài 6: Kỹ năng Địa lí – Bản đồ, Atlat, Biểu đồ & Số liệu",62,6,5,5
-8,"Kết nối tri thức","diali8","Địa lí 8","d-ch4","Chương 4: Biển đảo Việt Nam & Hai Chủ đề chung (Lớp 8 KNTT)","d-ch4-b7","Bài 7: Biển đảo Việt Nam & Chủ đề chung 2 – Bảo vệ chủ quyền Biển Đông",62,6,5,5
-8,"Kết nối tri thức","diali8","Địa lí 8","d-ch4","Chương 4: Biển đảo Việt Nam & Hai Chủ đề chung (Lớp 8 KNTT)","d-ch4-b8","Bài 8: Chủ đề chung 1 – Văn minh châu thổ sông Hồng và sông Cửu Long",62,6,5,5
-8,"Kết nối tri thức","gdcd8","GDCD 8","g-ch1","Chương 1: Truyền thống, Đa dạng văn hóa, Lao động & Lẽ phải","g-ch1-b1","Bài 1: Tự hào truyền thống dân tộc & Tôn trọng sự đa dạng của các dân tộc",54,6,5,5
-8,"Kết nối tri thức","gdcd8","GDCD 8","g-ch1","Chương 1: Truyền thống, Đa dạng văn hóa, Lao động & Lẽ phải","g-ch1-b2","Bài 2: Lao động cần cù, sáng tạo & Bảo vệ lẽ phải",54,6,5,5
-8,"Kết nối tri thức","gdcd8","GDCD 8","g-ch2","Chương 2: Bảo vệ môi trường & Tài nguyên thiên nhiên (KNTT)","g-ch2-b1","Bài 5: Bảo vệ môi trường và tài nguyên thiên nhiên (Phần 1 – Nhận thức)",54,6,5,5
-8,"Kết nối tri thức","gdcd8","GDCD 8","g-ch2","Chương 2: Bảo vệ môi trường & Tài nguyên thiên nhiên (KNTT)","g-ch2-b2","Bài 5 (tiếp): Bảo vệ môi trường và tài nguyên thiên nhiên (Phần 2 – Hành động)",54,6,5,5
-8,"Kết nối tri thức","gdcd8","GDCD 8","g-ch3","Chương 3: Phòng chống bạo lực & Quyền, nghĩa vụ Gia đình – Lao động","g-ch3-b1","Bài 7: Phòng, chống bạo lực gia đình & Bạo lực học đường",54,6,5,5
-8,"Kết nối tri thức","gdcd8","GDCD 8","g-ch3","Chương 3: Phòng chống bạo lực & Quyền, nghĩa vụ Gia đình – Lao động","g-ch3-b2","Bài 10: Quyền và nghĩa vụ lao động của công dân",54,6,5,5
-8,"Kết nối tri thức","gdcd8","GDCD 8","g-ch4","Chương 4: Mục tiêu cá nhân, Chi tiêu & Phòng ngừa tai nạn (KNTT)","g-ch4-b1","Bài 6 & 8: Xác định mục tiêu cá nhân & Lập kế hoạch chi tiêu",54,6,5,5
-8,"Kết nối tri thức","gdcd8","GDCD 8","g-ch4","Chương 4: Mục tiêu cá nhân, Chi tiêu & Phòng ngừa tai nạn (KNTT)","g-ch4-b2","Bài 9: Phòng ngừa tai nạn vũ khí, cháy, nổ và các chất độc hại",54,6,5,5
-8,"Kết nối tri thức","tinhoc8","Tin học 8","t-ch1","Chương 1: Phần cứng, Phần mềm & Hệ điều hành","t-ch1-b1","Bài 1: Phần cứng, Phần mềm & Hệ điều hành",54,6,5,5
-8,"Kết nối tri thức","tinhoc8","Tin học 8","t-ch1b","Chương 1 (tiếp): Mạng máy tính, Internet & Lưu trữ thông tin","t-ch1-b2","Bài 2: Mạng máy tính, Internet & Tổ chức lưu trữ, đánh giá thông tin",54,6,5,5
-8,"Kết nối tri thức","tinhoc8","Tin học 8","t-ch2","Chương 2: Đạo đức, Pháp luật & An toàn Kỹ năng số","t-ch2-b1","Bài 3: Đạo đức số, Bản quyền & Sử dụng AI có trách nhiệm",54,6,5,5
-8,"Kết nối tri thức","tinhoc8","Tin học 8","t-ch2","Chương 2: Đạo đức, Pháp luật & An toàn Kỹ năng số","t-ch2-b2","Bài 4: Bảo mật tài khoản, Chống lừa đảo & Sao lưu dữ liệu",54,6,5,5
-8,"Kết nối tri thức","tinhoc8","Tin học 8","t-ch3","Chương 3: Ứng dụng Tin học (Soạn thảo, Bảng tính, Trình chiếu & Đồ họa)","t-ch3-b1","Bài 5: Bảng tính điện tử – Công thức, Hàm & Biểu đồ",54,6,5,5
-8,"Kết nối tri thức","tinhoc8","Tin học 8","t-ch3","Chương 3: Ứng dụng Tin học (Soạn thảo, Bảng tính, Trình chiếu & Đồ họa)","t-ch3-b2","Bài 6: Soạn thảo văn bản, Trình chiếu & Đồ họa đa phương tiện",54,6,5,5
-8,"Kết nối tri thức","tinhoc8","Tin học 8","t-ch4","Chương 4: Thuật toán & Lập trình trực quan","t-ch4-b1","Bài 7: Thuật toán, Biến, Kiểu dữ liệu & Ba cấu trúc điều khiển",54,6,5,5
-8,"Kết nối tri thức","tinhoc8","Tin học 8","t-ch4","Chương 4: Thuật toán & Lập trình trực quan","t-ch4-b2","Bài 8: Thuật toán Tìm kiếm, Sắp xếp & Sửa lỗi chương trình (Debug)",54,6,5,5
-8,"Kết nối tri thức","congnghe8","Công nghệ 8","cn-ch1","Chương 1: Vẽ kĩ thuật (Kết nối tri thức)","cn-b1","Bài 1: Tiêu chuẩn bản vẽ kĩ thuật & Hình chiếu vuông góc",60,6,5,5
-8,"Kết nối tri thức","congnghe8","Công nghệ 8","cn-ch1","Chương 1: Vẽ kĩ thuật (Kết nối tri thức)","cn-b2","Bài 2: Bản vẽ chi tiết, Bản vẽ lắp & Bản vẽ nhà",60,6,5,5
-8,"Kết nối tri thức","congnghe8","Công nghệ 8","cn-ch2","Chương 2: Cơ khí (Vật liệu, Gia công & Truyền động)","cn-b3","Bài 3: Vật liệu cơ khí & Gia công cơ khí cầm tay",60,6,5,5
-8,"Kết nối tri thức","congnghe8","Công nghệ 8","cn-ch2","Chương 2: Cơ khí (Vật liệu, Gia công & Truyền động)","cn-b4","Bài 4: Truyền và biến đổi chuyển động",60,6,5,5
-8,"Kết nối tri thức","congnghe8","Công nghệ 8","cn-ch3","Chương 3: Kĩ thuật điện (An toàn & Mạch điện điều khiển)","cn-b5","Bài 5: An toàn điện & Sơ cứu người bị tai nạn điện",60,6,5,5
-8,"Kết nối tri thức","congnghe8","Công nghệ 8","cn-ch3","Chương 3: Kĩ thuật điện (An toàn & Mạch điện điều khiển)","cn-b6","Bài 6: Mạch điện điều khiển & Mô đun cảm biến",60,6,5,5
-8,"Kết nối tri thức","congnghe8","Công nghệ 8","cn-ch4","Chương 4: Thiết kế kĩ thuật (Kết nối tri thức)","cn-b7","Bài 7: Quy trình thiết kế kĩ thuật & Thực hành sáng tạo",60,6,5,5
-8,"Kết nối tri thức","congnghe8","Công nghệ 8","cn-ch4","Chương 4: Thiết kế kĩ thuật (Kết nối tri thức)","cn-b8","Bài 8: Ngành nghề phổ biến trong lĩnh vực kĩ thuật – công nghệ",60,6,5,5
+8,"Kết nối tri thức","toan8","Toán học 8","ch1","Chương I: Đa thức","ch1-b1","Bài 1–5: Đơn thức, đa thức; Phép cộng, trừ, nhân, chia đa thức",65,104,9,5
+8,"Kết nối tri thức","toan8","Toán học 8","ch2","Chương II: Hằng đẳng thức đáng nhớ và ứng dụng","ch1-b2","Bài 6–9: Hằng đẳng thức đáng nhớ & Phân tích đa thức thành nhân tử",65,104,9,5
+8,"Kết nối tri thức","toan8","Toán học 8","ch3","Chương III: Tứ giác","ch5-b1","Bài 10–12: Tứ giác; Hình thang cân; Hình bình hành",65,104,9,5
+8,"Kết nối tri thức","toan8","Toán học 8","ch3","Chương III: Tứ giác","ch5-b2","Bài 13–14: Hình chữ nhật; Hình thoi và hình vuông",65,104,9,5
+8,"Kết nối tri thức","toan8","Toán học 8","ch4","Chương IV: Định lí Thalès","ch6-b1","Bài 15, 17: Định lí Thalès trong tam giác; Tính chất đường phân giác của tam giác",65,104,9,5
+8,"Kết nối tri thức","toan8","Toán học 8","ch4","Chương IV: Định lí Thalès","m-b16","Bài 16: Đường trung bình của tam giác",65,104,9,5
+8,"Kết nối tri thức","toan8","Toán học 8","ch5","Chương V: Dữ liệu và biểu đồ","m-b18","Bài 18–20: Thu thập và phân loại dữ liệu; Biểu diễn dữ liệu bằng bảng, biểu đồ; Phân tích số liệu thống kê dựa vào biểu đồ",65,104,9,5
+8,"Kết nối tri thức","toan8","Toán học 8","ch6","Chương VI: Phân thức đại số","ch2-b1","Bài 21–22: Phân thức đại số; Tính chất cơ bản của phân thức đại số",65,104,9,5
+8,"Kết nối tri thức","toan8","Toán học 8","ch6","Chương VI: Phân thức đại số","ch2-b2","Bài 23–24: Phép cộng, trừ, nhân, chia phân thức đại số",65,104,9,5
+8,"Kết nối tri thức","toan8","Toán học 8","ch7","Chương VII (phần 1): Phương trình bậc nhất một ẩn","ch3-b1","Bài 25: Phương trình bậc nhất một ẩn (kèm mở rộng: phương trình tích)",65,104,9,5
+8,"Kết nối tri thức","toan8","Toán học 8","ch7","Chương VII (phần 1): Phương trình bậc nhất một ẩn","ch3-b2","Bài 26: Giải bài toán bằng cách lập phương trình",65,104,9,5
+8,"Kết nối tri thức","toan8","Toán học 8","ch7b","Chương VII (phần 2): Hàm số và đồ thị","m-b27","Bài 27: Khái niệm hàm số và đồ thị của hàm số",65,104,9,5
+8,"Kết nối tri thức","toan8","Toán học 8","ch7b","Chương VII (phần 2): Hàm số và đồ thị","ch4-b1","Bài 28–29: Hàm số bậc nhất và đồ thị; Hệ số góc của đường thẳng",65,104,9,5
+8,"Kết nối tri thức","toan8","Toán học 8","ch8","Chương VIII: Mở đầu về tính xác suất của biến cố","ch8-b1","Bài 30–32: Kết quả có thể và kết quả thuận lợi; Cách tính xác suất bằng tỉ số; Mối liên hệ giữa xác suất thực nghiệm với xác suất và ứng dụng",65,104,9,5
+8,"Kết nối tri thức","toan8","Toán học 8","ch9","Chương IX: Tam giác đồng dạng","ch6-b2","Bài 33–34, 36–37: Hai tam giác đồng dạng; Ba trường hợp đồng dạng của hai tam giác; Các trường hợp đồng dạng của hai tam giác vuông; Hình đồng dạng",65,104,9,5
+8,"Kết nối tri thức","toan8","Toán học 8","ch9","Chương IX: Tam giác đồng dạng","m-b35","Bài 35: Định lí Pythagore và ứng dụng",65,104,9,5
+8,"Kết nối tri thức","toan8","Toán học 8","ch10","Chương X: Một số hình khối trong thực tiễn","ch7-b1","Bài 38–39: Hình chóp tam giác đều; Hình chóp tứ giác đều",65,104,9,5
+8,"Kết nối tri thức","toan8","Toán học 8","ch-kn","Kĩ năng giải toán (bổ trợ)","ch9-b1","[Bổ trợ] Chiến lược đọc đề, chứng minh & trình bày bài thi",65,104,9,5
+8,"Kết nối tri thức","nguvan8","Ngữ văn 8","v-c1","Bài 1: Câu chuyện của lịch sử","v-bai01","Bài 1: Câu chuyện của lịch sử",78,6,5,5
+8,"Kết nối tri thức","nguvan8","Ngữ văn 8","v-c2","Bài 2: Vẻ đẹp cổ điển","v-bai02","Bài 2: Vẻ đẹp cổ điển",78,6,5,5
+8,"Kết nối tri thức","nguvan8","Ngữ văn 8","v-c3","Bài 3: Lời sông núi","v-bai03","Bài 3: Lời sông núi",78,6,5,5
+8,"Kết nối tri thức","nguvan8","Ngữ văn 8","v-c4","Bài 4: Tiếng cười trào phúng trong thơ","v-bai04","Bài 4: Tiếng cười trào phúng trong thơ",78,6,5,5
+8,"Kết nối tri thức","nguvan8","Ngữ văn 8","v-c5","Bài 5: Những câu chuyện hài","v-bai05","Bài 5: Những câu chuyện hài",78,6,5,5
+8,"Kết nối tri thức","nguvan8","Ngữ văn 8","v-c6","Bài 6: Chân dung cuộc sống","v-bai06","Bài 6: Chân dung cuộc sống",78,6,5,5
+8,"Kết nối tri thức","nguvan8","Ngữ văn 8","v-c7","Bài 7: Tin yêu và ước vọng","v-bai07","Bài 7: Tin yêu và ước vọng",78,6,5,5
+8,"Kết nối tri thức","nguvan8","Ngữ văn 8","v-c8","Bài 8: Nhà văn và trang viết","v-bai08","Bài 8: Nhà văn và trang viết",78,6,5,5
+8,"Kết nối tri thức","nguvan8","Ngữ văn 8","v-c9","Bài 9: Hôm nay và ngày mai","v-bai09","Bài 9: Hôm nay và ngày mai",78,6,5,5
+8,"Kết nối tri thức","nguvan8","Ngữ văn 8","v-c10","Bài 10: Sách – người bạn đồng hành","v-bai10","Bài 10: Sách – người bạn đồng hành",78,6,5,5
+8,"Kết nối tri thức","nguvan8","Ngữ văn 8","v-ot-doc","Đọc kết nối: Nắng mới & Bếp lửa","v-ch2-b2","[Đọc kết nối] Nắng mới (Lưu Trọng Lư) & Bếp lửa (Bằng Việt)",78,6,5,5
+8,"Kết nối tri thức","nguvan8","Ngữ văn 8","v-ot-tv","Ôn tập tổng hợp: Tiếng Việt","v-ch4-b1","[Ôn tập] Từ tượng hình, tượng thanh & một số biện pháp tu từ",78,6,5,5
+8,"Kết nối tri thức","nguvan8","Ngữ văn 8","v-ot-tv","Ôn tập tổng hợp: Tiếng Việt","v-ch4-b2","[Ôn tập] Trợ từ, thán từ, câu ghép, dấu câu & liên kết",78,6,5,5
+8,"Kết nối tri thức","nguvan8","Ngữ văn 8","v-ot-viet","Ôn tập tổng hợp: Viết","v-ch5-b1","[Ôn tập] Viết đoạn văn & bài văn tự sự – biểu cảm",78,6,5,5
+8,"Kết nối tri thức","nguvan8","Ngữ văn 8","v-ot-viet","Ôn tập tổng hợp: Viết","v-ch5-b2","[Ôn tập] Viết bài văn nghị luận & thuyết minh",78,6,5,5
+8,"Kết nối tri thức","nguvan8","Ngữ văn 8","v-ot-nn","Ôn tập tổng hợp: Nói và nghe","v-ch6-b1","[Ôn tập] Nói và nghe – thuyết trình, thảo luận, phản biện",78,6,5,5
+8,"Kết nối tri thức","tienganh8","Tiếng Anh 8","e-m1","Units 1–3 & Review 1: Leisure time, Life in the countryside, Teenagers","e-unit-01","Unit 1: Leisure time",82,43,9,5
+8,"Kết nối tri thức","tienganh8","Tiếng Anh 8","e-m1","Units 1–3 & Review 1: Leisure time, Life in the countryside, Teenagers","e-unit-02","Unit 2: Life in the countryside",82,43,9,5
+8,"Kết nối tri thức","tienganh8","Tiếng Anh 8","e-m1","Units 1–3 & Review 1: Leisure time, Life in the countryside, Teenagers","e-unit-03","Unit 3: Teenagers",82,43,9,5
+8,"Kết nối tri thức","tienganh8","Tiếng Anh 8","e-m1","Units 1–3 & Review 1: Leisure time, Life in the countryside, Teenagers","e-review-1","Review 1 (Units 1–3)",82,43,9,5
+8,"Kết nối tri thức","tienganh8","Tiếng Anh 8","e-m2","Units 4–6 & Review 2: Ethnic groups, Customs and traditions, Lifestyles","e-unit-04","Unit 4: Ethnic groups of Viet Nam",82,43,9,5
+8,"Kết nối tri thức","tienganh8","Tiếng Anh 8","e-m2","Units 4–6 & Review 2: Ethnic groups, Customs and traditions, Lifestyles","e-unit-05","Unit 5: Our customs and traditions",82,43,9,5
+8,"Kết nối tri thức","tienganh8","Tiếng Anh 8","e-m2","Units 4–6 & Review 2: Ethnic groups, Customs and traditions, Lifestyles","e-unit-06","Unit 6: Lifestyles",82,43,9,5
+8,"Kết nối tri thức","tienganh8","Tiếng Anh 8","e-m2","Units 4–6 & Review 2: Ethnic groups, Customs and traditions, Lifestyles","e-review-2","Review 2 (Units 4–6)",82,43,9,5
+8,"Kết nối tri thức","tienganh8","Tiếng Anh 8","e-m3","Units 7–9 & Review 3: Environmental protection, Shopping, Natural disasters","e-unit-07","Unit 7: Environmental protection",82,43,9,5
+8,"Kết nối tri thức","tienganh8","Tiếng Anh 8","e-m3","Units 7–9 & Review 3: Environmental protection, Shopping, Natural disasters","e-unit-08","Unit 8: Shopping",82,43,9,5
+8,"Kết nối tri thức","tienganh8","Tiếng Anh 8","e-m3","Units 7–9 & Review 3: Environmental protection, Shopping, Natural disasters","e-unit-09","Unit 9: Natural disasters",82,43,9,5
+8,"Kết nối tri thức","tienganh8","Tiếng Anh 8","e-m3","Units 7–9 & Review 3: Environmental protection, Shopping, Natural disasters","e-review-3","Review 3 (Units 7–9)",82,43,9,5
+8,"Kết nối tri thức","tienganh8","Tiếng Anh 8","e-m4","Units 10–12 & Review 4: Communication in the future, Science and technology, Life on other planets","e-unit-10","Unit 10: Communication in the future",82,43,9,5
+8,"Kết nối tri thức","tienganh8","Tiếng Anh 8","e-m4","Units 10–12 & Review 4: Communication in the future, Science and technology, Life on other planets","e-unit-11","Unit 11: Science and technology",82,43,9,5
+8,"Kết nối tri thức","tienganh8","Tiếng Anh 8","e-m4","Units 10–12 & Review 4: Communication in the future, Science and technology, Life on other planets","e-unit-12","Unit 12: Life on other planets",82,43,9,5
+8,"Kết nối tri thức","tienganh8","Tiếng Anh 8","e-m4","Units 10–12 & Review 4: Communication in the future, Science and technology, Life on other planets","e-review-4","Review 4 (Units 10–12)",82,43,9,5
+8,"Kết nối tri thức","tienganh8","Tiếng Anh 8","e-mx","Mở rộng & kĩ năng thi (ngoài trọng tâm Global Success 8)","e-u4","[Mở rộng] Communication, Science & Technology + Passive & Conditionals",82,43,9,5
+8,"Kết nối tri thức","tienganh8","Tiếng Anh 8","e-mx","Mở rộng & kĩ năng thi (ngoài trọng tâm Global Success 8)","e-u5","[Mở rộng] Relative Clauses & Modal Verbs in Communication",82,43,9,5
+8,"Kết nối tri thức","tienganh8","Tiếng Anh 8","e-mx","Mở rộng & kĩ năng thi (ngoài trọng tâm Global Success 8)","e-u6","[Mở rộng] English-Speaking Countries & Academic Writing",82,43,9,5
+8,"Kết nối tri thức","tienganh8","Tiếng Anh 8","e-mx","Mở rộng & kĩ năng thi (ngoài trọng tâm Global Success 8)","e-u7","[Mở rộng] Listening & Reading Comprehension Strategies",82,43,9,5
+8,"Kết nối tri thức","tienganh8","Tiếng Anh 8","e-mx","Mở rộng & kĩ năng thi (ngoài trọng tâm Global Success 8)","e-u8","[Mở rộng] Speaking, Pronunciation Stress & Sentence Transformation",82,43,9,5
+8,"Kết nối tri thức","ly8","Vật lí 8 (KHTN)","l-ch3","Chương III: Khối lượng riêng và áp suất","l-b13","Bài 13–14: Khối lượng riêng & Thực hành xác định khối lượng riêng",87,6,5,5
+8,"Kết nối tri thức","ly8","Vật lí 8 (KHTN)","l-ch3","Chương III: Khối lượng riêng và áp suất","l-b15","Bài 15–16: Áp suất trên một bề mặt; Áp suất chất lỏng, áp suất khí quyển",87,6,5,5
+8,"Kết nối tri thức","ly8","Vật lí 8 (KHTN)","l-ch3","Chương III: Khối lượng riêng và áp suất","l-b17","Bài 17: Lực đẩy Archimedes",87,6,5,5
+8,"Kết nối tri thức","ly8","Vật lí 8 (KHTN)","l-ch4","Chương IV: Tác dụng làm quay của lực","l-b18","Bài 18–19: Tác dụng làm quay của lực. Moment lực & Đòn bẩy và ứng dụng",87,6,5,5
+8,"Kết nối tri thức","ly8","Vật lí 8 (KHTN)","l-ch5","Chương V: Điện","l-b20","Bài 20–22: Hiện tượng nhiễm điện do cọ xát; Dòng điện, nguồn điện; Mạch điện đơn giản",87,6,5,5
+8,"Kết nối tri thức","ly8","Vật lí 8 (KHTN)","l-ch5","Chương V: Điện","l-b23","Bài 23: Tác dụng của dòng điện",87,6,5,5
+8,"Kết nối tri thức","ly8","Vật lí 8 (KHTN)","l-ch5","Chương V: Điện","l-b24","Bài 24–25: Cường độ dòng điện và hiệu điện thế & Thực hành đo cường độ dòng điện, hiệu điện thế",87,6,5,5
+8,"Kết nối tri thức","ly8","Vật lí 8 (KHTN)","l-ch6","Chương VI: Nhiệt","l-b26","Bài 26–27: Năng lượng nhiệt và nội năng & Thực hành đo năng lượng nhiệt bằng joulemeter",87,6,5,5
+8,"Kết nối tri thức","ly8","Vật lí 8 (KHTN)","l-ch6","Chương VI: Nhiệt","l-b28","Bài 28: Sự truyền nhiệt",87,6,5,5
+8,"Kết nối tri thức","ly8","Vật lí 8 (KHTN)","l-ch6","Chương VI: Nhiệt","l-b29","Bài 29: Sự nở vì nhiệt",87,6,5,5
+8,"Kết nối tri thức","ly8","Vật lí 8 (KHTN)","l-chx","Ôn tập & mở rộng (ngoài chương trình KHTN 8)","l-x1","[Ôn tập KHTN 7] Chuyển động cơ học & Vận tốc",87,6,5,5
+8,"Kết nối tri thức","ly8","Vật lí 8 (KHTN)","l-chx","Ôn tập & mở rộng (ngoài chương trình KHTN 8)","l-x2","[Ôn tập KHTN 6–7] Biểu diễn Lực, Hai lực cân bằng, Quán tính & Lực ma sát",87,6,5,5
+8,"Kết nối tri thức","ly8","Vật lí 8 (KHTN)","l-chx","Ôn tập & mở rộng (ngoài chương trình KHTN 8)","l-x3","[Mở rộng KHTN 9] Công cơ học, Định luật về Công & Công suất",87,6,5,5
+8,"Kết nối tri thức","ly8","Vật lí 8 (KHTN)","l-chx","Ôn tập & mở rộng (ngoài chương trình KHTN 8)","l-x4","[Mở rộng KHTN 9] Cơ năng (Động năng, Thế năng) & Chuyển hóa năng lượng",87,6,5,5
+8,"Kết nối tri thức","ly8","Vật lí 8 (KHTN)","l-chx","Ôn tập & mở rộng (ngoài chương trình KHTN 8)","l-x5","[Mở rộng – không có bài riêng trong KHTN 8] Công thức Nhiệt lượng, Cân bằng nhiệt & Thực hành đo đạc",87,6,5,5
+8,"Kết nối tri thức","hoa8","Hóa học 8 (KHTN)","h-c0","Mở đầu – Bài 1","h-ch5-b2","Bài 1: Sử dụng một số hoá chất, thiết bị cơ bản trong phòng thí nghiệm",66,6,5,5
+8,"Kết nối tri thức","hoa8","Hóa học 8 (KHTN)","h-c1a","Chương I: Phản ứng hoá học – Bài 2","h-ch2-b1","Bài 2: Phản ứng hoá học",66,6,5,5
+8,"Kết nối tri thức","hoa8","Hóa học 8 (KHTN)","h-c1b","Chương I: Phản ứng hoá học – Bài 3","h-ch3-b1","Bài 3: Mol và tỉ khối chất khí",66,6,5,5
+8,"Kết nối tri thức","hoa8","Hóa học 8 (KHTN)","h-c1c","Chương I: Phản ứng hoá học – Bài 4","h-ch4-b1","Bài 4: Dung dịch và nồng độ (phần 1 – độ tan, nồng độ phần trăm)",66,6,5,5
+8,"Kết nối tri thức","hoa8","Hóa học 8 (KHTN)","h-c1c","Chương I: Phản ứng hoá học – Bài 4","h-ch4-b2","Bài 4: Dung dịch và nồng độ (phần 2 – nồng độ mol, pha chế)",66,6,5,5
+8,"Kết nối tri thức","hoa8","Hóa học 8 (KHTN)","h-c1d","Chương I: Phản ứng hoá học – Bài 5–7","h-ch2-b2","Bài 5: Định luật bảo toàn khối lượng và phương trình hoá học",66,6,5,5
+8,"Kết nối tri thức","hoa8","Hóa học 8 (KHTN)","h-c1d","Chương I: Phản ứng hoá học – Bài 5–7","h-ch3-b2","Bài 6: Tính theo phương trình hoá học",66,6,5,5
+8,"Kết nối tri thức","hoa8","Hóa học 8 (KHTN)","h-c1d","Chương I: Phản ứng hoá học – Bài 5–7","h-ch2-b3","Bài 7: Tốc độ phản ứng và chất xúc tác",66,6,5,5
+8,"Kết nối tri thức","hoa8","Hóa học 8 (KHTN)","h-c2","Chương II: Một số hợp chất thông dụng – Bài 8–12","h-ch5-b1","Bài 8–11: Acid; Base – Thang pH; Oxide; Muối",66,6,5,5
+8,"Kết nối tri thức","hoa8","Hóa học 8 (KHTN)","h-c2","Chương II: Một số hợp chất thông dụng – Bài 8–12","h-b12","Bài 12: Phân bón hoá học",66,6,5,5
+8,"Kết nối tri thức","hoa8","Hóa học 8 (KHTN)","h-ot","Ôn tập kiến thức nền KHTN 7","h-ch1-b1","[Ôn tập KHTN 7] Nguyên tử, đơn chất – hợp chất & khối lượng phân tử",66,6,5,5
+8,"Kết nối tri thức","hoa8","Hóa học 8 (KHTN)","h-ot","Ôn tập kiến thức nền KHTN 7","h-ch1-b2","[Ôn tập KHTN 7] Hoá trị & công thức hoá học",66,6,5,5
+8,"Kết nối tri thức","sinh8","Sinh học 8 (KHTN)","s-c1","Chương VII (1): Khái quát cơ thể người & hệ vận động","s-ch1-b1","Bài 30: Khái quát về cơ thể người",72,6,5,5
+8,"Kết nối tri thức","sinh8","Sinh học 8 (KHTN)","s-c1","Chương VII (1): Khái quát cơ thể người & hệ vận động","s-ch1-b2","Bài 31: Hệ vận động ở người",72,6,5,5
+8,"Kết nối tri thức","sinh8","Sinh học 8 (KHTN)","s-c2","Chương VII (2): Dinh dưỡng và tiêu hoá","s-ch3-b5","Bài 32: Dinh dưỡng và tiêu hoá ở người (phần 1 – tiêu hoá)",72,6,5,5
+8,"Kết nối tri thức","sinh8","Sinh học 8 (KHTN)","s-c2","Chương VII (2): Dinh dưỡng và tiêu hoá","s-ch3-b6","Bài 32: Dinh dưỡng và tiêu hoá ở người (phần 2 – dinh dưỡng)",72,6,5,5
+8,"Kết nối tri thức","sinh8","Sinh học 8 (KHTN)","s-c3","Chương VII (3): Máu, hệ tuần hoàn & hệ hô hấp","s-ch2-b3","Bài 33: Máu và hệ tuần hoàn của cơ thể người",72,6,5,5
+8,"Kết nối tri thức","sinh8","Sinh học 8 (KHTN)","s-c3","Chương VII (3): Máu, hệ tuần hoàn & hệ hô hấp","s-ch2-b4","Bài 34: Hệ hô hấp ở người",72,6,5,5
+8,"Kết nối tri thức","sinh8","Sinh học 8 (KHTN)","s-c4","Chương VII (4): Hệ bài tiết & điều hoà môi trường trong","s-ch4-b7","Bài 35: Hệ bài tiết ở người",72,6,5,5
+8,"Kết nối tri thức","sinh8","Sinh học 8 (KHTN)","s-c4","Chương VII (4): Hệ bài tiết & điều hoà môi trường trong","s-b36","Bài 36: Điều hoà môi trường trong của cơ thể người",72,6,5,5
+8,"Kết nối tri thức","sinh8","Sinh học 8 (KHTN)","s-c5","Chương VII (5): Thần kinh, giác quan, nội tiết, da & sinh sản","s-ch5-b9","Bài 37: Hệ thần kinh và các giác quan ở người",72,6,5,5
+8,"Kết nối tri thức","sinh8","Sinh học 8 (KHTN)","s-c5","Chương VII (5): Thần kinh, giác quan, nội tiết, da & sinh sản","s-ch5-b10","Bài 38 & 40: Hệ nội tiết ở người; Sinh sản ở người",72,6,5,5
+8,"Kết nối tri thức","sinh8","Sinh học 8 (KHTN)","s-c5","Chương VII (5): Thần kinh, giác quan, nội tiết, da & sinh sản","s-ch4-b8","Bài 39: Da và điều hoà thân nhiệt ở người",72,6,5,5
+8,"Kết nối tri thức","sinh8","Sinh học 8 (KHTN)","s-c6","Chương VIII: Sinh vật và môi trường","s-ch6-b1","Bài 41–43: Môi trường và các nhân tố sinh thái; Quần thể sinh vật; Quần xã sinh vật",72,6,5,5
+8,"Kết nối tri thức","sinh8","Sinh học 8 (KHTN)","s-c6","Chương VIII: Sinh vật và môi trường","s-ch6-b2","Bài 44 & 47: Hệ sinh thái; Bảo vệ môi trường",72,6,5,5
+8,"Kết nối tri thức","sinh8","Sinh học 8 (KHTN)","s-c6","Chương VIII: Sinh vật và môi trường","s-b45","Bài 45: Sinh quyển",72,6,5,5
+8,"Kết nối tri thức","sinh8","Sinh học 8 (KHTN)","s-c6","Chương VIII: Sinh vật và môi trường","s-b46","Bài 46: Cân bằng tự nhiên",72,6,5,5
+8,"Kết nối tri thức","lichsu8","Lịch sử 8","su-c1","Chương 1: Châu Âu và Bắc Mỹ từ nửa sau thế kỉ XVI đến thế kỉ XVIII","su-ch1-b1","Bài 1–3: Cách mạng tư sản Anh và Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ; Cách mạng tư sản Pháp; Cách mạng công nghiệp",74,6,5,5
+8,"Kết nối tri thức","lichsu8","Lịch sử 8","su-c2","Chương 2: Đông Nam Á từ nửa sau thế kỉ XVI đến giữa thế kỉ XIX","su-ch1-b2","Bài 4: Đông Nam Á từ nửa sau thế kỉ XVI đến giữa thế kỉ XIX",74,6,5,5
+8,"Kết nối tri thức","lichsu8","Lịch sử 8","su-c3","Chương 3: Việt Nam từ đầu thế kỉ XVI đến thế kỉ XVIII","su-b5-6","Bài 5–6: Xung đột Nam – Bắc triều và Trịnh – Nguyễn; Công cuộc khai phá vùng đất phía Nam từ thế kỉ XVI đến thế kỉ XVIII",74,6,5,5
+8,"Kết nối tri thức","lichsu8","Lịch sử 8","su-c3","Chương 3: Việt Nam từ đầu thế kỉ XVI đến thế kỉ XVIII","su-b7","Bài 7: Khởi nghĩa nông dân ở Đàng Ngoài thế kỉ XVIII",74,6,5,5
+8,"Kết nối tri thức","lichsu8","Lịch sử 8","su-c3","Chương 3: Việt Nam từ đầu thế kỉ XVI đến thế kỉ XVIII","su-ch2-b3","Bài 8: Phong trào Tây Sơn",74,6,5,5
+8,"Kết nối tri thức","lichsu8","Lịch sử 8","su-c3","Chương 3: Việt Nam từ đầu thế kỉ XVI đến thế kỉ XVIII","su-ch2-b4","Bài 9: Tình hình kinh tế, văn hoá, tôn giáo trong các thế kỉ XVI – XVIII",74,6,5,5
+8,"Kết nối tri thức","lichsu8","Lịch sử 8","su-c4","Chương 4: Châu Âu và nước Mỹ từ cuối thế kỉ XVIII đến đầu thế kỉ XX","su-ch4-b7","Bài 10–12: Sự hình thành chủ nghĩa đế quốc; Phong trào công nhân và sự ra đời của chủ nghĩa xã hội khoa học; Chiến tranh thế giới thứ nhất và Cách mạng tháng Mười Nga năm 1917",74,6,5,5
+8,"Kết nối tri thức","lichsu8","Lịch sử 8","su-c5","Chương 5: Sự phát triển của khoa học, kĩ thuật, văn học, nghệ thuật trong các thế kỉ XVIII – XIX","su-ch4-b8","Bài 13: Sự phát triển của khoa học, kĩ thuật, văn học, nghệ thuật trong các thế kỉ XVIII – XIX",74,6,5,5
+8,"Kết nối tri thức","lichsu8","Lịch sử 8","su-c6","Chương 6: Châu Á từ nửa sau thế kỉ XIX đến đầu thế kỉ XX","su-b14","Bài 14: Trung Quốc và Nhật Bản từ nửa sau thế kỉ XIX đến đầu thế kỉ XX",74,6,5,5
+8,"Kết nối tri thức","lichsu8","Lịch sử 8","su-c6","Chương 6: Châu Á từ nửa sau thế kỉ XIX đến đầu thế kỉ XX","su-b15","Bài 15: Ấn Độ và khu vực Đông Nam Á từ nửa sau thế kỉ XIX đến đầu thế kỉ XX",74,6,5,5
+8,"Kết nối tri thức","lichsu8","Lịch sử 8","su-c7","Chương 7: Việt Nam từ đầu thế kỉ XIX đến đầu thế kỉ XX","su-ch3-b5","Bài 16: Việt Nam dưới thời Nguyễn (nửa đầu thế kỉ XIX)",74,6,5,5
+8,"Kết nối tri thức","lichsu8","Lịch sử 8","su-c7","Chương 7: Việt Nam từ đầu thế kỉ XIX đến đầu thế kỉ XX","su-b17","Bài 17: Cuộc kháng chiến chống thực dân Pháp xâm lược từ năm 1858 đến năm 1884",74,6,5,5
+8,"Kết nối tri thức","lichsu8","Lịch sử 8","su-c7","Chương 7: Việt Nam từ đầu thế kỉ XIX đến đầu thế kỉ XX","su-b18","Bài 18: Phong trào chống Pháp trong những năm 1885 – 1896",74,6,5,5
+8,"Kết nối tri thức","lichsu8","Lịch sử 8","su-c7","Chương 7: Việt Nam từ đầu thế kỉ XIX đến đầu thế kỉ XX","su-b19","Bài 19: Phong trào yêu nước chống Pháp ở Việt Nam từ đầu thế kỉ XX đến năm 1917",74,6,5,5
+8,"Kết nối tri thức","lichsu8","Lịch sử 8","su-kn","Kĩ năng lịch sử (bổ trợ)","su-ch3-b6","[Bổ trợ] Kĩ năng lịch sử – Đọc tư liệu, so sánh & đánh giá nhân vật",74,6,5,5
+8,"Kết nối tri thức","diali8","Địa lí 8","d-c1","Chương 1: Đặc điểm vị trí địa lí, phạm vi lãnh thổ, địa hình và khoáng sản Việt Nam","d-ch1-b1","Bài 1: Vị trí địa lí và phạm vi lãnh thổ Việt Nam",68,6,5,5
+8,"Kết nối tri thức","diali8","Địa lí 8","d-c1","Chương 1: Đặc điểm vị trí địa lí, phạm vi lãnh thổ, địa hình và khoáng sản Việt Nam","d-ch1-b2","Bài 2: Địa hình Việt Nam",68,6,5,5
+8,"Kết nối tri thức","diali8","Địa lí 8","d-c1","Chương 1: Đặc điểm vị trí địa lí, phạm vi lãnh thổ, địa hình và khoáng sản Việt Nam","d-b3","Bài 3: Khoáng sản Việt Nam",68,6,5,5
+8,"Kết nối tri thức","diali8","Địa lí 8","d-c2","Chương 2: Đặc điểm khí hậu và thủy văn Việt Nam","d-ch2-b3","Bài 4: Khí hậu Việt Nam",68,6,5,5
+8,"Kết nối tri thức","diali8","Địa lí 8","d-c2","Chương 2: Đặc điểm khí hậu và thủy văn Việt Nam","d-b5","Bài 5: Thực hành: Vẽ và phân tích biểu đồ khí hậu",68,6,5,5
+8,"Kết nối tri thức","diali8","Địa lí 8","d-c2","Chương 2: Đặc điểm khí hậu và thủy văn Việt Nam","d-ch2-b4","Bài 6: Thủy văn Việt Nam",68,6,5,5
+8,"Kết nối tri thức","diali8","Địa lí 8","d-c2","Chương 2: Đặc điểm khí hậu và thủy văn Việt Nam","d-b7","Bài 7: Vai trò của tài nguyên khí hậu và tài nguyên nước đối với sự phát triển kinh tế – xã hội của nước ta",68,6,5,5
+8,"Kết nối tri thức","diali8","Địa lí 8","d-c2","Chương 2: Đặc điểm khí hậu và thủy văn Việt Nam","d-b8","Bài 8: Tác động của biến đổi khí hậu đối với khí hậu và thủy văn Việt Nam",68,6,5,5
+8,"Kết nối tri thức","diali8","Địa lí 8","d-c3","Chương 3: Đặc điểm thổ nhưỡng và sinh vật Việt Nam","d-ch3-b5","Bài 9–10: Thổ nhưỡng Việt Nam; Sinh vật Việt Nam",68,6,5,5
+8,"Kết nối tri thức","diali8","Địa lí 8","d-c4","Chương 4: Biển đảo Việt Nam & Chủ đề chung","d-ch4-b7","Bài 11–12: Phạm vi Biển Đông, vùng biển đảo và đặc điểm tự nhiên vùng biển đảo Việt Nam; Môi trường và tài nguyên biển đảo Việt Nam (kèm Chủ đề chung 2)",68,6,5,5
+8,"Kết nối tri thức","diali8","Địa lí 8","d-c4","Chương 4: Biển đảo Việt Nam & Chủ đề chung","d-ch4-b8","Chủ đề chung 1: Văn minh châu thổ sông Hồng và sông Cửu Long",68,6,5,5
+8,"Kết nối tri thức","diali8","Địa lí 8","d-kn","Kĩ năng địa lí (bổ trợ)","d-ch3-b6","[Bổ trợ] Kĩ năng địa lí – Bản đồ, Atlat, biểu đồ & số liệu",68,6,5,5
+8,"Kết nối tri thức","gdcd8","GDCD 8","g-c1","Bài 1–4: Truyền thống, đa dạng dân tộc, lao động cần cù sáng tạo, bảo vệ lẽ phải","g-ch1-b1","Bài 1–2: Tự hào về truyền thống dân tộc Việt Nam; Tôn trọng sự đa dạng của các dân tộc",56,6,5,5
+8,"Kết nối tri thức","gdcd8","GDCD 8","g-c1","Bài 1–4: Truyền thống, đa dạng dân tộc, lao động cần cù sáng tạo, bảo vệ lẽ phải","g-ch1-b2","Bài 3–4: Lao động cần cù, sáng tạo; Bảo vệ lẽ phải",56,6,5,5
+8,"Kết nối tri thức","gdcd8","GDCD 8","g-c2","Bài 5: Bảo vệ môi trường và tài nguyên thiên nhiên","g-ch2-b1","Bài 5: Bảo vệ môi trường và tài nguyên thiên nhiên (Phần 1 – Nhận thức)",56,6,5,5
+8,"Kết nối tri thức","gdcd8","GDCD 8","g-c2","Bài 5: Bảo vệ môi trường và tài nguyên thiên nhiên","g-ch2-b2","Bài 5 (tiếp): Bảo vệ môi trường và tài nguyên thiên nhiên (Phần 2 – Hành động)",56,6,5,5
+8,"Kết nối tri thức","gdcd8","GDCD 8","g-c3","Bài 6 & 8: Mục tiêu cá nhân; Kế hoạch chi tiêu","g-ch4-b1","Bài 6 & 8: Xác định mục tiêu cá nhân; Lập kế hoạch chi tiêu",56,6,5,5
+8,"Kết nối tri thức","gdcd8","GDCD 8","g-c4","Bài 7: Phòng, chống bạo lực gia đình","g-ch3-b1","Bài 7: Phòng, chống bạo lực gia đình",56,6,5,5
+8,"Kết nối tri thức","gdcd8","GDCD 8","g-c5","Bài 9: Phòng ngừa tai nạn vũ khí, cháy, nổ và các chất độc hại","g-ch4-b2","Bài 9: Phòng ngừa tai nạn vũ khí, cháy, nổ và các chất độc hại",56,6,5,5
+8,"Kết nối tri thức","gdcd8","GDCD 8","g-c6","Bài 10: Quyền và nghĩa vụ lao động của công dân","g-ch3-b2","Bài 10: Quyền và nghĩa vụ lao động của công dân",56,6,5,5
+8,"Kết nối tri thức","tinhoc8","Tin học 8","t-cd1","Chủ đề 1: Máy tính và cộng đồng","t-b1","Bài 1: Lược sử công cụ tính toán",66,6,5,5
+8,"Kết nối tri thức","tinhoc8","Tin học 8","t-cd2","Chủ đề 2: Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin","t-b2","Bài 2–3: Thông tin trong môi trường số; Thực hành: Khai thác thông tin số",66,6,5,5
+8,"Kết nối tri thức","tinhoc8","Tin học 8","t-cd3","Chủ đề 3: Đạo đức, pháp luật và văn hoá trong môi trường số","t-ch2-b1","Bài 4: Đạo đức và văn hoá trong sử dụng công nghệ kĩ thuật số",66,6,5,5
+8,"Kết nối tri thức","tinhoc8","Tin học 8","t-cd3","Chủ đề 3: Đạo đức, pháp luật và văn hoá trong môi trường số","t-ch2-b2","[Bổ trợ Bài 4] Bảo mật tài khoản, chống lừa đảo & sao lưu dữ liệu",66,6,5,5
+8,"Kết nối tri thức","tinhoc8","Tin học 8","t-cd4","Chủ đề 4: Ứng dụng tin học","t-ch3-b1","Bài 5: Sử dụng bảng tính giải quyết bài toán thực tế",66,6,5,5
+8,"Kết nối tri thức","tinhoc8","Tin học 8","t-cd4","Chủ đề 4: Ứng dụng tin học","t-b6","Bài 6: Sắp xếp và lọc dữ liệu",66,6,5,5
+8,"Kết nối tri thức","tinhoc8","Tin học 8","t-cd4","Chủ đề 4: Ứng dụng tin học","t-b7","Bài 7: Trình bày dữ liệu bằng biểu đồ",66,6,5,5
+8,"Kết nối tri thức","tinhoc8","Tin học 8","t-cd4","Chủ đề 4: Ứng dụng tin học","t-ch3-b2","Bài 8a–11a (nhánh a): Soạn thảo văn bản và trình chiếu nâng cao",66,6,5,5
+8,"Kết nối tri thức","tinhoc8","Tin học 8","t-cd4","Chủ đề 4: Ứng dụng tin học","t-b8b","Bài 8b–11b (nhánh b): Phần mềm chỉnh sửa ảnh",66,6,5,5
+8,"Kết nối tri thức","tinhoc8","Tin học 8","t-cd5","Chủ đề 5: Giải quyết vấn đề với sự trợ giúp của máy tính","t-ch4-b1","Bài 12–14: Từ thuật toán đến chương trình; Biểu diễn dữ liệu; Cấu trúc điều khiển",66,6,5,5
+8,"Kết nối tri thức","tinhoc8","Tin học 8","t-cd5","Chủ đề 5: Giải quyết vấn đề với sự trợ giúp của máy tính","t-b15","Bài 15: Gỡ lỗi",66,6,5,5
+8,"Kết nối tri thức","tinhoc8","Tin học 8","t-cd6","Chủ đề 6: Hướng nghiệp với tin học","t-b16","Bài 16: Tin học với nghề nghiệp",66,6,5,5
+8,"Kết nối tri thức","tinhoc8","Tin học 8","t-ot","Ôn tập kiến thức Tin học 6–7","t-ch1-b1","[Ôn tập Tin 6–7] Phần cứng, phần mềm & hệ điều hành",66,6,5,5
+8,"Kết nối tri thức","tinhoc8","Tin học 8","t-ot","Ôn tập kiến thức Tin học 6–7","t-ch1-b2","[Ôn tập Tin 6] Mạng máy tính & Internet",66,6,5,5
+8,"Kết nối tri thức","tinhoc8","Tin học 8","t-ot","Ôn tập kiến thức Tin học 6–7","t-ch4-b2","[Ôn tập Tin 7] Thuật toán tìm kiếm & sắp xếp",66,6,5,5
+8,"Kết nối tri thức","congnghe8","Công nghệ 8","cn-ch1","Chương I: Vẽ kĩ thuật","cn-b1","Bài 1–2: Một số tiêu chuẩn trình bày bản vẽ kĩ thuật & Hình chiếu vuông góc",68,6,5,5
+8,"Kết nối tri thức","congnghe8","Công nghệ 8","cn-ch1","Chương I: Vẽ kĩ thuật","cn-b2","Bài 3–5: Bản vẽ chi tiết, Bản vẽ lắp & Bản vẽ nhà",68,6,5,5
+8,"Kết nối tri thức","congnghe8","Công nghệ 8","cn-ch2","Chương II: Cơ khí","cn-b3","Bài 6: Vật liệu cơ khí",68,6,5,5
+8,"Kết nối tri thức","congnghe8","Công nghệ 8","cn-ch2","Chương II: Cơ khí","cn-b4","Bài 7: Truyền và biến đổi chuyển động",68,6,5,5
+8,"Kết nối tri thức","congnghe8","Công nghệ 8","cn-ch2","Chương II: Cơ khí","cn-b8g","Bài 8: Gia công cơ khí bằng tay",68,6,5,5
+8,"Kết nối tri thức","congnghe8","Công nghệ 8","cn-ch2","Chương II: Cơ khí","cn-b9","Bài 9–10: Ngành nghề trong lĩnh vực cơ khí & Dự án: Gia công chi tiết bằng dụng cụ cầm tay",68,6,5,5
+8,"Kết nối tri thức","congnghe8","Công nghệ 8","cn-ch3","Chương III: An toàn điện","cn-b5","Bài 11–13: Tai nạn điện, Biện pháp an toàn điện & Sơ cứu người bị tai nạn điện",68,6,5,5
+8,"Kết nối tri thức","congnghe8","Công nghệ 8","cn-ch4","Chương IV: Kĩ thuật điện","cn-b6","Bài 14–16: Khái quát về mạch điện, Cảm biến và mô đun cảm biến & Mạch điện điều khiển sử dụng mô đun cảm biến",68,6,5,5
+8,"Kết nối tri thức","congnghe8","Công nghệ 8","cn-ch4","Chương IV: Kĩ thuật điện","cn-b17","Bài 17: Ngành nghề trong lĩnh vực kĩ thuật điện",68,6,5,5
+8,"Kết nối tri thức","congnghe8","Công nghệ 8","cn-ch5","Chương V: Thiết kế kĩ thuật","cn-b18","Bài 18: Giới thiệu về thiết kế kĩ thuật",68,6,5,5
+8,"Kết nối tri thức","congnghe8","Công nghệ 8","cn-ch5","Chương V: Thiết kế kĩ thuật","cn-b7","Bài 19: Các bước cơ bản trong thiết kế kĩ thuật",68,6,5,5
+8,"Kết nối tri thức","congnghe8","Công nghệ 8","cn-ch5","Chương V: Thiết kế kĩ thuật","cn-b20","Bài 20: Dự án: Thiết kế hệ thống tưới cây tự động",68,6,5,5
 9,"Kết nối tri thức","toan9","Toán học 9","t9-c1","Chương I & II: Hệ phương trình bậc nhất hai ẩn & Bất phương trình bậc nhất một ẩn","t9-b1","Bài 1–6: Hệ hai phương trình bậc nhất hai ẩn & Bất phương trình",5,2,2,5
 9,"Kết nối tri thức","toan9","Toán học 9","t9-c2","Chương III, IV & V: Căn thức, Hệ thức lượng tam giác vuông & Đường tròn","t9-b2","Bài 7–17: Căn thức bậc hai, Tỉ số lượng giác & Đường tròn",5,2,2,5
 9,"Kết nối tri thức","toan9","Toán học 9","t9-c3","Chương VI – X: Hàm số $y = ax^2$, Vi-ét, Thống kê – Xác suất, Tứ giác nội tiếp & Hình khối","t9-b3","Bài 18–26: Phương trình bậc hai, Định lí Vi-ét & Xác suất",5,2,2,5

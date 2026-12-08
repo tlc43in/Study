@@ -1,8 +1,9 @@
 (function () {
   const CN_TOPICS = {
     "ve-ki-thuat": "Vẽ kĩ thuật",
-    "co-khi": "Cơ khí & Truyền động",
-    "ki-thuat-dien": "Kĩ thuật điện & Cảm biến",
+    "co-khi": "Cơ khí",
+    "an-toan-dien": "An toàn điện",
+    "ki-thuat-dien": "Kĩ thuật điện",
     "thiet-ke-ki-thuat": "Thiết kế kĩ thuật"
   };
 

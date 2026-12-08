@@ -1,9 +1,10 @@
 (function () {
   const ENG_TOPICS = {
-    "vocab-phonetics": "Phonetics & Vocabulary",
-    "grammar-core": "Core Grammar (Tenses, Passive, Conditionals)",
-    "skills-culture": "Clauses, Modals & Culture",
-    "skills-exam": "Integrated Skills & Exam Mastery"
+    "m1": "Units 1–3 & Review 1",
+    "m2": "Units 4–6 & Review 2",
+    "m3": "Units 7–9 & Review 3",
+    "m4": "Units 10–12 & Review 4",
+    "mo-rong": "Mở rộng & kĩ năng thi (ngoài trọng tâm GS8)"
   };
 
   let selectedLessonId = null;

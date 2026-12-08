@@ -87,7 +87,7 @@
     },
     {
       id: "sim-thales",
-      title: "6. Mô phỏng Định lí Ta-lét trong tam giác",
+      title: "6. Mô phỏng Định lí Thalès trong tam giác",
       icon: "📏",
       summary: "Di chuyển đường thẳng MN song song với cạnh đáy BC để kiểm chứng tỉ số AM/AB = AN/AC = MN/BC.",
       steps: [
@@ -99,7 +99,7 @@
         prompt: "Khi điểm M nằm chính giữa AB (AM/AB = 0.50) và MN // BC thì tỉ số MN/BC bằng:",
         options: ["0.50", "0.25", "1.00", "0.75"],
         answer: 0,
-        explain: "Theo hệ quả định lí Ta-lét, MN/BC = AM/AB = 0.50 (MN là đường trung bình)."
+        explain: "Theo hệ quả định lí Thalès, MN/BC = AM/AB = 0.50 (MN là đường trung bình)."
       }
     },
     {

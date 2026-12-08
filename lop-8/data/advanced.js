@@ -48,7 +48,7 @@ window.MATH8_DATA.advanced = {
     { id: "4w", title: "Lộ trình tăng tốc 4 tuần (Cấp trường)", weeks: [
       "Tuần 1: Củng cố Hằng đẳng thức mở rộng, Phân tích đa thức (thêm bớt, đặt ẩn phụ), Rút gọn hữu tỉ.",
       "Tuần 2: Phương trình bậc cao, PT nghiệm nguyên cơ bản, BĐT hệ quả bình phương.",
-      "Tuần 3: Tứ giác đặc biệt, Ta-lét, Tam giác đồng dạng và các bài toán đẳng thức tích.",
+      "Tuần 3: Tứ giác đặc biệt, Thalès, Tam giác đồng dạng và các bài toán đẳng thức tích.",
       "Tuần 4: Luyện 3 đề mô phỏng cấp trường (60–90 phút), rà soát lỗi trình bày."
     ]},
     { id: "8w", title: "Lộ trình chuyên sâu 8 tuần (Cấp quận/huyện)", weeks: [
@@ -541,9 +541,9 @@ window.MATH8_DATA.advanced = {
       id: "adv-ct-06", topicId: "cuc-tri", level: 4,
       title: "Cực trị hình học: Diện tích hình chữ nhật nội tiếp tam giác",
       question: "Cho $\\triangle ABC$ có đáy $BC = a$, chiều cao $AH = h$. Một hình chữ nhật $MNPQ$ nội tiếp tam giác ($M \\in AB, N \\in AC, P, Q \\in BC$). Tìm diện tích lớn nhất của $MNPQ$.",
-      hint: "Gọi chiều cao hình chữ nhật là $x$, dùng Ta-lét tìm cạnh $MN = a\\frac{h-x}{h}$.",
+      hint: "Gọi chiều cao hình chữ nhật là $x$, dùng Thalès tìm cạnh $MN = a\\frac{h-x}{h}$.",
       solution: "$S = x \\cdot a\\frac{h-x}{h} = \\frac{a}{h} x(h-x) \\le \\frac{a}{h} \\left(\\frac{x+h-x}{2}\\right)^2 = \\frac{ah}{4} = \\frac{1}{2} S_{ABC}$. Dấu '=' khi $x = h/2$ ($MN$ là đường trung bình).",
-      techniqueNote: "Bài toán cực trị hình học kinh điển kết hợp Ta-lét và AM-GM."
+      techniqueNote: "Bài toán cực trị hình học kinh điển kết hợp Thalès và AM-GM."
     },
     {
       id: "adv-ct-07", topicId: "cuc-tri", level: 4,
@@ -758,9 +758,9 @@ window.MATH8_DATA.advanced = {
     },
     {
       id: "adv-hh-06", topicId: "hinh-nang-cao", level: 4,
-      title: "Định lí Ta-lét & Bổ đề hình thang",
+      title: "Định lí Thalès & Bổ đề hình thang",
       question: "Cho hình thang $ABCD$ ($AB \\parallel CD$). Hai đường chéo $AC, BD$ cắt nhau tại $O$. Đường thẳng qua $O$ song song $AB$ cắt $AD, BC$ tại $M, N$. Chứng minh $\\frac{1}{AB} + \\frac{1}{CD} = \\frac{2}{MN}$.",
-      hint: "Áp dụng hệ quả Ta-lét cho $\\triangle ADC$ và $\\triangle BCD$.",
+      hint: "Áp dụng hệ quả Thalès cho $\\triangle ADC$ và $\\triangle BCD$.",
       solution: "$\\frac{OM}{AB} = \\frac{OD}{BD}$, $\\frac{OM}{CD} = \\frac{AO}{AC}$. Vì $AB \\parallel CD$ nên $\\frac{OD}{BD} + \\frac{AO}{AC} = \\frac{OD}{BD} + \\frac{BO}{BD} = 1$. Do đó $\\frac{OM}{AB} + \\frac{OM}{CD} = 1$. Tương tự với $ON \\Rightarrow OM = ON = \\frac{MN}{2} \\Rightarrow \\frac{1}{AB} + \\frac{1}{CD} = \\frac{2}{MN}$.",
       techniqueNote: "Bổ đề hình thang: $MN$ là trung bình điều hòa của hai đáy."
     },
@@ -793,7 +793,7 @@ window.MATH8_DATA.advanced = {
       title: "Dựng hình bằng phương pháp đối xứng / vị tự",
       question: "Cho $\\triangle ABC$ nhọn. Hãy nêu cách dựng hình vuông $MNPQ$ nội tiếp $\\triangle ABC$ sao cho $M \\in AB, N \\in AC, P, Q \\in BC$.",
       hint: "Dựng hình vuông $M'N'P'Q'$ bất kỳ có $P', Q' \\in BC, M' \\in AB$, rồi dùng tia $BN'$ cắt $AC$ tại $N$ (phép vị tự tâm $B$).",
-      solution: "Lấy $M' \\in AB$, hạ $M'Q' \\perp BC$, dựng hình vuông $M'N'P'Q'$ (cùng phía $A$). Nối $BN'$ cắt $AC$ tại $N$. Từ $N$ kẻ $NM \\parallel BC$ ($M \\in AB$), hạ $NP, MQ \\perp BC$. Theo Ta-lét, $MNPQ$ là hình vuông cần dựng.",
+      solution: "Lấy $M' \\in AB$, hạ $M'Q' \\perp BC$, dựng hình vuông $M'N'P'Q'$ (cùng phía $A$). Nối $BN'$ cắt $AC$ tại $N$. Từ $N$ kẻ $NM \\parallel BC$ ($M \\in AB$), hạ $NP, MQ \\perp BC$. Theo Thalès, $MNPQ$ là hình vuông cần dựng.",
       techniqueNote: "Phương pháp vị tự: bỏ bớt 1 điều kiện để dựng hình phụ đồng dạng rồi phóng to/thu nhỏ."
     },
     {
