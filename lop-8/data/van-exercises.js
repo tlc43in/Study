@@ -672,7 +672,7 @@ window.VAN8_DATA.exercises = [
 
   // === VẬN DỤNG CAO & CẢM THỤ VĂN HỌC (22 bài -> Tổng 62 bài!) ===
   {
-    id: "vex-41", topicKey: "cam-thu", chapter: "Chương 1: Truyện hiện đại",
+    id: "vex-41", topicKey: "doc-hieu", chapter: "Chương 1: Truyện hiện đại",
     level: "Cảm thụ và phân tích văn học", type: "Trắc nghiệm đọc hiểu",
     question: "Trong đoạn trích <em>Mắt sói</em> (Đa-ni-en Pen-nắc), việc tác giả sử dụng cấu trúc truyện lồng truyện qua ánh mắt đối thoại giữa cậu bé Phi Châu và sói Lam có tác dụng gì?",
     options: [
@@ -692,7 +692,7 @@ window.VAN8_DATA.exercises = [
     solution: "Nghệ thuật truyện lồng truyện qua giao tiếp bằng ánh mắt giúp kết nối kí ức quá khứ với hiện tại, khơi gợi sự thấu cảm giữa con người và thiên nhiên."
   },
   {
-    id: "vex-42", topicKey: "cam-thu", chapter: "Chương 2: Thơ trữ tình",
+    id: "vex-42", topicKey: "tho-ca", chapter: "Chương 2: Thơ trữ tình",
     level: "Cảm thụ và phân tích văn học", type: "Trắc nghiệm đọc hiểu",
     question: "Hình ảnh màu <em>'áo đỏ'</em> của người mẹ trong bài thơ <em>Nắng mới</em> (Lưu Trọng Lư) có ý nghĩa nghệ thuật gì?",
     options: [
@@ -712,7 +712,7 @@ window.VAN8_DATA.exercises = [
     solution: "Sắc 'áo đỏ' hòa cùng 'nắng mới' trở thành điểm nhấn rực rỡ, ấm áp trong kí ức tuổi thơ, khắc họa nỗi nhớ mẹ dịu dàng mà da diết."
   },
   {
-    id: "vex-43", topicKey: "cam-thu", chapter: "Chương 3: Nghị luận & Thông tin",
+    id: "vex-43", topicKey: "nghi-luan-thong-tin", chapter: "Chương 3: Nghị luận & Thông tin",
     level: "Vận dụng cao", type: "Trắc nghiệm đọc hiểu",
     question: "Trong bài <em>Tinh thần yêu nước của nhân dân ta</em>, việc Hồ Chí Minh dùng phép so sánh <em>'Lòng yêu nước của ta cũng như các thứ của quý. Có khi được trưng bày trong tủ kính, trong bình pha lê, rõ ràng dễ thấy...'</em> có tác dụng gì?",
     options: [
@@ -732,7 +732,7 @@ window.VAN8_DATA.exercises = [
     solution: "Phép so sánh giản dị mà sâu sắc giúp cụ thể hóa hai biểu hiện của lòng yêu nước (tiềm ẩn và bộc lộ), làm cơ sở cho lời kêu gọi biến tình cảm thành hành động."
   },
   {
-    id: "vex-44", topicKey: "cam-thu", chapter: "Chương 1: Truyện hiện đại",
+    id: "vex-44", topicKey: "doc-hieu", chapter: "Chương 1: Truyện hiện đại",
     level: "Vận dụng cao", type: "Đúng/sai",
     question: "Trong đoạn trích <em>Quang Trung đại phá quân Thanh</em> (Ngô gia văn phái), lời phủ dụ của vua Quang Trung trước giờ xuất quân vừa khẳng định chủ quyền dân tộc, vừa nghiêm minh kỷ luật, qua đó khơi dậy ý chí quyết chiến quyết thắng của ba quân. Đúng hay sai?",
     options: ["Đúng", "Sai"],
@@ -833,7 +833,7 @@ window.VAN8_DATA.exercises = [
     solution: "<strong>Đoạn văn tham khảo:</strong> Nhân vật sói Lam trong đoạn trích <em>Mắt sói</em> của Đa-ni-en Pen-nắc để lại bài học sâu sắc về lòng dũng cảm và tình yêu thương gia đình. Khi em gái Ánh Vàng rơi vào lưới bẫy của thợ săn, sói Lam đã không ngần ngại lao ra chiến đấu để cứu em thoát thân. Dù phải đánh đổi tự do và mang vết thương suốt đời, chú sói vẫn giữ trọn tình nghĩa với đàn sói và kí ức quê hương Bắc Cực. Hành động ấy cho thấy tình thân là sức mạnh giúp ta vượt qua nỗi sợ hãi để bảo vệ những người mình yêu quý. Là học sinh, em học được cách sống trách nhiệm, biết quan tâm và sẵn sàng bênh vực điều đúng đắn."
   },
   {
-    id: "vex-50", topicKey: "cam-thu", chapter: "Chương 1: Truyện hiện đại",
+    id: "vex-50", topicKey: "doc-hieu", chapter: "Chương 1: Truyện hiện đại",
     level: "Cảm thụ và phân tích văn học", type: "Trắc nghiệm đọc hiểu",
     question: "Chi tiết <em>'Một cái gì đó rất mới mẻ, gần như một niềm hi vọng'</em> nảy sinh trong lòng Giôn-xi khi nhìn thấy chiếc lá thường xuân cuối cùng (<em>Chiếc lá cuối cùng</em> – O. Hen-ri) gợi cho em cảm xúc gì?",
     options: [
@@ -928,7 +928,7 @@ window.VAN8_DATA.exercises = [
     solution: "Luôn sử dụng ngôn từ lịch sự, kiểm chứng thông tin và tôn trọng danh dự người khác."
   },
   {
-    id: "vex-55", topicKey: "cam-thu", chapter: "Chương 2: Thơ trữ tình",
+    id: "vex-55", topicKey: "tho-ca", chapter: "Chương 2: Thơ trữ tình",
     level: "Cảm thụ và phân tích văn học", type: "Trắc nghiệm đọc hiểu",
     question: "Nét đặc sắc nhất trong nghệ thuật tả cảnh mùa thu của bài thơ <em>Thu điếu</em> (Nguyễn Khuyến) là gì?",
     options: [
@@ -1028,7 +1028,7 @@ window.VAN8_DATA.exercises = [
     solution: "Dấu hai chấm báo hiệu phần liệt kê (hoặc giải thích) đứng ngay sau nó."
   },
   {
-    id: "vex-60", topicKey: "cam-thu", chapter: "Chương 2: Thơ trữ tình",
+    id: "vex-60", topicKey: "tho-ca", chapter: "Chương 2: Thơ trữ tình",
     level: "Cảm thụ và phân tích văn học", type: "Viết đoạn văn ngắn",
     question: "Viết đoạn văn ngắn (4–6 câu) nêu cảm nhận của em về bức tranh thiên nhiên và tâm trạng tác giả trong bài thơ <em>Qua Đèo Ngang</em> (Bà Huyện Thanh Quan).",
     typeWriteCheck: true,

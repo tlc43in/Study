@@ -152,28 +152,28 @@ window.TIN8_DATA.exams = {
       description: "Đề thi học kỳ tổng hợp bao phủ cả 5 mảng: Máy tính, Mạng, Ứng dụng (Bảng tính/Soạn thảo), Lập trình và An toàn thông tin.",
       questions: [
         {
-          id: "tf-1", type: "mcq", topicKey: "may-tinh", points: 1.5,
+          id: "tf-1", type: "mcq", topicKey: "may-tinh", points: 1,
           question: "Thiết bị nào sau đây là bộ nhớ ngoài lưu trữ dữ liệu lâu dài ngay cả khi tắt máy?",
           options: ["Ổ cứng SSD", "RAM", "CPU", "Thanh ghi"],
           answer: 0,
           solution: "Ổ cứng SSD là bộ nhớ ngoài lưu trữ bền vững."
         },
         {
-          id: "tf-2", type: "mcq", topicKey: "mang", points: 1.5,
+          id: "tf-2", type: "mcq", topicKey: "mang", points: 1,
           question: "Thiết bị nào dùng để định tuyến gói tin kết nối mạng gia đình với Internet?",
           options: ["Router", "Chuột không dây", "Máy in", "Webcam"],
           answer: 0,
           solution: "Router định tuyến gói tin giữa các mạng."
         },
         {
-          id: "tf-3", type: "mcq", topicKey: "ung-dung", points: 1.5,
+          id: "tf-3", type: "mcq", topicKey: "ung-dung", points: 1,
           question: "Để theo dõi xu hướng điểm số qua các tháng trong năm, biểu đồ nào phù hợp nhất?",
           options: ["Biểu đồ đường", "Biểu đồ tròn", "Biểu đồ cột chồng 100%", "Không có biểu đồ"],
           answer: 0,
           solution: "Biểu đồ đường thể hiện rõ xu hướng thay đổi theo thời gian."
         },
         {
-          id: "tf-4", type: "mcq", topicKey: "an-toan", points: 1.5,
+          id: "tf-4", type: "mcq", topicKey: "an-toan", points: 1,
           question: "Hành động nào giúp bảo vệ tài khoản tốt nhất trước nguy cơ bị đánh cắp mật khẩu?",
           options: [
             "Đặt mật khẩu mạnh riêng biệt và bật xác thực 2 yếu tố (2FA)",
@@ -185,22 +185,119 @@ window.TIN8_DATA.exams = {
           solution: "Mật khẩu mạnh + 2FA là lớp bảo vệ tiêu chuẩn."
         },
         {
-          id: "tf-5", type: "fill", topicKey: "ung-dung", points: 1.5,
+          id: "tf-5", type: "fill", topicKey: "ung-dung", points: 1,
           question: "Cho A1=6, A2=8, A3=10. Công thức <code>=MAX(A1:A3)</code> trả về giá trị ____.",
           accepts: ["10"],
           solution: "MAX(6, 8, 10) = 10."
         },
         {
-          id: "tf-6", type: "essay", topicKey: "lap-trinh", points: 2.5,
+          id: "tf-7", type: "mcq", topicKey: "ung-dung", points: 1,
+          question: "Khi sao chép công thức <code>=B2*</code><code>$E$1</code> từ ô C2 xuống ô C3, công thức ở ô C3 trở thành gì?",
+          options: ["<code>=B3*$E$1</code>", "<code>=B3*E2</code>", "<code>=B2*$E$2</code>", "<code>=C3*$F$1</code>"],
+          answer: 0,
+          solution: "Địa chỉ tương đối B2 tự đổi thành B3 khi kéo xuống dòng, còn địa chỉ tuyệt đối <code>$E$1</code> giữ nguyên."
+        },
+        {
+          id: "tf-8", type: "mcq", topicKey: "an-toan", points: 1,
+          question: "Khi trích dẫn một biểu đồ hoặc hình ảnh tìm thấy trên Internet vào bài thuyết trình, hành động đúng đạo đức số là:",
+          options: ["Ghi rõ nguồn tác giả/trang web cung cấp bên dưới hình ảnh", "Xóa tên tác giả để nhận là của mình", "Tự ý đổi tên rồi bán lại", "Không cần kiểm tra độ tin cậy"],
+          answer: 0,
+          solution: "Tôn trọng bản quyền đòi hỏi ghi rõ nguồn trích dẫn chính xác."
+        },
+        {
+          id: "tf-9", type: "mcq", topicKey: "lap-trinh", points: 1,
+          question: "Để tìm một số trong danh sách 1.000 phần tử ĐÃ ĐƯỢC SẮP XẾP TĂNG DẦN nhanh nhất, ta nên dùng thuật toán nào?",
+          options: ["Tìm kiếm nhị phân (Binary Search)", "Tìm kiếm tuần tự", "Sắp xếp ngẫu nhiên", "Đoán mò"],
+          answer: 0,
+          solution: "Tìm kiếm nhị phân chia đôi vùng tìm kiếm sau mỗi bước nên nhanh vượt trội trên dãy đã sắp xếp."
+        },
+        {
+          id: "tf-10", type: "fill", topicKey: "lap-trinh", points: 1,
+          question: "Trong dãy <code>[2, 5, 9, 12, 18]</code>, tìm kiếm nhị phân số 9 sẽ kiểm tra phần tử chính giữa đầu tiên có giá trị bằng ____.",
+          accepts: ["9"],
+          solution: "Phần tử ở giữa vị trí thứ 3 của dãy 5 số là 9 → tìm thấy ngay sau 1 lần so sánh."
+        },
+        {
+          id: "tf-6", type: "essay", topicKey: "lap-trinh", points: 1,
           question: "Tự luận: Nêu các bước thuật toán đếm xem trong 3 số $a, b, c$ nhập vào có bao nhiêu số dương ($> 0$).",
           rubric: [
-            "Khởi tạo biến dem = 0 (0.5 điểm).",
-            "Kiểm tra lần lượt từng số: Nếu a > 0 thì dem = dem + 1 (tương tự cho b, c) (1.5 điểm).",
-            "Xuất giá trị dem và kết thúc (0.5 điểm)."
+            "Khởi tạo biến dem = 0 (0.25 điểm).",
+            "Kiểm tra lần lượt từng số: Nếu a > 0 thì dem = dem + 1 (tương tự cho b, c) (0.5 điểm).",
+            "Xuất giá trị dem và kết thúc (0.25 điểm)."
           ],
           solution: "Đặt <code>dem = 0</code>. Lần lượt kiểm tra: Nếu <code>a > 0</code> thì tăng <code>dem</code> lên 1; làm tương tự với <code>b</code> và <code>c</code>. Cuối cùng xuất <code>dem</code>."
         }
       ]
+    },
+    {
+      id: "tin-hsg",
+      title: "Đề Bồi dưỡng HSG & Tư duy Thuật toán – Tin Học 8",
+      mode: "hsg",
+      durationMin: 45,
+      level: "Vận dụng cao (HSG)",
+      description: "Bảng tính công thức nâng cao, địa chỉ tuyệt đối, an ninh mạng và thuật toán tìm kiếm – sắp xếp – vết biến.",
+      questions: [
+        {
+          id: "thsg-1", type: "mcq", topicKey: "ung-dung", points: 1.5,
+          question: "Trong bảng tính, ô D2 có công thức <code>=IF(B2>=8, \"Gioi\", IF(B2>=6.5, \"Kha\", \"Dat\"))</code>. Nếu ô B2 chứa giá trị 7.0 thì ô D2 hiển thị kết quả gì?",
+          options: ["Kha", "Gioi", "Dat", "Lỗi #VALUE!"],
+          answer: 0,
+          solution: "7.0 không ≥ 8 (nhánh Sai) → kiểm tra 7.0 ≥ 6.5 (nhánh Đúng) → trả về \"Kha\"."
+        },
+        {
+          id: "thsg-2", type: "mcq", topicKey: "lap-trinh", points: 1.5,
+          question: "Sau 1 vòng duyệt đầu tiên của thuật toán Sắp xếp nổi bọt tăng dần trên mảng <code>[7, 3, 9, 1]</code> (so sánh từng cặp từ trái qua phải và hoán đổi nếu phần tử trước > phần tử sau), kết quả mảng là:",
+          options: ["[3, 7, 1, 9]", "[1, 3, 7, 9]", "[3, 9, 7, 1]", "[9, 7, 3, 1]"],
+          answer: 0,
+          solution: "(7,3)→[3,7,9,1]; (7,9) giữ nguyên; (9,1)→[3,7,1,9]. Phần tử lớn nhất 9 nổi lên cuối dãy."
+        },
+        {
+          id: "thsg-3", type: "fill", topicKey: "lap-trinh", points: 1.5,
+          question: "Cho đoạn lệnh: <code>s = 1; i = 1; Lặp trong khi i <= 4: { s = s * 2; i = i + 1 }</code>. Sau khi kết thúc vòng lặp, giá trị của <code>s</code> bằng ____.",
+          accepts: ["16"],
+          solution: "Lặp 4 lần (i = 1, 2, 3, 4): s nhận giá trị 2, 4, 8, 16."
+        },
+        {
+          id: "thsg-4", type: "mcq", topicKey: "an-toan", points: 1.5,
+          question: "Em nhận được email có tiêu đề '[Khẩn] Tài khoản học tập bị khóa, bấm vào http://school-verify-free.xyz để xác minh'. Cách kiểm tra an toàn nhất là gì?",
+          options: [
+            "Không bấm vào link trong email; tự mở trình duyệt truy cập địa chỉ trang chính thức của trường để kiểm tra",
+            "Bấm vào link và nhập mật khẩu thử xem đúng không",
+            "Gửi email đó cho các bạn cùng lớp bấm thử",
+            "Trả lời email bằng cách gửi kèm mật khẩu"
+          ],
+          answer: 0,
+          solution: "Không bao giờ nháy link nghi ngờ giả mạo (phishing); luôn tự truy cập tên miền chính thức."
+        },
+        {
+          id: "thsg-5", type: "mcq", topicKey: "mang", points: 1.5,
+          question: "Khi tìm tài liệu học tập chuẩn trên Google chỉ từ các trang web giáo dục Việt Nam, cú pháp lọc miền nào hữu ích nhất?",
+          options: ["<code>site:edu.vn</code>", "<code>color:red</code>", "<code>@gmail</code>", "<code>pass:123</code>"],
+          answer: 0,
+          solution: "Toán tử <code>site:edu.vn</code> giới hạn kết quả chỉ lấy từ các trang thuộc tên miền giáo dục Việt Nam."
+        },
+        {
+          id: "thsg-6", type: "essay", topicKey: "lap-trinh", points: 2.5,
+          question: "Mô tả bằng từng bước (hoặc mã giả) thuật toán tìm giá trị LỚN NHẤT (Max) trong danh sách gồm n số nguyên dương.",
+          rubric: [
+            "Gán giả sử <code>maxVal = A[0]</code> (phần tử đầu tiên) (0.75 điểm).",
+            "Duyệt các phần tử tiếp theo i từ 1 đến n-1: Nếu <code>A[i] > maxVal</code> thì cập nhật <code>maxVal = A[i]</code> (1.25 điểm).",
+            "Kết thúc vòng lặp, xuất ra <code>maxVal</code> (0.5 điểm)."
+          ],
+          solution: "Bước 1: Gán <code>maxVal = A[0]</code>. Bước 2: Lần lượt xét từng phần tử tiếp theo trong danh sách; nếu gặp phần tử lớn hơn <code>maxVal</code> thì gán lại <code>maxVal</code> bằng phần tử đó. Bước 3: Xuất <code>maxVal</code>."
+        }
+      ]
     }
+  ]
+};
+
+window.TIN8_DATA.advanced = {
+  exercises: [
+    { id: "tadv-1", topicKey: "may-tinh", level: "Vận dụng cao", type: "Trắc nghiệm", question: "Một máy tính có RAM 4GB chạy cùng lúc nhiều tab trình duyệt và phần mềm chỉnh sửa ảnh nên bị giật chậm. Vì sao nâng cấp RAM lên 16GB hoặc thay ổ HDD sang SSD giúp máy mượt hơn?", options: ["RAM lớn chứa được nhiều tiến trình cùng lúc và SSD đọc ghi dữ liệu nhanh gấp nhiều lần HDD", "RAM giúp màn hình to hơn", "SSD thay thế hoàn toàn nguồn điện", "Làm bàn phím gõ nhẹ hơn"], answer: 0, hints: ["Xem vai trò RAM (bộ nhớ làm việc tức thời) và SSD (tốc độ đọc ghi hệ điều hành/dữ liệu)."], solution: "Tăng RAM giảm nghẽn bộ nhớ tạm và SSD tăng tốc truy xuất tệp." },
+    { id: "tadv-2", topicKey: "mang", level: "Vận dụng cao", type: "Trắc nghiệm", question: "Vì sao giao thức HTTPS (biểu tượng ổ khóa trên trình duyệt) an toàn hơn HTTP khi gửi mật khẩu qua Internet?", options: ["HTTPS mã hóa dữ liệu truyền đi giữa máy người dùng và máy chủ, ngăn nghe lén trên đường truyền", "HTTPS miễn phí hoàn toàn mọi ứng dụng", "HTTPS tự động sửa chính tả", "HTTP nhanh hơn nhưng dùng nhiều điện"], answer: 0, hints: ["Chữ 'S' trong HTTPS viết tắt của Secure (Bảo mật/Mã hóa)."], solution: "HTTPS mã hóa gói tin tránh bị đánh cắp thông tin nhạy cảm trên mạng." },
+    { id: "tadv-3", topicKey: "ung-dung", level: "Vận dụng cao", type: "Trắc nghiệm", question: "Trong bảng tính, để cố định cột A nhưng cho phép số dòng tự động thay đổi khi kéo công thức xuống từ ô <code>A1</code>, ta viết địa chỉ hỗn hợp nào?", options: ["<code>$A1</code>", "<code>A$1</code>", "<code>$A$1</code>", "<code>A1</code>"], answer: 0, hints: ["Đặt dấu <code>$</code> ngay trước tên cột A, không đặt trước số dòng 1."], solution: "Địa chỉ <code>$A1</code> cố định cột A và cho phép dòng 1 thay đổi linh hoạt." },
+    { id: "tadv-4", topicKey: "an-toan", level: "Vận dụng cao", type: "Trắc nghiệm", question: "Nguyên tắc sao lưu dữ liệu '3-2-1' khuyến nghị điều gì?", options: ["Giữ ít nhất 3 bản sao dữ liệu, lưu trên 2 loại phương tiện khác nhau, với 1 bản ở nơi khác (như đám mây)", "Xóa 3 thư mục mỗi 2 ngày 1 lần", "Đặt 3 mật khẩu giống nhau", "Chỉ lưu 1 bản duy nhất ngoài Desktop"], answer: 0, hints: ["Giảm thiểu rủi ro mất trắng dữ liệu khi hỏng ổ cứng hoặc mã độc mã hóa dữ liệu."], solution: "Sao lưu đa lớp giúp phục hồi an toàn trước mọi sự cố thiết bị hoặc ransomware." },
+    { id: "tadv-5", topicKey: "lap-trinh", level: "Vận dụng cao", type: "Trắc nghiệm", question: "Với danh sách đã sắp xếp gồm 64 phần tử, thuật toán tìm kiếm nhị phân cần TỐI ĐA khoảng bao nhiêu bước so sánh để biết một số có trong danh sách hay không?", options: ["7 bước (vì $2^6 = 64$, giảm một nửa mỗi lần)", "64 bước", "32 bước", "1 bước duy nhất mọi lúc"], answer: 0, hints: ["Mỗi bước chia đôi số lượng cần tìm: 64 → 32 → 16 → 8 → 4 → 2 → 1."], solution: "Tìm kiếm nhị phân mất tối đa khoảng $\\log_2(64) + 1 = 7$ lần so sánh." },
+    { id: "tadv-6", topicKey: "lap-trinh", level: "Vận dụng cao", type: "Tự luận", isOpenEnded: true, question: "Cho đoạn giả mã tính tổng các số chẵn từ 2 đến 10: <code>tong = 0; Lặp i từ 2 đến 10 (bước nhảy 2): tong = tong + i</code>. Ghi lại bảng vết giá trị của <code>i</code> và <code>tong</code> qua từng vòng lặp.", hints: ["Tính lần lượt khi i = 2, 4, 6, 8, 10."], solution: "Bài mẫu: Vòng 1 (i=2): tong=2; Vòng 2 (i=4): tong=6; Vòng 3 (i=6): tong=12; Vòng 4 (i=8): tong=20; Vòng 5 (i=10): tong=30. Kết quả cuối cùng tong = 30." }
   ]
 };

@@ -261,7 +261,7 @@ window.GDCD8_DATA.exercises = [
 
   // === 2. BẢO VỆ MÔI TRƯỜNG, GIA ĐÌNH, LAO ĐỘNG & PHÒNG CHỐNG BẠO LỰC (22 bài) ===
   {
-    id: "gex-15", topicKey: "phap-luat", chapter: "Chương 2: Bảo vệ môi trường & Tài nguyên thiên nhiên",
+    id: "gex-15", topicKey: "moi-truong", chapter: "Chương 2: Bảo vệ môi trường & Tài nguyên thiên nhiên",
     level: "Nhận biết", type: "Trắc nghiệm",
     question: "Bảo vệ môi trường và tài nguyên thiên nhiên là trách nhiệm của ai theo quy định pháp luật?",
     options: [
@@ -281,7 +281,7 @@ window.GDCD8_DATA.exercises = [
     solution: "Bảo vệ môi trường là quyền, nghĩa vụ và trách nhiệm của mọi cơ quan, tổ chức, hộ gia đình và cá nhân."
   },
   {
-    id: "gex-16", topicKey: "phap-luat", chapter: "Chương 2: Bảo vệ môi trường & Tài nguyên thiên nhiên",
+    id: "gex-16", topicKey: "moi-truong", chapter: "Chương 2: Bảo vệ môi trường & Tài nguyên thiên nhiên",
     level: "Thông hiểu", type: "Nối khái niệm – biểu hiện – ý nghĩa",
     question: "Hành động nào sau đây thể hiện nguyên tắc <strong>3R (Tiết giảm – Tái sử dụng – Tái chế)</strong> trong bảo vệ môi trường?",
     options: [
@@ -301,7 +301,7 @@ window.GDCD8_DATA.exercises = [
     solution: "Sử dụng bình nước cá nhân và phân loại chai nhựa để tái chế giúp giảm rác thải và tiết kiệm tài nguyên."
   },
   {
-    id: "gex-17", topicKey: "phap-luat", chapter: "Chương 2: Bảo vệ môi trường & Tài nguyên thiên nhiên",
+    id: "gex-17", topicKey: "moi-truong", chapter: "Chương 2: Bảo vệ môi trường & Tài nguyên thiên nhiên",
     level: "Vận dụng", type: "Xử lí tình huống",
     question: "Trong giờ trực nhật lớp, em thấy một số bạn bỏ chung vỏ chai nhựa, giấy vụn và thức ăn thừa vào cùng một túi rác. Em nên làm gì?",
     options: [
@@ -321,7 +321,7 @@ window.GDCD8_DATA.exercises = [
     solution: "Góp ý khéo léo và cùng bạn phân loại rác đúng quy định thể hiện ý thức trách nhiệm với môi trường học đường."
   },
   {
-    id: "gex-18", topicKey: "phap-luat", chapter: "Chương 2: Bảo vệ môi trường & Tài nguyên thiên nhiên",
+    id: "gex-18", topicKey: "moi-truong", chapter: "Chương 2: Bảo vệ môi trường & Tài nguyên thiên nhiên",
     level: "Nhận biết", type: "Đúng/sai",
     question: "Hành vi đốt rơm rạ, đốt rác thải nhựa bừa bãi hoặc xả nước thải chưa qua xử lý ra sông hồ là hành vi gây ô nhiễm môi trường bị pháp luật nghiêm cấm. Đúng hay sai?",
     options: ["Đúng", "Sai"],
@@ -336,7 +336,7 @@ window.GDCD8_DATA.exercises = [
     solution: "Đúng. Pháp luật nghiêm cấm hành vi xả thải chưa qua xử lý và đốt chất thải gây ô nhiễm không khí, nguồn nước."
   },
   {
-    id: "gex-19", topicKey: "phap-luat", chapter: "Chương 2: Bảo vệ môi trường & Tài nguyên thiên nhiên",
+    id: "gex-19", topicKey: "moi-truong", chapter: "Chương 2: Bảo vệ môi trường & Tài nguyên thiên nhiên",
     level: "Thông hiểu", type: "Trắc nghiệm",
     question: "Sự khác nhau giữa <strong>tài nguyên tái tạo</strong> và <strong>tài nguyên không tái tạo</strong> là gì?",
     options: [
@@ -356,7 +356,7 @@ window.GDCD8_DATA.exercises = [
     solution: "Tài nguyên tái tạo có khả năng phục hồi tự nhiên; tài nguyên không tái tạo (than, dầu mỏ, quặng) có hạn và sẽ cạn kiệt nếu khai thác quá mức."
   },
   {
-    id: "gex-20", topicKey: "phap-luat", chapter: "Chương 2: Bảo vệ môi trường & Tài nguyên thiên nhiên",
+    id: "gex-20", topicKey: "moi-truong", chapter: "Chương 2: Bảo vệ môi trường & Tài nguyên thiên nhiên",
     level: "Vận dụng", type: "Chọn cách ứng xử phù hợp",
     question: "Khi đi tham quan vườn quốc gia hoặc khu bảo tồn thiên nhiên cùng lớp, em cần ứng xử như thế nào?",
     options: [
@@ -514,7 +514,7 @@ window.GDCD8_DATA.exercises = [
     solution: "Kế hoạch chi tiêu hợp lí luôn ưu tiên nhu cầu thiết yếu trước mong muốn và có khoản tiết kiệm."
   },
   {
-    id: "gex-29", topicKey: "phap-luat", chapter: "Chương 2: Bảo vệ môi trường & Tài nguyên thiên nhiên",
+    id: "gex-29", topicKey: "moi-truong", chapter: "Chương 2: Bảo vệ môi trường & Tài nguyên thiên nhiên",
     level: "Vận dụng cao", type: "Trắc nghiệm",
     question: "Gia đình bạn An có thói quen tích trữ nhiều đồ nhựa dùng một lần và thường xuyên đốt rác vào cuối tuần. Nếu là An, em nên khuyên gia đình điều gì?",
     options: [
@@ -568,7 +568,7 @@ window.GDCD8_DATA.exercises = [
     solution: "Giữ khoảng cách an toàn và báo ngay cho người lớn hoặc cơ quan chức năng (113)."
   },
   {
-    id: "gex-32", topicKey: "phap-luat", chapter: "Chương 2: Bảo vệ môi trường & Tài nguyên thiên nhiên",
+    id: "gex-32", topicKey: "moi-truong", chapter: "Chương 2: Bảo vệ môi trường & Tài nguyên thiên nhiên",
     level: "Thông hiểu", type: "Trắc nghiệm",
     question: "Việc làm nào sau đây góp phần bảo vệ nguồn tài nguyên nước ngọt?",
     options: [
@@ -618,7 +618,7 @@ window.GDCD8_DATA.exercises = [
     solution: "Cúi thấp người tránh hít khói độc, thoát theo lối an toàn và gọi 114."
   },
   {
-    id: "gex-35", topicKey: "phap-luat", chapter: "Chương 2: Bảo vệ môi trường & Tài nguyên thiên nhiên",
+    id: "gex-35", topicKey: "moi-truong", chapter: "Chương 2: Bảo vệ môi trường & Tài nguyên thiên nhiên",
     level: "Nhận biết", type: "Điền vào chỗ trống",
     question: "Nếu một tổ chức hoặc cá nhân gây ô nhiễm môi trường, làm thiệt hại cho cộng đồng thì ngoài việc bị xử phạt còn phải khắc phục và ____ thiệt hại.",
     answerText: "bồi thường",

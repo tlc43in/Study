@@ -3,10 +3,10 @@ window.TIN8_DATA = window.TIN8_DATA || {};
 window.TIN8_DATA.curriculum = [
   {
     id: "t-ch1",
-    week: "Tuần 1 – 4",
-    title: "Chương 1: Máy tính, Mạng & Lưu trữ thông tin",
+    week: "Tuần 1 – 2",
+    title: "Chương 1: Phần cứng, Phần mềm & Hệ điều hành",
     topicKey: "may-tinh",
-    description: "Phần cứng, phần mềm, hệ điều hành, mạng máy tính, Internet và cách tổ chức lưu trữ, đánh giá thông tin.",
+    description: "Phân biệt phần cứng (CPU, RAM, SSD, thiết bị vào/ra), phần mềm hệ thống và phần mềm ứng dụng.",
     lessons: [
       {
         id: "t-ch1-b1",
@@ -44,7 +44,16 @@ window.TIN8_DATA.curriculum = [
           answerIndex: 0,
           explain: "RAM là bộ nhớ khả biến, chỉ lưu dữ liệu tạm thời khi có điện; ổ cứng SSD/HDD, USB lưu trữ lâu dài."
         }
-      },
+      }
+    ]
+  },
+  {
+    id: "t-ch1b",
+    week: "Tuần 3 – 4",
+    title: "Chương 1 (tiếp): Mạng máy tính, Internet & Lưu trữ thông tin",
+    topicKey: "mang",
+    description: "Mạng máy tính (LAN, WAN, Internet), vai trò Router/Switch, gói tin và cách tổ chức lưu trữ, đánh giá thông tin.",
+    lessons: [
       {
         id: "t-ch1-b2",
         title: "Bài 2: Mạng máy tính, Internet & Tổ chức lưu trữ, đánh giá thông tin",

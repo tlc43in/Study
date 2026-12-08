@@ -219,6 +219,33 @@ window.VAN8_DATA.exams = {
           solution: "Tóm tắt thông điệp, cảm ơn và mở phần hỏi đáp thể hiện kỹ năng Nói & Nghe chuẩn mực."
         },
         {
+          id: "vf-7", type: "mcq", topicKey: "tho-ca", points: 1,
+          question: "Trong bài thơ <em>Nắng mới</em> (Lưu Trọng Lư), chi tiết nào gợi nhớ hình ảnh dịu dàng, tảo tần của người mẹ trong kí ức tuổi thơ?",
+          options: ["Nét cười đen nhánh sau tay áo và chiếc áo đỏ mẹ phơi trước giậu", "Tiếng sấm sét giữa đêm đông", "Đoàn thuyền ra khơi đánh cá", "Ngọn núi cao phủ đầy tuyết"],
+          answer: 0,
+          solution: "Hình ảnh chiếc áo đỏ và nét cười đen nhánh gợi kí ức ấm áp, thân thương về người mẹ."
+        },
+        {
+          id: "vf-8", type: "mcq", topicKey: "nghi-luan-thong-tin", points: 1,
+          question: "Trong bài <em>Tinh thần yêu nước của nhân dân ta</em>, Hồ Chí Minh sử dụng cấu trúc câu lặp kiểu <em>'Từ các cụ già... đến các cháu nhi đồng...'</em> nhằm mục đích gì?",
+          options: ["Khẳng định lòng yêu nước nồng nàn hiện diện ở mọi lứa tuổi, tầng lớp nhân dân", "Chứng minh chỉ người lớn mới yêu nước", "Kể lại một câu chuyện cổ tích", "Miêu tả thời tiết mùa thu"],
+          answer: 0,
+          solution: "Phép liệt kê kết hợp 'Từ... đến...' cho thấy sức mạnh đại đoàn kết toàn dân tộc."
+        },
+        {
+          id: "vf-9", type: "mcq", topicKey: "tieng-viet", points: 1,
+          question: "Biện pháp tu từ <strong>nói giảm nói tránh</strong> trong câu <em>'Bác đã đi rồi sao, Bác ơi!'</em> có tác dụng gì?",
+          options: ["Làm dịu nhẹ nỗi đau mất mát và thể hiện lòng kính trọng thiêng liêng", "Làm câu thơ trở nên hài hước, châm biếm", "Phóng đại kích thước sự vật", "Tạo vần trắc mạnh mẽ"],
+          answer: 0,
+          solution: "Dùng 'đi rồi' thay cho từ chỉ cái chết giúp giảm đau thương và bày tỏ niềm thương tiếc trang trọng."
+        },
+        {
+          id: "vf-10", type: "fill", topicKey: "tieng-viet", points: 1,
+          question: "Trợ từ <em>'chính'</em>, <em>'ngay'</em> hoặc <em>'chỉ'</em> thường dùng trong câu để nhấn mạnh hoặc đánh giá ________ đối với sự vật, sự việc được nói tới.",
+          accepts: ["thái độ", "tình cảm thái độ"],
+          solution: "Trợ từ dùng để nhấn mạnh hoặc biểu thị thái độ đánh giá."
+        },
+        {
           id: "vf-6", type: "essay", topicKey: "viet", points: 5,
           question: "Tập làm văn (5 điểm): Em hãy viết một bài văn ngắn (khoảng 15–20 câu hoặc dàn ý chi tiết + đoạn mở/kết) trình bày suy nghĩ của em về <strong>trách nhiệm của học sinh trong việc thích ứng với biến đổi khí hậu và bảo vệ môi trường</strong> (liên hệ văn bản thông tin <em>Thích ứng biến đổi khí hậu</em>).",
           rubric: [
@@ -229,6 +256,91 @@ window.VAN8_DATA.exams = {
           solution: "Bài viết cần đảm bảo bố cục 3 phần rõ ràng, kết hợp thông tin khoa học từ văn bản <em>Thích ứng biến đổi khí hậu</em> và liên hệ hành động thiết thực của học sinh lớp 8."
         }
       ]
+    },
+    {
+      id: "van-hsg",
+      title: "Đề Bồi dưỡng HSG & Vận dụng cao – Ngữ Văn 8",
+      mode: "hsg",
+      durationMin: 60,
+      level: "Vận dụng cao (HSG)",
+      description: "Thử sức cảm thụ văn học, tiếng Việt chuyên sâu và nghị luận văn học – xã hội nâng cao.",
+      questions: [
+        {
+          id: "vhsg-1", type: "mcq", topicKey: "tho-ca", points: 1.5,
+          question: "Điểm gặp gỡ về nghệ thuật tả cảnh ngụ tình giữa <em>Qua Đèo Ngang</em> (Bà Huyện Thanh Quan) và <em>Thu điếu</em> (Nguyễn Khuyến) là gì?",
+          options: [
+            "Cảnh thiên nhiên tĩnh lặng, thanh sơ gợi nỗi cô đơn và tâm sự sâu kín của nhà thơ",
+            "Cảnh chiến trường hào hùng, náo nhiệt",
+            "Ngôn ngữ hài hước, châm biếm quan lại tham nhũng",
+            "Tả cảnh công nghiệp hiện đại"
+          ],
+          answer: 0,
+          solution: "Cả hai bài đều dùng bức tranh thiên nhiên vắng lặng, đượm buồn để gửi gắm nỗi niềm hoài cổ và tâm sự thời thế."
+        },
+        {
+          id: "vhsg-2", type: "mcq", topicKey: "tieng-viet", points: 1.5,
+          question: "Trong câu thơ <em>'Thân em vừa trắng lại vừa tròn / Bảy nổi ba chìm với nước non'</em>, tác giả sử dụng kết hợp những biện pháp tu từ nào?",
+          options: [
+            "Ẩn dụ (bánh trôi ẩn dụ cho thân phận người phụ nữ) và Điệp từ ('vừa')",
+            "Nói giảm nói tránh và Liệt kê",
+            "Đảo ngữ và Chơi chữ đồng âm",
+            "Nhân hóa và Câu hỏi tu từ"
+          ],
+          answer: 0,
+          solution: "Hình ảnh bánh trôi ẩn dụ cho vẻ đẹp và số phận chìm nổi của người phụ nữ phong kiến."
+        },
+        {
+          id: "vhsg-3", type: "mcq", topicKey: "nghi-luan-thong-tin", points: 1.5,
+          question: "Khi viết văn bản thông tin giải thích một hiện tượng tự nhiên, việc kết hợp phương tiện phi ngôn ngữ (biểu đồ, sơ đồ) có vai trò chính là gì?",
+          options: [
+            "Trực quan hóa số liệu, giúp người đọc nắm bắt nhanh quy luật và tăng tính thuyết phục khoa học",
+            "Thay thế hoàn toàn phần chữ viết",
+            "Tăng yếu tố hư cấu tưởng tượng",
+            "Kéo dài số trang văn bản"
+          ],
+          answer: 0,
+          solution: "Phương tiện phi ngôn ngữ minh họa trực quan và tăng độ tin cậy cho thông tin."
+        },
+        {
+          id: "vhsg-4", type: "fill", topicKey: "tieng-viet", points: 1.5,
+          question: "Thành phần biệt lập thể hiện cách nhìn, độ tin cậy của người nói đối với sự việc trong câu (như <em>chắc chắn</em>, <em>hình như</em>, <em>có lẽ</em>) gọi là thành phần ________.",
+          accepts: ["tình thái"],
+          solution: "Thành phần tình thái."
+        },
+        {
+          id: "vhsg-5", type: "mcq", topicKey: "doc-hieu", points: 1.5,
+          question: "Ý nghĩa biểu tượng của chi tiết 'ánh mắt' trong truyện <em>Mắt sói</em> là gì?",
+          options: [
+            "Sự thấu cảm sâu sắc vượt qua ranh giới loài người – loài vật để đọc thấu kí ức và nỗi đau của nhau",
+            "Sự sợ hãi trước thiên nhiên hoang dã",
+            "Cuộc tranh giành thức ăn trong vườn thú",
+            "Kĩ năng săn bắn của thợ săn"
+          ],
+          answer: 0,
+          solution: "Ánh mắt nối kết cậu bé Phi Châu và sói Lam là biểu tượng cho lòng trắc ẩn và sự đồng cảm."
+        },
+        {
+          id: "vhsg-6", type: "essay", topicKey: "viet", points: 2.5,
+          question: "Viết đoạn văn nghị luận (6–8 câu) phân tích vẻ đẹp chữ TÍN và lòng KHOAN DUNG của người xưa qua một dẫn chứng văn học hoặc lịch sử mà em ấn tượng.",
+          rubric: [
+            "Nêu đúng vấn đề nghị luận (chữ tín / lòng khoan dung) (0.75 điểm).",
+            "Phân tích được dẫn chứng cụ thể, thuyết phục (1 điểm).",
+            "Rút ra bài học nhận thức cho học sinh lớp 8 (0.75 điểm)."
+          ],
+          solution: "Ví dụ dẫn chứng Nguyễn Trãi – Lê Lợi cấp thuyền ngựa, lương thảo cho tàn quân giặc Minh trong Bình Ngô đại cáo (lòng khoan dung kết hợp trí tuệ mở đường hòa bình) hoặc truyền thuyết/lịch sử giữ lời hứa, từ đó liên hệ ý thức giữ chữ tín trong học tập."
+        }
+      ]
     }
+  ]
+};
+
+window.VAN8_DATA.advanced = {
+  exercises: [
+    { id: "vadv-1", topicKey: "tho-ca", level: "Vận dụng cao", type: "Trắc nghiệm", question: "Cách gieo vần 'eo' trong bài <em>Thu điếu</em> của Nguyễn Khuyến góp phần tạo hiệu ứng nghệ thuật gì?", options: ["Thu hẹp dần không gian tĩnh lặng, thanh sơ và gợi nỗi buồn trầm lắng", "Tạo âm hưởng sôi nổi, dồn dập", "Mô tả tiếng sóng biển dữ dội", "Tạo giọng điệu châm biếm"], answer: 0, hints: ["Quan sát các chữ 'trong veo', 'bé tẻo teo', 'ngõ trúc quanh co'..."], solution: "Vần 'eo' hiểm hóc, gợi sự vắng lặng, thu nhỏ dần của cảnh thu." },
+    { id: "vadv-2", topicKey: "doc-hieu", level: "Vận dụng cao", type: "Trắc nghiệm", question: "Trong <em>Quang Trung đại phá quân Thanh</em>, chi tiết vua Quang Trung cho người ra lệnh 'chỉ đánh vào ban đêm từ giao thừa' thể hiện đặc điểm gì của vị anh hùng?", options: ["Tầm nhìn chiến lược táo bạo, nắm bắt đúng thời cơ bất ngờ và quyết đoán thần tốc", "Sự lo sợ trước quân địch đông", "Ý định kéo dài chiến tranh qua năm mới", "Sự thiếu chuẩn bị lương thực"], answer: 0, hints: ["Quân Thanh chủ quan ăn Tết, đánh úp đêm giao thừa tạo yếu tố bất ngờ."], solution: "Thể hiện tài cầm quân thần tốc, quyết đoán và am hiểu tâm lý địch." },
+    { id: "vadv-3", topicKey: "nghi-luan-thong-tin", level: "Vận dụng cao", type: "Trắc nghiệm", question: "Điểm khác nhau cơ bản giữa <strong>luận điểm</strong> và <strong>bằng chứng</strong> trong bài văn nghị luận xã hội là:", options: ["Luận điểm là ý kiến thể hiện quan điểm; bằng chứng là số liệu, sự việc thực tế dùng để chứng minh", "Luận điểm là số liệu thống kê", "Bằng chứng không cần liên quan đến luận điểm", "Hai khái niệm hoàn toàn giống nhau"], answer: 0, hints: ["Luận điểm trả lời 'Tôi nghĩ điều gì?'; Bằng chứng trả lời 'Dựa vào đâu để tin điều đó?'."], solution: "Luận điểm nêu tư tưởng chính; bằng chứng xác thực giúp thuyết phục người đọc." },
+    { id: "vadv-4", topicKey: "tieng-viet", level: "Vận dụng cao", type: "Điền vào chỗ trống", question: "Trong câu <em>'Hình như trời sắp mưa to'</em>, từ <em>'Hình như'</em> là thành phần biệt lập ________.", accepts: ["tình thái"], hints: ["Thể hiện mức độ tin cậy phỏng đoán của người nói."], solution: "Thành phần tình thái." },
+    { id: "vadv-5", topicKey: "noi-nghe", level: "Vận dụng cao", type: "Trắc nghiệm", question: "Khi thảo luận nhóm có ý kiến trái chiều gay gắt, người nghe tích cực cần phản hồi như thế nào?", options: ["Ghi nhận điểm hợp lý của bạn trước, sau đó dùng bằng chứng để trao đổi tôn trọng quan điểm", "Ngắt lời ngay lập tức", "Công kích cá nhân người nói", "Im lặng bỏ ra ngoài"], answer: 0, hints: ["Nguyên tắc phản biện văn minh là tranh luận vào vấn đề, không công kích cá nhân."], solution: "Lắng nghe, ghi nhận điểm đúng và phản biện lịch sự dựa trên lí lẽ, bằng chứng." },
+    { id: "vadv-6", topicKey: "viet", level: "Vận dụng cao", type: "Tự luận", isOpenEnded: true, question: "Viết đoạn văn ngắn (5–7 câu) phân tích tác dụng của một biện pháp tu từ trong 2 câu thơ <em>'Mỗi lần nắng mới hắt bên song / Xao xác gà trưa gáy não nùng'</em> (Lưu Trọng Lư).", hints: ["Phân tích từ tượng thanh 'xao xác', từ cảm xúc 'não nùng' và cách ánh nắng gợi mở dòng hồi ức."], solution: "Bài mẫu: Hai câu thơ sử dụng tinh tế từ láy tượng thanh 'xao xác' kết hợp tính từ gợi cảm 'não nùng' để đánh thức không gian buổi trưa yên ả gắn với kí ức tuổi thơ. Ánh 'nắng mới hắt bên song' vừa là chi tiết tả thực giao mùa vừa như sợi tơ kết nối hiện tại với hình bóng người mẹ tần tảo năm xưa, khiến giọng thơ thấm đẫm nỗi nhớ thương da diết." }
   ]
 };

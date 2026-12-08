@@ -245,8 +245,91 @@ window.DIA8_DATA.exams = {
             "Thách thức: bão nhiệt đới và xói lở bờ biển."
           ],
           solution: "Biển Đông giúp khí hậu nước ta ấm ẩm, mưa nhiều và mở ra thế mạnh kinh tế biển đa dạng (cảng biển, thủy sản, du lịch, dầu khí) bên cạnh thách thức thiên tai bão biển."
+        },
+        {
+          id: "df-9", type: "mcq", topicKey: "tu-nhien", points: 1,
+          question: "Vị trí địa lí Việt Nam nằm hoàn toàn trong đới khí hậu nào?",
+          options: ["Đới nóng (nhiệt đới Bắc bán cầu)", "Đới ôn hòa", "Đới lạnh", "Vùng cận cực"],
+          answer: 0,
+          solution: "Việt Nam nằm hoàn toàn trong vòng đai nội chí tuyến Bắc bán cầu (đới nóng)."
+        },
+        {
+          id: "df-10", type: "mcq", topicKey: "dat-sinh-vat", points: 1,
+          question: "Loại đất màu mỡ phân bố chủ yếu ở đồng bằng sông Hồng và đồng bằng sông Cửu Long là:",
+          options: ["Đất phù sa", "Đất feralit trên đá vôi", "Đất mặn vùng núi cao", "Đất xám bạc màu vùng núi"],
+          answer: 0,
+          solution: "Đất phù sa do sông ngòi bồi tụ rất màu mỡ, thích hợp trồng lúa nước và cây hoa màu."
+        }
+      ]
+    },
+    {
+      id: "dia-hsg",
+      title: "Đề Bồi dưỡng HSG & Vận dụng cao – Địa Lí 8",
+      mode: "hsg",
+      durationMin: 45,
+      level: "Vận dụng cao (HSG)",
+      description: "Phân hóa thiên nhiên Bắc – Nam, thủy văn sông ngòi, tính toán số liệu khí hậu và chủ quyền Biển Đông.",
+      questions: [
+        {
+          id: "dhsg-1", type: "mcq", topicKey: "tu-nhien", points: 1.5,
+          question: "Dãy núi nào đóng vai trò 'bức tường chắn gió' quan trọng tạo nên sự phân hóa khí hậu rõ rệt giữa miền Bắc (có mùa đông lạnh) và miền Nam (nóng quanh năm)?",
+          options: ["Dãy Bạch Mã (vĩ tuyến 16°B)", "Dãy Tam Điệp", "Dãy Hoàng Liên Sơn", "Dãy Đông Triều"],
+          answer: 0,
+          solution: "Gió mùa Đông Bắc suy yếu dần khi đi xuống phía Nam và bị dãy Bạch Mã (16°B) chặn lại."
+        },
+        {
+          id: "dhsg-2", type: "mcq", topicKey: "khi-hau-thuy-van", points: 1.5,
+          question: "Vì sao lũ ở các sông miền Trung (từ Thanh Hóa đến Bình Thuận) thường lên rất nhanh và rút cũng nhanh?",
+          options: [
+            "Vì sông ngắn, dốc bắt nguồn từ sườn Đông Trường Sơn kết hợp mưa bão tập trung lớn",
+            "Vì miền Trung có nhiều hồ điều tiết tự nhiên khổng lồ",
+            "Vì băng tuyết tan quanh năm",
+            "Vì sông miền Trung chảy qua sa mạc rộng"
+          ],
+          answer: 0,
+          solution: "Địa hình hẹp ngang, sườn dốc và mưa tập trung cường độ lớn làm lũ miền Trung lên xuống đột ngột."
+        },
+        {
+          id: "dhsg-3", type: "fill", topicKey: "khi-hau-thuy-van", points: 1.5,
+          question: "Nhiệt độ trung bình tháng nóng nhất ở Hà Nội là $29.5^\\circ\\text{C}$, tháng lạnh nhất là $16.5^\\circ\\text{C}$. Biên độ nhiệt năm ở Hà Nội bằng ____ °C.",
+          accepts: ["13", "13.0"],
+          solution: "Biên độ nhiệt năm = $29.5 - 16.5 = 13^\\circ\\text{C}$."
+        },
+        {
+          id: "dhsg-4", type: "mcq", topicKey: "dat-sinh-vat", points: 1.5,
+          question: "Hệ sinh thái rừng ngập mặn phát triển mạnh nhất ở vùng ven biển nào của Việt Nam?",
+          options: ["Nam Bộ (như Cần Giờ, Cà Mau)", "Vùng núi Tây Bắc", "Tây Nguyên", "Vùng núi Đông Bắc"],
+          answer: 0,
+          solution: "Bãi triều bùn rộng ven biển Nam Bộ (Cần Giờ, Cà Mau) là điều kiện lí tưởng cho rừng ngập mặn phát triển."
+        },
+        {
+          id: "dhsg-5", type: "mcq", topicKey: "bien-dao-viet-nam", points: 1.5,
+          question: "Theo Luật Biển Việt Nam 2012, vùng biển tiếp giáp phía ngoài Lãnh hải và hợp với Lãnh hải thành vùng biển rộng 24 hải lí tính từ đường cơ sở là:",
+          options: ["Vùng tiếp giáp lãnh hải", "Nội thủy", "Thềm lục địa", "Vùng đặc quyền kinh tế"],
+          answer: 0,
+          solution: "Lãnh hải (12 hải lí) + Vùng tiếp giáp lãnh hải (12 hải lí) = 24 hải lí tính từ đường cơ sở."
+        },
+        {
+          id: "dhsg-6", type: "essay", topicKey: "tu-nhien", points: 2.5,
+          question: "Giải thích vì sao Tây Nguyên dù ở vĩ độ thấp nhưng lại có khí hậu mát mẻ quanh năm (tiêu biểu là Đà Lạt) và mùa khô kéo dài rõ rệt.",
+          rubric: [
+            "Mát mẻ do độ cao địa hình (các cao nguyên xếp tầng cao trên 500–1.500m, cứ lên cao 100m nhiệt độ giảm khoảng 0,6°C) (1.25 điểm).",
+            "Mùa khô kéo dài do nằm ở sườn khuất gió Tín phong / gió mùa Đông Bắc và chịu tác động phân hóa hai mùa mưa – khô rõ rệt của sườn Tây Trường Sơn (1.25 điểm)."
+          ],
+          solution: "Nhiệt độ giảm theo độ cao địa hình giúp các cao nguyên cao như Lâm Viên mát mẻ quanh năm; đồng thời địa hình chắn gió tạo hai mùa mưa – khô tương phản rõ nét."
         }
       ]
     }
+  ]
+};
+
+window.DIA8_DATA.advanced = {
+  exercises: [
+    { id: "dadv-1", topicKey: "tu-nhien", level: "Vận dụng cao", type: "Trắc nghiệm", question: "Nhờ địa hình đồi núi chiếm $3/4$ diện tích lãnh thổ và có sự phân bậc cao, thiên nhiên Việt Nam có sự phân hóa theo quy luật nào rõ rệt?", options: ["Phân hóa theo độ cao (đai nhiệt đới gió mùa, cận nhiệt đới gió mùa trên núi, ôn đới gió mùa trên núi)", "Chỉ có 1 đai khí hậu duy nhất", "Không chịu ảnh hưởng của độ cao", "Càng lên cao nhiệt độ càng tăng"], answer: 0, hints: ["Ví dụ chân núi Hoàng Liên Sơn nóng ẩm nhưng đỉnh Phan-xi-păng lại rất lạnh."], solution: "Địa hình núi cao tạo nên quy luật đai cao (3 đai cảnh quan)." },
+    { id: "dadv-2", topicKey: "khi-hau-thuy-van", level: "Vận dụng cao", type: "Trắc nghiệm", question: "Đâu là nguyên nhân khiến sông Mê Kông (sông Cửu Long) có chế độ nước điều hòa hơn sông Hồng vào mùa lũ?", options: ["Có hồ Biển Hồ (Cam-pu-chia) điều tiết tự nhiên lượng nước và diện tích đồng bằng châu thổ rộng thoáng", "Do sông Cửu Long chỉ dài 50 km", "Do sông Cửu Long nằm ở miền Bắc", "Do không có mưa"], answer: 0, hints: ["Biển Hồ (Tonlé Sap) đóng vai trò túi chứa khổng lồ điều tiết lũ."], solution: "Biển Hồ Cam-pu-chia điều tiết lũ rất hiệu quả cho hạ lưu sông Cửu Long." },
+    { id: "dadv-3", topicKey: "dat-sinh-vat", level: "Vận dụng cao", type: "Điền vào chỗ trống", question: "Theo độ cao, trên các dãy núi cao của nước ta (như dãy Hoàng Liên Sơn > 2.600m) xuất hiện đai khí hậu ________ gió mùa trên núi.", accepts: ["ôn đới"], hints: ["Ba đai cao: Nhiệt đới → Cận nhiệt đới → ..."], solution: "Đai ôn đới gió mùa trên núi." },
+    { id: "dadv-4", topicKey: "bien-dao-viet-nam", level: "Vận dụng cao", type: "Trắc nghiệm", question: "Việc mở tuyến đường thủy qua các cảng biển nước sâu như Hải Phòng (Lạch Huyện), Cái Mép – Thị Vải có ý nghĩa kinh tế gì?", options: ["Tiếp nhận tàu container trọng tải lớn đi thẳng quốc tế, giảm chi phí logistics", "Chỉ phục vụ thuyền chèo tay", "Ngăn cản giao thương với nước ngoài", "Thay thế toàn bộ đường bộ"], answer: 0, hints: ["Gắn với lợi thế mặt tiền Biển Đông nằm trên tuyến hàng hải quốc tế nhộn nhịp."], solution: "Cảng nước sâu nâng cao năng lực xuất nhập khẩu hàng hải trực tiếp." },
+    { id: "dadv-5", topicKey: "khi-hau-thuy-van", level: "Vận dụng cao", type: "Trắc nghiệm", question: "Để khắc phục tình trạng ngập úng đô thị và hạn hán mùa khô do biến đổi khí hậu, giải pháp nào sau đây mang tính bền vững?", options: ["Bảo vệ rừng đầu nguồn, tăng diện tích hồ điều hòa và cây xanh đô thị, sử dụng nước tiết kiệm", "Bê tông hóa toàn bộ mặt đất, lấp hết ao hồ", "Khai thác cạn kiệt nước ngầm", "Đốn sạch cây xanh hai bên đường"], answer: 0, hints: ["Tăng khả năng thấm giữ nước tự nhiên và điều tiết dòng chảy."], solution: "Giữ rừng đầu nguồn và mở rộng không gian thấm/chứa nước giúp thích ứng bền vững." },
+    { id: "dadv-6", topicKey: "tu-nhien", level: "Vận dụng cao", type: "Tự luận", isOpenEnded: true, question: "Tại sao vùng đồng bằng sông Cửu Long hiện nay đang đối mặt nghiêm trọng với tình trạng xâm nhập mặn vào mùa khô? Nêu 2 biện pháp thích ứng.", hints: ["Mùa khô nước thượng nguồn ít + triều cường biển dâng + khai thác nước ngầm làm sụt lún."], solution: "Bài mẫu: Do lượng nước từ thượng nguồn sông Mê Kông suy giảm vào mùa khô kết hợp nước biển dâng và sụt lún đất khiến nước mặn tiến sâu vào nội đồng. Biện pháp thích ứng: (1) Chuyển đổi cơ cấu cây trồng chịu mặn, mô hình lúa – tôm; (2) Xây dựng hệ thống cống ngăn mặn, hồ chứa nước ngọt và trồng rừng ngập mặn ven biển." }
   ]
 };

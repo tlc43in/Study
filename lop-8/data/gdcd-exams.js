@@ -70,7 +70,7 @@ window.GDCD8_DATA.exams = {
       description: "Đề kiểm tra 1 tiết gồm trắc nghiệm, điền khuyết và bài tập xử lí tình huống tự luận.",
       questions: [
         {
-          id: "g45-1", type: "mcq", topicKey: "phap-luat", points: 1.5,
+          id: "g45-1", type: "mcq", topicKey: "moi-truong", points: 1.5,
           question: "Hành động nào sau đây góp phần bảo vệ môi trường và tài nguyên thiên nhiên?",
           options: [
             "Phân loại rác thải tại nguồn và tiết kiệm điện, nước",
@@ -127,7 +127,7 @@ window.GDCD8_DATA.exams = {
       description: "Ôn tập trọng tâm bảo vệ môi trường, quyền và nghĩa vụ trong gia đình – lao động, phòng ngừa tai nạn và kỹ năng sống.",
       questions: [
         {
-          id: "gc-1", type: "mcq", topicKey: "phap-luat", points: 2,
+          id: "gc-1", type: "mcq", topicKey: "ky-nang-song", points: 2,
           question: "Khi lập kế hoạch chi tiêu cá nhân, nguyên tắc nào giúp học sinh quản lý tiền hiệu quả nhất?",
           options: [
             "Ưu tiên khoản thiết yếu, dành một phần tiết kiệm dự phòng trước khi chi cho sở thích",
@@ -239,8 +239,126 @@ window.GDCD8_DATA.exams = {
             "Nêu hành động: Không tham gia nói xấu; khuyên nhủ các bạn dừng lại; chủ động trò chuyện an ủi bạn bị tẩy chay và báo cho giáo viên chủ nhiệm/tư vấn học đường hỗ trợ (2.5 điểm)."
           ],
           solution: "Đây là hành vi bạo lực tinh thần qua mạng. Em cần không tiếp tay, động viên bạn bị cô lập và báo ngay cho giáo viên chủ nhiệm hoặc phòng tâm lý học đường để giải quyết kịp thời."
+        },
+        {
+          id: "gf-6", type: "mcq", topicKey: "moi-truong", points: 1,
+          question: "Nguyên tắc 3R trong bảo vệ môi trường là viết tắt của ba hành động nào?",
+          options: ["Tiết giảm – Tái sử dụng – Tái chế (Reduce – Reuse – Recycle)", "Đốt bỏ – Chôn lấp – Xả thải", "Khai thác – Tiêu thụ – Vứt bỏ", "Mua nhiều – Dùng một lần – Bỏ đi"],
+          answer: 0,
+          solution: "3R là Reduce (Tiết giảm), Reuse (Tái sử dụng) và Recycle (Tái chế)."
+        },
+        {
+          id: "gf-7", type: "mcq", topicKey: "moi-truong", points: 1,
+          question: "Tài nguyên nào sau đây thuộc nhóm <strong>tài nguyên không tái tạo</strong> cần sử dụng cực kì tiết kiệm?",
+          options: ["Than đá, dầu mỏ và quặng kim loại", "Ánh sáng mặt trời", "Năng lượng gió", "Thủy triều biển"],
+          answer: 0,
+          solution: "Khoáng sản và nhiên liệu hóa thạch mất hàng triệu năm mới hình thành nên không thể tái tạo nhanh."
+        },
+        {
+          id: "gf-8", type: "mcq", topicKey: "phap-luat", points: 1,
+          question: "Theo quy định pháp luật lao động, đối với lao động chưa thành niên (dưới 18 tuổi), người sử dụng lao động KHÔNG được phép làm gì?",
+          options: ["Ép buộc làm công việc nặng nhọc, độc hại, nguy hiểm hoặc làm ca đêm", "Kí hợp đồng phù hợp với sự đồng ý của cha mẹ đối với việc nhẹ", "Đảm bảo thời gian học tập văn hóa", "Bảo đảm điều kiện an toàn vệ sinh lao động"],
+          answer: 0,
+          solution: "Pháp luật nghiêm cấm sử dụng trẻ em làm việc nặng nhọc, độc hại, nguy hiểm."
+        },
+        {
+          id: "gf-9", type: "mcq", topicKey: "ky-nang-song", points: 1,
+          question: "Trong quy tắc SMART đặt mục tiêu cá nhân, chữ 'M' (Measurable) có nghĩa là gì?",
+          options: ["Đo lường được bằng kết quả/con số cụ thể", "Mơ hồ chung chung", "Không bao giờ đạt được", "Không cần thời hạn"],
+          answer: 0,
+          solution: "Mục tiêu đo lường được (vd: đạt điểm 8.5 Toán học kì II) giúp kiểm tra tiến độ dễ dàng."
+        },
+        {
+          id: "gf-10", type: "fill", topicKey: "ky-nang-song", points: 1,
+          question: "Số điện thoại gọi lực lượng Cảnh sát Phòng cháy chữa cháy khi có sự cố cháy nổ là ________.",
+          accepts: ["114"],
+          solution: "Số 114."
+        }
+      ]
+    },
+    {
+      id: "gdcd-hsg",
+      title: "Đề Bồi dưỡng HSG & Tình huống Pháp luật – Đạo đức – GDCD 8",
+      mode: "hsg",
+      durationMin: 45,
+      level: "Vận dụng cao (HSG)",
+      description: "Phân tích tình huống pháp luật môi trường, lao động vị thành niên, chi tiêu thông minh và bảo vệ trẻ em.",
+      questions: [
+        {
+          id: "ghsg-1", type: "mcq", topicKey: "dao-duc", points: 1.5,
+          question: "Điểm khác biệt đúng giữa 'hòa nhập' và 'hòa tan' trong hội nhập văn hóa quốc tế là gì?",
+          options: [
+            "Hòa nhập là tiếp thu tinh hoa nhân loại nhưng vẫn giữ gìn bản sắc tốt đẹp của dân tộc mình; hòa tan là đánh mất gốc rễ văn hóa riêng",
+            "Hòa nhập là bỏ hoàn toàn tiếng Việt",
+            "Hòa tan giúp truyền thống dân tộc mạnh hơn",
+            "Hai khái niệm hoàn toàn giống nhau"
+          ],
+          answer: 0,
+          solution: "Hội nhập cần 'hòa nhập không hòa tan', vừa học cái hay thế giới vừa giữ bản sắc dân tộc."
+        },
+        {
+          id: "ghsg-2", type: "mcq", topicKey: "moi-truong", points: 1.5,
+          question: "Một xưởng nhuộm lén xả nước thải độc hại chưa xử lý ra sông làm cá chết hàng loạt. Theo Luật Bảo vệ môi trường, chủ xưởng phải chịu trách nhiệm gì?",
+          options: [
+            "Bị xử phạt theo pháp luật, buộc khắc phục hậu quả và bồi thường thiệt hại môi trường",
+            "Chỉ cần xin lỗi miệng là xong",
+            "Được thưởng vì tiết kiệm chi phí xử lý",
+            "Không chịu trách nhiệm vì sông là của chung"
+          ],
+          answer: 0,
+          solution: "Nguyên tắc 'người gây ô nhiễm phải trả tiền': phải chịu xử lý hành chính/hình sự và bồi thường thiệt hại."
+        },
+        {
+          id: "ghsg-3", type: "mcq", topicKey: "phap-luat", points: 1.5,
+          question: "Em 14 tuổi muốn làm thêm dịp hè để phụ giúp gia đình. Lựa chọn nào sau đây ĐÚNG quy định pháp luật?",
+          options: [
+            "Làm việc nhẹ phù hợp lứa tuổi (ví dụ phụ bán hàng ban ngày an toàn) khi có sự đồng ý của cha mẹ và không ảnh hưởng việc học",
+            "Nghỉ học đi làm phụ hồ nặng nhọc ngoài công trình",
+            "Làm ca đêm từ 22 giờ đến 4 giờ sáng",
+            "Vận chuyển hóa chất độc hại"
+          ],
+          answer: 0,
+          solution: "Người từ đủ 13 đến dưới 15 tuổi chỉ được làm các công việc nhẹ trong danh mục pháp luật cho phép và có sự đồng ý của người đại diện."
+        },
+        {
+          id: "ghsg-4", type: "fill", topicKey: "ky-nang-song", points: 1.5,
+          question: "Khi bị hoặc phát hiện hành vi xâm hại, bạo lực trẻ em cần báo ngay Tổng đài Quốc gia Bảo vệ Trẻ em qua số ________.",
+          accepts: ["111"],
+          solution: "Tổng đài 111 hoạt động miễn phí 24/7."
+        },
+        {
+          id: "ghsg-5", type: "mcq", topicKey: "ky-nang-song", points: 1.5,
+          question: "Bạn Lan có 500.000đ tiền mừng tuổi. Cách lập kế hoạch chi tiêu nào thông minh nhất theo kiến thức GDCD 8?",
+          options: [
+            "Trích 200.000đ gửi tiết kiệm dự phòng, 200.000đ mua sách vở cần thiết, 100.000đ cho nhu cầu giải trí hợp lí",
+            "Mua hết đồ ăn vặt và nạp game trong 1 ngày",
+            "Vay thêm 300.000đ để mua đồ xa xỉ",
+            "Không ghi chép để mất kiểm soát số dư"
+          ],
+          answer: 0,
+          solution: "Phân bổ hợp lí giữa tiết kiệm, nhu cầu thiết yếu và giải trí lành mạnh."
+        },
+        {
+          id: "ghsg-6", type: "essay", topicKey: "dao-duc", points: 2.5,
+          question: "Tình huống: Bạn thân rủ em lập nick ảo bình luận chê bai ngoại hình một bạn mới chuyển trường từ vùng cao. Em sẽ trả lời bạn như thế nào và rút ra thông điệp gì?",
+          rubric: [
+            "Từ chối dứt khoát việc lập nick ảo chế giễu, phân tích cho bạn hiểu đó là kỳ thị và bạo lực mạng gây tổn thương (1.25 điểm).",
+            "Khẳng định thái độ tôn trọng đa dạng văn hóa – vùng miền, cởi mở chào đón bạn mới và bảo vệ lẽ phải (1.25 điểm)."
+          ],
+          solution: "Không tham gia miệt thị vùng miền hay bắt nạt trực tuyến; khuyên bạn thân tôn trọng sự khác biệt và chủ động làm quen hỗ trợ bạn mới hòa nhập lớp học."
         }
       ]
     }
+  ]
+};
+
+window.GDCD8_DATA.advanced = {
+  exercises: [
+    { id: "gadv-1", topicKey: "dao-duc", level: "Vận dụng cao", type: "Trắc nghiệm", question: "Trong lớp có hai nhóm học sinh hay chia rẽ giữa học sinh nội thành và bạn ở vùng quê mới chuyển đến. Cách làm nào thể hiện đúng chuẩn mực tôn trọng đa dạng và bảo vệ lẽ phải?", options: ["Tổ chức sinh hoạt chung tìm hiểu nét đẹp văn hóa các vùng miền, thẳng thắn phê bình hành vi chia rẽ", "Đứng về phe bạn quen cũ để trêu bạn mới", "Giả vờ không biết", "Chia hẳn lớp thành hai nửa"], answer: 0, hints: ["Xây dựng môi trường hòa đồng và tôn trọng khác biệt."], solution: "Gắn kết tập thể qua giao lưu văn hóa và phản đối kỳ thị vùng miền." },
+    { id: "gadv-2", topicKey: "moi-truong", level: "Vận dụng cao", type: "Trắc nghiệm", question: "Khái niệm 'Phát triển bền vững' nhấn mạnh sự hài hòa giữa ba trụ cột nào?", options: ["Phát triển kinh tế, tiến bộ xã hội và bảo vệ môi trường cho hôm nay lẫn thế hệ tương lai", "Chỉ tăng trưởng kinh tế bằng mọi giá", "Ngừng toàn bộ sản xuất công nghiệp", "Khai thác cạn kiệt tài nguyên trong 10 năm"], answer: 0, hints: ["Đáp ứng nhu cầu hiện tại mà không làm tổn hại tương lai."], solution: "Phát triển hài hòa kinh tế – xã hội – bảo vệ môi trường là cốt lõi phát triển bền vững." },
+    { id: "gadv-3", topicKey: "phap-luat", level: "Vận dụng cao", type: "Trắc nghiệm", question: "Trong gia đình, quan điểm 'Việc chăm sóc ông bà và làm việc nhà là trách nhiệm riêng của phụ nữ, con trai chỉ lo chơi' có phù hợp luật pháp và đạo đức không?", options: ["Không, vì vợ chồng và các con đều bình đẳng về quyền và nghĩa vụ yêu thương, chia sẻ việc nhà", "Đúng hoàn toàn", "Chỉ đúng ở nông thôn", "Pháp luật quy định như vậy"], answer: 0, hints: ["Bình đẳng giới và nghĩa vụ chung của các thành viên gia đình."], solution: "Mọi thành viên trong gia đình đều có trách nhiệm bình đẳng trong chia sẻ công việc và hiếu thảo." },
+    { id: "gadv-4", topicKey: "ky-nang-song", level: "Vận dụng cao", type: "Điền vào chỗ trống", question: "Công cụ đặt mục tiêu hiệu quả gồm 5 yếu tố Cụ thể – Đo lường được – Khả thi – Thực tế – Có thời hạn viết tắt là nguyên tắc ________.", accepts: ["smart"], hints: ["Từ tiếng Anh nghĩa là 'thông minh' (S-M-A-R-T)."], solution: "Nguyên tắc SMART." },
+    { id: "gadv-5", topicKey: "ky-nang-song", level: "Vận dụng cao", type: "Trắc nghiệm", question: "Thấy nhà hàng xóm bốc khói đen nghi cháy từ bếp ga khi chủ nhà đi vắng, hành động nào ĐÚNG trình tự an toàn?", options: ["Hô hoán hàng xóm giúp đỡ, ngắt cầu dao ngoài nếu an toàn và gọi ngay 114", "Chạy vào tự mở tung cửa tìm đồ đạc quý", "Đứng quay clip đăng mạng xã hội", "Tạt thẳng nước vào ổ điện đang cháy"], answer: 0, hints: ["Ưu tiên báo động, gọi cứu hỏa 114 và không dùng nước dập cháy điện."], solution: "Báo động, ngắt điện an toàn và gọi 114 kịp thời." },
+    { id: "gadv-6", topicKey: "moi-truong", level: "Vận dụng cao", type: "Tự luận", isOpenEnded: true, question: "Đề xuất một kế hoạch hành động nhỏ mang tên 'Lớp học không rác nhựa dùng một lần' gồm 3 việc cụ thể học sinh lớp 8 thực hiện được ngay.", hints: ["Gợi ý: mang bình nước cá nhân, dùng hộp cơm thay hộp xốp, đổi giấy vụn/chai nhựa thành cây xanh."], solution: "Bài mẫu: (1) 100% học sinh dùng bình nước cá nhân thay chai nhựa mua ngoài; (2) Hạn chế hộp xốp/túi nilon mang đồ ăn sáng vào trường; (3) Đặt 2 thùng phân loại 'Giấy sạch' và 'Vỏ lon/nhựa tái chế' cuối lớp để gây quỹ kế hoạch nhỏ trồng cây." }
   ]
 };

@@ -160,7 +160,7 @@
     mainEl().innerHTML = `
       <div class="card" style="margin-bottom:0.85rem;">
         <div class="flex-between" style="flex-wrap:wrap;gap:0.5rem;">
-          <h3 style="margin:0;">✍️ Ngân hàng 60 bài tập Công nghệ 8 (${list.length} bài)</h3>
+          <h3 style="margin:0;">✍️ Ngân hàng ${cc.exercises.length} bài tập Công nghệ 8 (đang lọc: ${list.length} bài)</h3>
           <div style="display:flex;gap:0.4rem;">
             <select id="cex-tp"><option value="all">Tất cả chương</option>${Object.entries(CN_TOPICS).map(([k, v]) => `<option value="${k}" ${cexTopic === k ? "selected" : ""}>${v}</option>`).join("")}</select>
             <select id="cex-lv"><option value="all">Tất cả mức độ</option>${["Nhận biết", "Thông hiểu", "Vận dụng", "Vận dụng cao"].map((l) => `<option value="${l}" ${cexLevel === l ? "selected" : ""}>${l}</option>`).join("")}</select>
@@ -171,7 +171,11 @@
         <div class="card">
           <div class="flex-between"><span class="badge badge-cn">${CN_TOPICS[ex.topicKey]} • ${ex.level}</span><span class="text-muted">${cexIdx + 1}/${list.length}</span></div>
           <p style="font-weight:600;margin:0.75rem 0;">${ex.question}</p>
-          ${ex.options ? `<div class="grid grid-2">${ex.options.map((o, i) => `<button class="btn btn-outline cex-o" data-i="${i}" style="text-align:left;justify-content:flex-start;">${o}</button>`).join("")}</div>` : `<div style="display:flex;gap:0.4rem;"><input id="cex-in" type="text" placeholder="Nhập đáp án..." style="flex:1;" /><button class="btn btn-cn" id="cex-chk">Kiểm tra</button></div>`}
+          ${ex.options
+            ? `<div class="grid grid-2">${ex.options.map((o, i) => `<button class="btn btn-outline cex-o" data-i="${i}" style="text-align:left;justify-content:flex-start;">${o}</button>`).join("")}</div>`
+            : (ex.isOpenEnded || ex.typeWriteCheck)
+              ? `<div style="display:grid;gap:0.5rem;"><textarea id="cex-in" rows="3" placeholder="Viết bài làm (tự chấm theo bài mẫu)..." style="width:100%;"></textarea><div><button class="btn btn-outline" id="cex-model">📘 Xem bài mẫu</button></div></div>`
+              : `<div style="display:flex;gap:0.4rem;"><input id="cex-in" type="text" placeholder="Nhập đáp án..." style="flex:1;" /><button class="btn btn-cn" id="cex-chk">Kiểm tra</button></div>`}
           <div id="cex-fb" style="margin-top:0.75rem;"></div>
           <div class="flex-between" style="margin-top:0.75rem;">
             <div><button class="btn btn-sm btn-outline" id="cex-h">💡 Gợi ý</button> <button class="btn btn-sm btn-outline" id="cex-s">📖 Lời giải</button></div>
@@ -192,6 +196,11 @@
     mainEl().querySelectorAll(".cex-o").forEach((b) => b.addEventListener("click", () => rec(Number(b.dataset.i) === ex.answer)));
     const chk = mainEl().querySelector("#cex-chk");
     if (chk) chk.addEventListener("click", () => rec((ex.accepts || []).some((a) => a.toLowerCase() === mainEl().querySelector("#cex-in").value.trim().toLowerCase())));
+    const mod = mainEl().querySelector("#cex-model");
+    if (mod) mod.addEventListener("click", () => {
+      mainEl().querySelector("#cex-fb").innerHTML = `<div class="callout ok">${ex.solution}</div>`;
+      window.Math8Utils.renderMath(mainEl().querySelector("#cex-fb"));
+    });
     mainEl().querySelector("#cex-h").addEventListener("click", () => { mainEl().querySelector("#cex-ex").innerHTML = `<div class="callout info"><ol style="margin:0 0 0 1.1rem;">${ex.hints.map((h) => `<li>${h}</li>`).join("")}</ol></div>`; });
     mainEl().querySelector("#cex-s").addEventListener("click", () => { mainEl().querySelector("#cex-ex").innerHTML = `<div class="callout ok">${ex.solution}</div>`; window.Math8Utils.renderMath(mainEl().querySelector("#cex-ex")); });
     mainEl().querySelector("#cex-p").addEventListener("click", () => { cexIdx = (cexIdx - 1 + list.length) % list.length; renderExercises(); window.Math8Utils.renderMath(mainEl()); });
@@ -284,12 +293,29 @@
 
   function renderProgress() {
     const stats = window.Math8State.getCnStats();
+    const cc = window.Math8State.getCnContent();
+    const hist = window.Math8State.get().cnExerciseHistory || {};
+    const byTopic = {};
+    cc.exercises.forEach((e) => {
+      if (!byTopic[e.topicKey]) byTopic[e.topicKey] = { total: 0, ok: 0 };
+      byTopic[e.topicKey].total += 1;
+      if (hist[e.id] && hist[e.id].lastCorrect) byTopic[e.topicKey].ok += 1;
+    });
     mainEl().innerHTML = `
       <div class="grid grid-4">
         <div class="card stat-card"><span class="stat-label">Bài hoàn thành</span><strong class="stat-value">${stats.doneLessons}/${stats.totalLessons}</strong></div>
         <div class="card stat-card"><span class="stat-label">Bài tập đúng</span><strong class="stat-value">${stats.correctEx}/${stats.totalEx}</strong></div>
         <div class="card stat-card"><span class="stat-label">Điểm TB</span><strong class="stat-value">${stats.avgScore || "—"}</strong></div>
         <div class="card stat-card"><span class="stat-label">Chuỗi ngày</span><strong class="stat-value">🔥 ${stats.streak}</strong></div>
+      </div>
+      <div class="card" style="margin-top:1rem;">
+        <h3 style="margin-top:0;">📊 Tiến độ theo chủ đề Công nghệ 8</h3>
+        <div style="display:grid;gap:0.65rem;">
+          ${Object.entries(byTopic).map(([k, v]) => {
+            const pct = v.total ? Math.round((v.ok / v.total) * 100) : 0;
+            return `<div><div class="flex-between"><strong>${CN_TOPICS[k] || k}</strong><span>${v.ok}/${v.total} (${pct}%)</span></div><div class="progress-track" style="margin-top:0.25rem;"><div class="progress-fill cn" style="width:${pct}%"></div></div></div>`;
+          }).join("")}
+        </div>
       </div>
     `;
   }

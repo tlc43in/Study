@@ -251,6 +251,70 @@ window.SINH8_DATA.exams = {
           solution: "Bảo vệ rừng, khu bảo tồn và nghiêm cấm săn bắt trái phép giúp duy trì đa dạng sinh học."
         }
       ]
+    },
+    {
+      id: "sinh-hsg",
+      title: "Đề Bồi dưỡng HSG & Vận dụng cao – Sinh Học 8",
+      mode: "hsg",
+      durationMin: 45,
+      level: "Vận dụng cao (HSG)",
+      description: "Phân tích sinh lý người, cơ chế miễn dịch, hô hấp – tuần hoàn, tiêu hóa và sinh thái học nâng cao.",
+      questions: [
+        {
+          id: "shsg-1", type: "mcq", topicKey: "tuan-hoan-ho-hap", points: 1.5,
+          question: "Trong chu kì tim kéo dài $0{,}8\\text{ s}$ ở người trưởng thành, thời gian tâm nhĩ co, tâm thất co và giãn chung lần lượt là:",
+          options: ["$0{,}1\\text{ s} - 0{,}3\\text{ s} - 0{,}4\\text{ s}$", "$0{,}4\\text{ s} - 0{,}3\\text{ s} - 0{,}1\\text{ s}$", "$0{,}2\\text{ s} - 0{,}2\\text{ s} - 0{,}4\\text{ s}$", "$0{,}3\\text{ s} - 0{,}3\\text{ s} - 0{,}2\\text{ s}$"],
+          answer: 0,
+          solution: "Chu kì tim $0{,}8\\text{ s}$ gồm: co tâm nhĩ $0{,}1\\text{ s}$, co tâm thất $0{,}3\\text{ s}$, pha giãn chung $0{,}4\\text{ s}$ (giúp cơ tim nghỉ phục hồi)."
+        },
+        {
+          id: "shsg-2", type: "mcq", topicKey: "tieu-hoa-trao-doi-chat", points: 1.5,
+          question: "Vì sao nhai kĩ cơm hoặc bánh mì lại thấy vị ngọt ở trong khoang miệng?",
+          options: ["Enzyme Amylase trong nước bọt biến đổi một phần tinh bột thành đường đôi Mantozơ", "Cơm có sẵn vị mặn", "Dạ dày bơm đường lên miệng", "Lưỡi tiết ra đường saccarozơ"],
+          answer: 0,
+          solution: "Enzyme amylase trong nước bọt phân giải tinh bột thành đường mantozơ có vị ngọt."
+        },
+        {
+          id: "shsg-3", type: "mcq", topicKey: "bai-tiet-da", points: 1.5,
+          question: "Đơn vị chức năng lọc máu tạo nước tiểu của thận được gọi là:",
+          options: ["Nephron (Đơn vị thận)", "Phế nang", "Lông ruột", "Synapse"],
+          answer: 0,
+          solution: "Mỗi quả thận gồm khoảng 1 triệu nephron làm nhiệm vụ lọc máu và tái hấp thụ."
+        },
+        {
+          id: "shsg-4", type: "mcq", topicKey: "than-kinh-noi-tiet-sinh-san", points: 1.5,
+          question: "Tuyến nội tiết nào tiết hormone Insulin giúp hạ và ổn định đường huyết khi đường máu tăng cao sau bữa ăn?",
+          options: ["Tuyến tụy (Đảo tụy)", "Tuyến giáp", "Tuyến yên", "Tuyến trên thận"],
+          answer: 0,
+          solution: "Đảo tụy tiết Insulin điều hòa làm giảm glucose máu và Glucagon làm tăng glucose máu."
+        },
+        {
+          id: "shsg-5", type: "fill", topicKey: "sinh-thai", points: 1.5,
+          question: "Trong chuỗi thức ăn: Lúa → Chuột đồng → Rắn → Diều hâu, sinh vật tiêu thụ bậc 2 là con ________.",
+          accepts: ["rắn"],
+          solution: "Lúa (SX) → Chuột (TT bậc 1) → Rắn (TT bậc 2) → Diều hâu (TT bậc 3)."
+        },
+        {
+          id: "shsg-6", type: "essay", topicKey: "tuan-hoan-ho-hap", points: 2.5,
+          question: "Giải thích nguyên lí tiêm phòng Vắc-xin giúp phòng bệnh truyền nhiễm (ví dụ sởi, cúm) và vì sao không nên lạm dụng thuốc kháng sinh tùy tiện.",
+          rubric: [
+            "Vắc-xin đưa kháng nguyên đã làm suy yếu/bất hoạt vào cơ thể kích thích bạch cầu tạo kháng thể và tế bào nhớ miễn dịch (1.5 điểm).",
+            "Kháng sinh chỉ diệt vi khuẩn, không diệt virus; lạm dụng gây kháng thuốc kháng sinh nguy hiểm (1 điểm)."
+          ],
+          solution: "Tiêm vắc-xin tạo miễn dịch chủ động giúp cơ thể phản ứng nhanh nếu mầm bệnh thật xâm nhập; không lạm dụng kháng sinh để tránh vi khuẩn kháng thuốc."
+        }
+      ]
     }
+  ]
+};
+
+window.SINH8_DATA.advanced = {
+  exercises: [
+    { id: "sadv-1", topicKey: "khai-quat-van-dong", level: "Vận dụng cao", type: "Trắc nghiệm", question: "Trong xương dài của trẻ em, bộ phận nào đảm nhiệm vai trò giúp xương dài ra nhanh chóng trong giai đoạn dậy thì?", options: ["Sụn tăng trưởng (đầu xương)", "Tủy vàng ở khoang xương", "Mạch máu ngoài màng xương", "Sợi collagen giòn"], answer: 0, hints: ["Nằm giữa đầu xương và thân xương."], solution: "Tế bào sụn tăng trưởng phân chia và hóa xương giúp xương dài ra." },
+    { id: "sadv-2", topicKey: "tuan-hoan-ho-hap", level: "Vận dụng cao", type: "Trắc nghiệm", question: "Người nhóm máu nào được gọi là nhóm máu 'chuyên nhận' trong trường hợp truyền khối lượng ít phù hợp nguyên tắc truyền máu (nếu đảm bảo không gây ngưng kết hồng cầu người nhận)?", options: ["Nhóm AB", "Nhóm O", "Nhóm A", "Nhóm B"], answer: 0, hints: ["Huyết tương nhóm AB không có kháng thể anti-A và anti-B."], solution: "Người nhóm máu AB không có kháng thể α, β trong huyết tương nên có thể nhận lượng ít máu phù hợp từ A, B, AB, O." },
+    { id: "sadv-3", topicKey: "tieu-hoa-trao-doi-chat", level: "Vận dụng cao", type: "Trắc nghiệm", question: "Cấu tạo nào giúp ruột non trở thành cơ quan hấp thụ chất dinh dưỡng hiệu quả nhất trong ống tiêu hóa?", options: ["Rất dài, niêm mạc có nếp gấp với hàng triệu lông ruột và vi nhung mao làm tăng diện tích tiếp xúc", "Ruột non chỉ dài 10 cm", "Ruột non có thành bằng sụn dày không thấm nước", "Ruột non không có mạch máu"], answer: 0, hints: ["Diện tích bề mặt hấp thụ bên trong ruột non có thể lên tới hàng trăm mét vuông nhờ lông ruột."], solution: "Hệ thống nếp gấp, lông ruột và mạng mao mạch dày đặc tối đa hóa khả năng hấp thụ." },
+    { id: "sadv-4", topicKey: "bai-tiet-da", level: "Vận dụng cao", type: "Trắc nghiệm", question: "Khi trời lạnh rét, da người thường tái đi và nổi 'da gà', cơ chế này nhằm mục đích sinh lý gì?", options: ["Co mạch máu dưới da và co cơ chân lông để giảm tỏa nhiệt, giữ ấm cơ thể", "Tăng tiết mồ hôi làm mát nhanh", "Giãn mạch máu tối đa", "Thải muối khoáng qua da"], answer: 0, hints: ["Ngược với lúc trời nóng (mạch máu giãn và tiết mồ hôi)."], solution: "Co mạch giảm lưu lượng máu qua da giúp hạn chế mất nhiệt ra môi trường lạnh." },
+    { id: "sadv-5", topicKey: "than-kinh-noi-tiet-sinh-san", level: "Vận dụng cao", type: "Điền vào chỗ trống", question: "Cơ quan trực tiếp kiểm soát thăng bằng tư thế và điều phối các cử động phức tạp của cơ thể là ________.", accepts: ["tiểu não"], hints: ["Nằm ở phía sau đại não."], solution: "Tiểu não." },
+    { id: "sadv-6", topicKey: "sinh-thai", level: "Vận dụng cao", type: "Tự luận", isOpenEnded: true, question: "Nếu toàn bộ rắn trong hệ sinh thái đồng ruộng bị săn bắt hết, số lượng chuột đồng và sản lượng lúa sẽ biến động thế nào?", hints: ["Xét chuỗi thức ăn: Lúa → Chuột → Rắn."], solution: "Bài mẫu: Khi không còn thiên địch là rắn, chuột đồng sẽ sinh sản tăng vọt về số lượng, dẫn đến tàn phá nặng nề khiến sản lượng lúa bị sụt giảm nghiêm trọng, gây mất cân bằng sinh thái." }
   ]
 };

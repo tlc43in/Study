@@ -3,96 +3,91 @@ window.HOA8_DATA = window.HOA8_DATA || {};
 window.HOA8_DATA.curriculum = [
   {
     id: "h-ch1",
-    week: "Tuần 1 – 6",
-    title: "Chương 1: Biến đổi vật lí – hóa học & Tốc độ phản ứng (KHTN 8)",
-    topicKey: "nguyen-tu-cthh",
-    description: "Phân biệt biến đổi vật lí và biến đổi hóa học, nhận biết phản ứng hóa học, tốc độ phản ứng và chất xúc tác.",
+    week: "Tuần 1 – 7",
+    title: "Chương 1: Nguyên tử, Phân tử khối, Hóa trị & Công thức hóa học (KHTN 8)",
+    topicKey: "nguyen-tu",
+    description: "Cấu tạo nguyên tử (p, n, e), đơn chất – hợp chất, nguyên tử khối/phân tử khối (amu), hóa trị và lập công thức hóa học.",
     lessons: [
       {
         id: "h-ch1-b1",
-        title: "Bài 1: Biến đổi vật lí và Biến đổi hóa học",
+        title: "Bài 1: Nguyên tử, Đơn chất – Hợp chất & Phân tử khối (amu)",
         objectives: [
-          "Phân biệt được biến đổi vật lí (không tạo chất mới) và biến đổi hóa học (có tạo chất mới).",
-          "Nhận biết dấu hiệu có phản ứng hóa học xảy ra qua màu sắc, chất khí, kết tủa, tỏa nhiệt/phát sáng."
+          "Mô tả được cấu tạo nguyên tử gồm hạt nhân (proton +, neutron không mang điện) và lớp vỏ (electron -); nắm quy tắc trung hòa điện (số p = số e).",
+          "Phân biệt được đơn chất và hợp chất; tính thành thạo phân tử khối (đơn vị amu)."
         ],
         coreKnowledge: [
-          "<strong>Biến đổi vật lí:</strong> Chất chỉ thay đổi trạng thái (rắn, lỏng, khí), hình dạng, kích thước nhưng giữ nguyên bản chất ban đầu (VD: nước đá tan chảy, uốn dây đồng).",
-          "<strong>Biến đổi hóa học:</strong> Có sự tạo thành <strong>chất mới</strong> có tính chất khác chất ban đầu (VD: sắt bị gỉ, đốt cháy than thành khí $CO_2$).",
-          "<strong>Dấu hiệu nhận biết phản ứng hóa học:</strong> Thay đổi màu sắc, xuất hiện chất khí (sủi bọt), xuất hiện chất kết tủa không tan, tỏa nhiệt hoặc phát sáng."
+          "<strong>Cấu tạo nguyên tử:</strong> Hạt nhân ở tâm gồm hạt <strong>proton</strong> (mang điện $+$) và <strong>neutron</strong> (không mang điện); lớp vỏ gồm các <strong>electron</strong> (mang điện $-$) chuyển động xung quanh. Nguyên tử trung hòa về điện nên <strong>số $p =$ số $e$</strong>.",
+          "<strong>Đơn chất và Hợp chất:</strong> Đơn chất tạo nên từ <strong>1 nguyên tố hóa học</strong> (vd: $\\text{Fe}, \\text{O}_2, \\text{N}_2$); Hợp chất tạo nên từ <strong>2 nguyên tố hóa học trở lên</strong> (vd: $\\text{H}_2\\text{O}, \\text{CO}_2, \\text{H}_2\\text{SO}_4$).",
+          "<strong>Phân tử khối (PTK):</strong> Bằng tổng nguyên tử khối (NTK) các nguyên tử có trong phân tử, tính theo đơn vị $\\text{amu}$ (vd: $\\text{C}=12, \\text{H}=1, \\text{O}=16 \\Rightarrow \\text{PTK}(\\text{CO}_2) = 12 + 2 \\cdot 16 = 44\\text{ amu}$)."
         ],
         formulas: [
-          { name: "Sơ đồ chữ phản ứng", expr: "$$\\text{Chất tham gia (Chất đầu)} \\longrightarrow \\text{Sản phẩm (Chất mới)}$$", cond: "Điều kiện: $t^\\circ$, xúc tác (nếu có)" },
-          { name: "Ví dụ phản ứng", expr: "$$\\text{Magnesium} + \\text{Oxygen} \\xrightarrow{t^\\circ} \\text{Magnesium oxide}$$", cond: "Tạo chất mới MgO" }
+          { name: "Trung hòa điện trong nguyên tử", expr: "$$\\text{Số } p = \\text{Số } e$$", cond: "Mọi nguyên tử trung hòa điện" },
+          { name: "Phân tử khối hợp chất $A_xB_y$", expr: "$$\\text{PTK}(A_xB_y) = x \\cdot \\text{NTK}(A) + y \\cdot \\text{NTK}(B)\\;(\\text{amu})$$", cond: "Đơn vị amu (đvC)" }
         ],
-        svgDiagram: `<svg viewBox="0 0 380 90" width="360" height="86" xmlns="http://www.w3.org/2000/svg">
-          <rect x="18" y="18" width="160" height="54" rx="8" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
-          <text x="98" y="40" text-anchor="middle" font-size="11" font-weight="bold" fill="#0369a1">Biến đổi VẬT LÍ</text>
-          <text x="98" y="58" text-anchor="middle" font-size="9.5" fill="#0c4a6e">Không tạo chất mới (tan chảy)</text>
-          <rect x="200" y="18" width="162" height="54" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
-          <text x="281" y="40" text-anchor="middle" font-size="11" font-weight="bold" fill="#92400e">Biến đổi HÓA HỌC</text>
-          <text x="281" y="58" text-anchor="middle" font-size="9.5" fill="#b45309">Có tạo chất mới (cháy, gỉ sét)</text>
+        svgDiagram: `<svg viewBox="0 0 380 95" width="360" height="90" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="80" cy="48" r="34" fill="none" stroke="#0284c7" stroke-width="1.8" stroke-dasharray="4"/>
+          <circle cx="80" cy="48" r="14" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+          <text x="80" y="52" text-anchor="middle" font-size="10" font-weight="bold" fill="#92400e">p + n</text>
+          <circle cx="114" cy="48" r="4" fill="#0284c7"/>
+          <text x="128" y="52" font-size="10" font-weight="bold" fill="#0369a1">e(-)</text>
+          <rect x="175" y="18" width="190" height="58" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+          <text x="270" y="42" text-anchor="middle" font-size="11" font-weight="bold" fill="#166534">Số p = Số e (Trung hòa điện)</text>
+          <text x="270" y="61" text-anchor="middle" font-size="9.5" fill="#15803d">Đơn chất: 1 NTHH • Hợp chất: ≥ 2 NTHH</text>
         </svg>`,
         example: {
-          problem: "Trong các quá trình sau: (1) Hòa tan muối vào nước; (2) Đốt cháy khí methane ($CH_4$); (3) Cồn bay hơi. Đâu là biến đổi hóa học?",
+          problem: "Tính phân tử khối của Axit sunfuric ($\\text{H}_2\\text{SO}_4$), biết $\\text{H}=1, \\text{S}=32, \\text{O}=16$ và xác định $\\text{H}_2\\text{SO}_4$ là đơn chất hay hợp chất.",
           steps: [
-            "Bước 1: Quá trình (1) và (3) không tạo ra chất mới (muối vẫn là muối, cồn chỉ chuyển từ lỏng sang hơi) → Biến đổi vật lí.",
-            "Bước 2: Quá trình (2) đốt cháy $CH_4$ tạo ra chất mới là khí $CO_2$ và hơi nước → Biến đổi hóa học."
+            "Bước 1: Phân tử $\\text{H}_2\\text{SO}_4$ tạo từ 3 nguyên tố H, S, O → là HỢP CHẤT.",
+            "Bước 2: $\\text{PTK}(\\text{H}_2\\text{SO}_4) = 2 \\cdot 1 + 1 \\cdot 32 + 4 \\cdot 16 = 2 + 32 + 64 = 98\\text{ amu}$."
           ]
         },
-        realLife: "Nung vôi, lên men sữa chua, đốt gas nấu ăn là biến đổi hóa học; còn làm đá lạnh hay xay hạt tiêu là biến đổi vật lí.",
-        simpleExplain: "Cứ kiểm tra xem sau quá trình đó có xuất hiện CHẤT MỚI hay không: có chất mới là biến đổi hóa học, còn vẫn là chất cũ thì chỉ là biến đổi vật lí!",
-        advancedAnalysis: "Trong phản ứng hóa học, liên kết giữa các nguyên tử thay đổi, còn số lượng nguyên tử mỗi nguyên tố trước và sau phản ứng luôn giữ nguyên.",
+        realLife: "Nước cất ($\\text{H}_2\\text{O}$) là chất tinh khiết nhưng là hợp chất (gồm H và O); còn khí oxygen ($\\text{O}_2$) trong không khí là đơn chất phi kim.",
+        simpleExplain: "Hãy tưởng tượng nguyên tử như hệ Mặt Trời tí hon: hạt nhân (proton + neutron) nằm giữa giống Mặt Trời, còn electron quay xung quanh ở lớp vỏ — số hạt dương luôn bằng số hạt âm!",
+        advancedAnalysis: "Khối lượng nguyên tử tập trung hầu hết ở hạt nhân vì khối lượng electron rất nhỏ (chỉ bằng khoảng $\\frac{1}{1840}$ khối lượng proton).",
         quickCheck: {
-          question: "Quá trình nào sau đây là BIẾN ĐỔI HÓA HỌC?",
-          options: [
-            "Đinh sắt để lâu trong không khí ẩm bị gỉ nâu",
-            "Đun nước sôi bốc hơi",
-            "Bẻ cong thanh nhôm",
-            "Hòa tan đường vào nước"
-          ],
+          question: "Hạt nhân của hầu hết các nguyên tử được cấu tạo bởi những loại hạt nào?",
+          options: ["Proton và Neutron", "Proton và Electron", "Neutron và Electron", "Chỉ có Electron"],
           answerIndex: 0,
-          explain: "Đinh sắt bị gỉ tạo ra chất mới (oxit sắt) nên là biến đổi hóa học."
+          explain: "Hạt nhân gồm proton mang điện dương (+) và neutron không mang điện; electron quay ở lớp vỏ."
         }
       },
       {
         id: "h-ch1-b2",
-        title: "Bài 2: Tốc độ phản ứng & Chất xúc tác",
+        title: "Bài 2: Hóa trị & Lập Công thức hóa học (CTHH)",
         objectives: [
-          "Hiểu khái niệm tốc độ phản ứng (nhanh/chậm) và các yếu tố ảnh hưởng đến tốc độ phản ứng.",
-          "Nêu được vai trò của chất xúc tác trong đời sống và sản xuất."
+          "Phát biểu và vận dụng Quy tắc hóa trị ($x \\cdot a = y \\cdot b$) để tìm hóa trị nguyên tố và lập CTHH nhanh.",
+          "Đọc đúng ý nghĩa CTHH (kể cả công thức có nhóm nguyên tử như $\\text{Al}_2(\\text{SO}_4)_3$) và tính phần trăm khối lượng nguyên tố."
         ],
         coreKnowledge: [
-          "<strong>4 yếu tố làm tăng tốc độ phản ứng:</strong> Tăng <strong>nhiệt độ</strong>, tăng <strong>nồng độ</strong> chất tham gia, tăng <strong>diện tích bề mặt tiếp xúc</strong> (nghiền nhỏ chất rắn), và sử dụng <strong>chất xúc tác</strong>.",
-          "<strong>Chất xúc tác:</strong> Làm tăng tốc độ phản ứng nhưng <strong>không bị tiêu hao</strong> (còn nguyên vẹn) sau khi phản ứng kết thúc."
+          "<strong>Quy tắc hóa trị:</strong> Với hợp chất $A_x^a B_y^b$ (trong đó $a, b$ lần lượt là hóa trị của A, B), ta luôn có: <strong>$x \\cdot a = y \\cdot b$</strong>.",
+          "<strong>Lập CTHH nhanh:</strong> Rút gọn tỉ lệ $\\frac{x}{y} = \\frac{b}{a}$ về phân số tối giản $\\frac{b'}{a'}$ rồi chọn $x = b', y = a'$. Quy ước $\\text{H}$ hóa trị I, $\\text{O}$ hóa trị II.",
+          "<strong>Ý nghĩa CTHH:</strong> Cho biết các nguyên tố tạo nên chất, số nguyên tử mỗi nguyên tố trong 1 phân tử (vd: $\\text{Al}_2(\\text{SO}_4)_3$ có $2\\text{ Al}$, $3\\text{ S}$ và $3 \\cdot 4 = 12\\text{ O}$) và phân tử khối."
         ],
         formulas: [
-          { name: "Tăng tốc độ phản ứng", expr: "$$t^\\circ \\uparrow, \\; C\\% \\uparrow, \\; S_{\\text{tiếp xúc}} \\uparrow, \\; \\text{Xúc tác} \\Longrightarrow v_{\\text{pư}} \\uparrow$$", cond: "4 yếu tố chính" }
+          { name: "Quy tắc hóa trị", expr: "$$x \\cdot a = y \\cdot b \\Longleftrightarrow \\frac{x}{y} = \\frac{b}{a}$$", cond: "Tìm hóa trị hoặc chỉ số $x, y$" },
+          { name: "Phần trăm khối lượng trong $A_xB_y$", expr: "$$\\%m_A = \\frac{x \\cdot \\text{NTK}(A)}{\\text{PTK}(A_xB_y)} \\cdot 100\\%$$", cond: "Tính thành phần phần trăm nguyên tố" }
         ],
         svgDiagram: `<svg viewBox="0 0 380 86" width="360" height="82" xmlns="http://www.w3.org/2000/svg">
-          <rect x="20" y="18" width="340" height="52" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
-          <text x="190" y="39" text-anchor="middle" font-size="11" font-weight="bold" fill="#166534">4 Yếu tố tăng tốc độ phản ứng</text>
-          <text x="190" y="57" text-anchor="middle" font-size="10" fill="#15803d">Nhiệt độ ↑ • Nồng độ ↑ • Diện tích tiếp xúc ↑ • Chất xúc tác</text>
+          <rect x="20" y="18" width="340" height="52" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+          <text x="190" y="39" text-anchor="middle" font-size="11" font-weight="bold" fill="#1e3a8a">Quy tắc Hóa trị: x · a = y · b</text>
+          <text x="190" y="57" text-anchor="middle" font-size="10" fill="#1d4ed8">Ví dụ: Fe(III) và O(II) → tỉ lệ x:y = 2:3 → CTHH: Fe₂O₃</text>
         </svg>`,
         example: {
-          problem: "Tại sao khi nhóm bếp than hoặc bếp củi, người ta thường chẻ nhỏ củi và quạt thêm không khí?",
+          problem: "Lập công thức hóa học của hợp chất tạo bởi Nhôm (Al, hóa trị III) và nhóm Sunfat ($\\text{SO}_4$, hóa trị II).",
           steps: [
-            "Bước 1: Chẻ nhỏ củi làm tăng diện tích bề mặt tiếp xúc giữa củi và khí oxygen.",
-            "Bước 2: Quạt thêm không khí cung cấp thêm oxygen (tăng nồng độ chất phản ứng) giúp củi cháy nhanh và mạnh hơn."
+            "Bước 1: Đặt công thức dạng $\\text{Al}_x(\\text{SO}_4)_y$.",
+            "Bước 2: Theo quy tắc hóa trị: $x \\cdot \\text{III} = y \\cdot \\text{II} \\Rightarrow \\frac{x}{y} = \\frac{2}{3} \\Rightarrow x = 2, y = 3$.",
+            "Bước 3: CTHH đúng là $\\text{Al}_2(\\text{SO}_4)_3$ (khi nhóm có chỉ số ≥ 2 phải đặt trong ngoặc)."
           ]
         },
-        realLife: "Cho thức ăn vào tủ lạnh (giảm nhiệt độ) để làm chậm phản ứng ôi thiu; dùng men (enzyme xúc tác) để ủ sữa chua nhanh hơn.",
-        simpleExplain: "Muốn phản ứng chạy nhanh: đun nóng lên, pha đặc hơn, nghiền nhỏ ra hoặc thêm chất xúc tác!",
-        advancedAnalysis: "Trong cơ thể sống, các enzyme đóng vai trò chất xúc tác sinh học giúp hàng nghìn phản ứng hóa sinh diễn ra nhanh ở nhiệt độ cơ thể ($37^\\circ\\text{C}$).",
+        realLife: "Biết CTHH của phân bón như Ure $\\text{CO(NH}_2\\text{)}_2$ hay $\\text{NH}_4\\text{NO}_3$ giúp tính chính xác tỉ lệ nguyên tố dinh dưỡng Đạm (N) cung cấp cho cây.",
+        simpleExplain: "Muốn lập CTHH siêu nhanh: chỉ cần 'đá chéo' hóa trị của hai phần rồi rút gọn tối giản! Nếu cả hai hóa trị chia hết cho 2 (như Ca(II) và O(II)) thì rút gọn thành CaO nhé!",
+        advancedAnalysis: "Một nguyên tố có thể có nhiều hóa trị khác nhau tùy hợp chất (ví dụ Sắt có hóa trị II trong $\\text{FeO}, \\text{FeCl}_2$ và hóa trị III trong $\\text{Fe}_2\\text{O}_3, \\text{FeCl}_3$).",
         quickCheck: {
-          question: "Biện pháp nào sau đây KHÔNG làm tăng tốc độ của phản ứng hóa học?",
-          options: [
-            "Nghiền nhỏ chất rắn trước khi phản ứng",
-            "Đun nóng hỗn hợp phản ứng",
-            "Cho thêm chất xúc tác phù hợp",
-            "Làm lạnh hỗn hợp phản ứng xuống $0^\\circ\\text{C}$"
-          ],
-          answerIndex: 3,
-          explain: "Làm lạnh (giảm nhiệt độ) làm chậm tốc độ phản ứng chứ không làm tăng."
+          question: "Công thức hóa học đúng của hợp chất tạo bởi Lưu huỳnh (hóa trị VI) và Oxi (hóa trị II) là:",
+          options: ["$\\text{SO}_3$", "$\\text{SO}_2$", "$\\text{S}_2\\text{O}_6$", "$\\text{SO}$"],
+          answerIndex: 0,
+          explain: "$\\frac{x}{y} = \\frac{\\text{II}}{\\text{VI}} = \\frac{1}{3} \\Rightarrow \\text{CTHH là } \\text{SO}_3$."
         }
       }
     ]
@@ -173,6 +168,47 @@ window.HOA8_DATA.curriculum = [
           options: ["8.8 g", "2.4 g", "17.6 g", "5.6 g"],
           answerIndex: 0,
           explain: "Theo ĐLBTKL: $m_{\\text{FeS}} = m_{\\text{Fe}} + m_{\\text{S}} = 5.6 + 3.2 = 8.8\\text{ g}$."
+        }
+      },
+      {
+        id: "h-ch2-b3",
+        title: "Bài 4b: Tốc độ phản ứng & Chất xúc tác",
+        objectives: [
+          "Hiểu khái niệm tốc độ phản ứng (nhanh/chậm) và các yếu tố ảnh hưởng đến tốc độ phản ứng.",
+          "Nêu được vai trò của chất xúc tác trong đời sống và sản xuất."
+        ],
+        coreKnowledge: [
+          "<strong>4 yếu tố làm tăng tốc độ phản ứng:</strong> Tăng <strong>nhiệt độ</strong>, tăng <strong>nồng độ</strong> chất tham gia, tăng <strong>diện tích bề mặt tiếp xúc</strong> (nghiền nhỏ chất rắn), và sử dụng <strong>chất xúc tác</strong>.",
+          "<strong>Chất xúc tác:</strong> Làm tăng tốc độ phản ứng nhưng <strong>không bị tiêu hao</strong> (còn nguyên vẹn) sau khi phản ứng kết thúc."
+        ],
+        formulas: [
+          { name: "Tăng tốc độ phản ứng", expr: "$$t^\\circ \\uparrow, \\; C\\% \\uparrow, \\; S_{\\text{tiếp xúc}} \\uparrow, \\; \\text{Xúc tác} \\Longrightarrow v_{\\text{pư}} \\uparrow$$", cond: "4 yếu tố chính" }
+        ],
+        svgDiagram: `<svg viewBox="0 0 380 86" width="360" height="82" xmlns="http://www.w3.org/2000/svg">
+          <rect x="20" y="18" width="340" height="52" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+          <text x="190" y="39" text-anchor="middle" font-size="11" font-weight="bold" fill="#166534">4 Yếu tố tăng tốc độ phản ứng</text>
+          <text x="190" y="57" text-anchor="middle" font-size="10" fill="#15803d">Nhiệt độ ↑ • Nồng độ ↑ • Diện tích tiếp xúc ↑ • Chất xúc tác</text>
+        </svg>`,
+        example: {
+          problem: "Tại sao khi nhóm bếp than hoặc bếp củi, người ta thường chẻ nhỏ củi và quạt thêm không khí?",
+          steps: [
+            "Bước 1: Chẻ nhỏ củi làm tăng diện tích bề mặt tiếp xúc giữa củi và khí oxygen.",
+            "Bước 2: Quạt thêm không khí cung cấp thêm oxygen (tăng nồng độ chất phản ứng) giúp củi cháy nhanh và mạnh hơn."
+          ]
+        },
+        realLife: "Cho thức ăn vào tủ lạnh (giảm nhiệt độ) để làm chậm phản ứng ôi thiu; dùng men (enzyme xúc tác) để ủ sữa chua nhanh hơn.",
+        simpleExplain: "Muốn phản ứng chạy nhanh: đun nóng lên, pha đặc hơn, nghiền nhỏ ra hoặc thêm chất xúc tác!",
+        advancedAnalysis: "Trong cơ thể sống, các enzyme đóng vai trò chất xúc tác sinh học giúp hàng nghìn phản ứng hóa sinh diễn ra nhanh ở nhiệt độ cơ thể ($37^\\circ\\text{C}$).",
+        quickCheck: {
+          question: "Biện pháp nào sau đây KHÔNG làm tăng tốc độ của phản ứng hóa học?",
+          options: [
+            "Nghiền nhỏ chất rắn trước khi phản ứng",
+            "Đun nóng hỗn hợp phản ứng",
+            "Cho thêm chất xúc tác phù hợp",
+            "Làm lạnh hỗn hợp phản ứng xuống $0^\\circ\\text{C}$"
+          ],
+          answerIndex: 3,
+          explain: "Làm lạnh (giảm nhiệt độ) làm chậm tốc độ phản ứng chứ không làm tăng."
         }
       }
     ]

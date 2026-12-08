@@ -1,6 +1,7 @@
 (function () {
   const GDCD_TOPICS = {
     "dao-duc": "Đạo đức & Truyền thống",
+    "moi-truong": "Bảo vệ môi trường & Tài nguyên",
     "phap-luat": "Pháp luật & Quyền công dân",
     "ky-nang-song": "Kỹ năng sống & An toàn"
   };

@@ -72,7 +72,7 @@ window.GDCD8_DATA.curriculum = [
     id: "g-ch2",
     week: "Tuần 9 – 16",
     title: "Chương 2: Bảo vệ môi trường & Tài nguyên thiên nhiên (KNTT)",
-    topicKey: "phap-luat",
+    topicKey: "moi-truong",
     description: "Sự cần thiết phải bảo vệ môi trường, tài nguyên thiên nhiên và trách nhiệm của học sinh, công dân theo quy định pháp luật.",
     lessons: [
       {

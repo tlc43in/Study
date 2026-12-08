@@ -202,8 +202,86 @@ window.LY8_DATA.exams = {
           options: ["Bàn là điện và ấm siêu tốc", "Chuông điện kêu vang", "Nam châm điện nâng sắt", "Đèn LED báo hiệu không tỏa nhiệt đáng kể"],
           answer: 0,
           solution: "Bàn là điện và ấm siêu tốc biến đổi điện năng chủ yếu thành nhiệt năng nhờ tác dụng nhiệt của dòng điện."
+        },
+        {
+          id: "lf-9", type: "mcq", topicKey: "co-hoc", points: 1,
+          question: "Một vật có trọng lượng $P = 12\\text{ N}$ nhúng ngập trong nước chịu lực đẩy Ác-si-mét $F_A = 15\\text{ N}$. Khi buông tay, vật sẽ thế nào?",
+          options: ["Nổi lên mặt thoáng", "Chìm xuống đáy", "Lơ lửng tại chỗ", "Đứng yên giữa bể"],
+          answer: 0,
+          solution: "Vì $F_A > P$ ($15\\text{ N} > 12\\text{ N}$) nên vật nổi lên."
+        },
+        {
+          id: "lf-10", type: "fill", topicKey: "ap-suat", points: 1,
+          question: "Tác dụng lực $F = 200\\text{ N}$ vuông góc lên diện tích bị ép $S = 0.04\\text{ m}^2$. Áp suất gây ra bằng ____ Pa.",
+          accepts: ["5000", "5.000", "5000pa"],
+          solution: "$p = \\frac{F}{S} = \\frac{200}{0.04} = 5000\\text{ Pa}$."
+        }
+      ]
+    },
+    {
+      id: "ly-hsg",
+      title: "Đề Bồi dưỡng HSG & Vận dụng cao – Vật Lí 8",
+      mode: "hsg",
+      durationMin: 45,
+      level: "Vận dụng cao (HSG)",
+      description: "Bài toán tổng hợp chuyển động, áp suất – lực đẩy Ác-si-mét, đòn bẩy, nhiệt học và mạch điện.",
+      questions: [
+        {
+          id: "lhsg-1", type: "mcq", topicKey: "co-hoc", points: 1.5,
+          question: "Một ô tô đi nửa quãng đường đầu với tốc độ $v_1 = 40\\text{ km/h}$ và nửa quãng đường sau với $v_2 = 60\\text{ km/h}$. Tốc độ trung bình trên cả quãng đường là:",
+          options: ["$48\\text{ km/h}$", "$50\\text{ km/h}$", "$45\\text{ km/h}$", "$52\\text{ km/h}$"],
+          answer: 0,
+          solution: "$v_{\\text{tb}} = \\frac{2 v_1 v_2}{v_1 + v_2} = \\frac{2 \\cdot 40 \\cdot 60}{40 + 60} = 48\\text{ km/h}$."
+        },
+        {
+          id: "lhsg-2", type: "mcq", topicKey: "ap-suat", points: 1.5,
+          question: "Hai khối đặc A (khối lượng riêng $D_1$) và B (khối lượng riêng $D_2$) cùng thể tích được thả chìm hoàn toàn vào nước ($D_n$). Lực đẩy Ác-si-mét tác dụng lên hai khối như thế nào?",
+          options: ["Bằng nhau vì cùng thể tích chìm trong cùng một chất lỏng", "Khối nặng hơn chịu lực đẩy lớn hơn", "Khối nhẹ hơn chịu lực đẩy lớn hơn", "Không xác định được"],
+          answer: 0,
+          solution: "$F_A = d \\cdot V$: cùng chất lỏng và cùng thể tích chiếm chỗ nên $F_A$ bằng nhau."
+        },
+        {
+          id: "lhsg-3", type: "mcq", topicKey: "cong-co-nang", points: 1.5,
+          question: "Một đòn bẩy cân bằng nằm ngang có cánh tay đòn lực nâng $l_1 = 60\\text{ cm}$ và cánh tay đòn trọng vật $l_2 = 20\\text{ cm}$. Nếu muốn nâng vật nặng $600\\text{ N}$, lực tối thiểu cần đặt ở đầu còn lại là:",
+          options: ["$200\\text{ N}$", "$1800\\text{ N}$", "$300\\text{ N}$", "$100\\text{ N}$"],
+          answer: 0,
+          solution: "$F_1 \\cdot l_1 = F_2 \\cdot l_2 \\Rightarrow F_1 = 600 \\cdot \\frac{20}{60} = 200\\text{ N}$."
+        },
+        {
+          id: "lhsg-4", type: "fill", topicKey: "nhiet-hoc", points: 1.5,
+          question: "Thả miếng đồng nặng $0.5\\text{ kg}$ ($c_1 = 380\\text{ J/kg.K}$) ở $100^\\circ\\text{C}$ vào $0.5\\text{ kg}$ nước ($c_2 = 4200\\text{ J/kg.K}$) ở $20^\\circ\\text{C}$. Nhiệt độ cân bằng xấp xỉ ____ °C (làm tròn 1 chữ số thập phân, vd 26.6).",
+          accepts: ["26.6", "26,6"],
+          solution: "$0.5 \\cdot 380 \\cdot (100 - t) = 0.5 \\cdot 4200 \\cdot (t - 20) \\Rightarrow 38000 - 380t = 4200t - 84000 \\Rightarrow t = \\frac{122000}{4580} \\approx 26.6^\\circ\\text{C}$."
+        },
+        {
+          id: "lhsg-5", type: "mcq", topicKey: "dien-hoc", points: 1.5,
+          question: "Hai bóng đèn Đ1 và Đ2 mắc NỐI TIẾP với nhau vào nguồn điện. Nếu dây tóc bóng Đ1 bị đứt thì bóng Đ2 sẽ như thế nào?",
+          options: ["Tắt theo vì mạch hở, dòng điện không chạy qua được", "Sáng mạnh hơn gấp đôi", "Vẫn sáng bình thường", "Nhấp nháy liên tục"],
+          answer: 0,
+          solution: "Trong mạch nối tiếp, chỉ cần 1 thiết bị hở mạch thì dòng điện qua toàn mạch bị ngắt."
+        },
+        {
+          id: "lhsg-6", type: "essay", topicKey: "ap-suat", points: 2.5,
+          question: "Một chiếc hộp hình khối lập phương cạnh $a = 10\\text{ cm}$ làm bằng vật liệu nhẹ có khối lượng $600\\text{ g}$ được thả vào nước ($d_n = 10\\,000\\text{ N/m}^3$). Tính chiều cao phần hộp chìm trong nước khi cân bằng.",
+          rubric: [
+            "Đổi $600\\text{ g} = 0.6\\text{ kg} \\Rightarrow P = 6\\text{ N}$; diện tích đáy $S = 0.1^2 = 0.01\\text{ m}^2$ (1 điểm).",
+            "Khi nổi cân bằng: $F_A = P \\Rightarrow d_n \\cdot S \\cdot h_{\\text{chìm}} = 6$ (1 điểm).",
+            "Tính $h_{\\text{chìm}} = \\frac{6}{10000 \\cdot 0.01} = 0.06\\text{ m} = 6\\text{ cm}$ (0.5 điểm)."
+          ],
+          solution: "$P = 6\\text{ N} = F_A = d_n \\cdot S \\cdot h \\Rightarrow h = \\frac{6}{10000 \\cdot 0.01} = 0.06\\text{ m} = 6\\text{ cm}$."
         }
       ]
     }
+  ]
+};
+
+window.LY8_DATA.advanced = {
+  exercises: [
+    { id: "ladv-1", topicKey: "co-hoc", level: "Vận dụng cao", type: "Trắc nghiệm", question: "Một người đi nửa thời gian đầu với vận tốc $30\\text{ km/h}$ và nửa thời gian sau với $50\\text{ km/h}$. Vận tốc trung bình trên cả hành trình là:", options: ["$40\\text{ km/h}$", "$37.5\\text{ km/h}$", "$42\\text{ km/h}$", "$35\\text{ km/h}$"], answer: 0, hints: ["Khi hai khoảng thời gian bằng nhau: $v_{\\text{tb}} = \\frac{v_1 + v_2}{2}$."], solution: "$v_{\\text{tb}} = \\frac{30 + 50}{2} = 40\\text{ km/h}$." },
+    { id: "ladv-2", topicKey: "ap-suat", level: "Vận dụng cao", type: "Trắc nghiệm", question: "Một tàu ngầm đang lặn dưới biển ở độ sâu tăng từ $50\\text{ m}$ lên $150\\text{ m}$. Áp suất nước lên vỏ tàu và lực đẩy Ác-si-mét tác dụng lên tàu thay đổi như thế nào?", options: ["Áp suất tăng gấp 3 lần; lực đẩy Ác-si-mét hầu như không đổi", "Cả áp suất và lực đẩy Ác-si-mét đều tăng gấp 3", "Áp suất giảm đi 3 lần", "Lực đẩy Ác-si-mét bằng 0"], answer: 0, hints: ["$p = d \\cdot h$ phụ thuộc độ sâu $h$; còn $F_A = d \\cdot V_{\\text{tàu}}$ không phụ thuộc độ sâu khi đã ngập hoàn toàn."], solution: "Áp suất chất lỏng tăng tỉ lệ độ sâu, còn lực đẩy Ác-si-mét chỉ phụ thuộc thể tích tàu." },
+    { id: "ladv-3", topicKey: "cong-co-nang", level: "Vận dụng cao", type: "Tính toán vật lý", question: "Dùng mặt phẳng nghiêng dài $4\\text{ m}$ để kéo đều vật nặng $400\\text{ N}$ lên cao $1\\text{ m}$. Bỏ qua ma sát, lực kéo tối thiểu theo phương mặt phẳng nghiêng bằng ____ N.", accepts: ["100", "100n"], hints: ["Bảo toàn công: $F \\cdot l = P \\cdot h$."], solution: "$F = \\frac{400 \\cdot 1}{4} = 100\\text{ N}$." },
+    { id: "ladv-4", topicKey: "nhiet-hoc", level: "Vận dụng cao", type: "Trắc nghiệm", question: "Vì sao ấm đun nước bằng kim loại thường được làm sáng bóng ở mặt ngoài nhưng phích giữ nhiệt (bình thủy) lại tráng bạc mặt trong?", options: ["Bề mặt sáng bóng phản xạ tốt bức xạ nhiệt, hạn chế mất nhiệt qua bức xạ ra ngoài", "Để ấm và phích nhẹ hơn", "Để tăng dẫn nhiệt", "Để nước sôi ở $50^\\circ\\text{C}$"], answer: 0, hints: ["Bề mặt nhẵn sáng bóng hấp thụ và bức xạ nhiệt kém."], solution: "Bề mặt tráng bạc sáng bóng phản xạ lại các tia nhiệt vào trong, giảm thất thoát nhiệt lượng." },
+    { id: "ladv-5", topicKey: "dien-hoc", level: "Vận dụng cao", type: "Trắc nghiệm", question: "Khi cọ xát thanh nhựa sẫm màu vào vải khô, thanh nhựa hút được các vụn giấy nhẹ vì sao?", options: ["Thanh nhựa bị nhiễm điện khi cọ xát nên hút vật nhẹ", "Thanh nhựa trở thành nam châm từ tính", "Do lực đẩy Ác-si-mét", "Do nhiệt độ phòng tăng"], answer: 0, hints: ["Hiện tượng nhiễm điện do cọ xát."], solution: "Vật nhiễm điện có khả năng hút các vật nhỏ nhẹ." },
+    { id: "ladv-6", topicKey: "ap-suat", level: "Vận dụng cao", type: "Tự luận", isOpenEnded: true, question: "Giải thích vì sao khi đóng đinh vào tường gỗ, người ta làm mũi đinh thật nhọn, còn xe tăng nặng hàng chục tấn lại phải lắp bản xích rộng thay cho bánh lốp hẹp.", hints: ["Liên hệ công thức áp suất $p = \\frac{F}{S}$ theo hai mục đích ngược nhau: cần tăng áp suất vs cần giảm áp suất."], solution: "Bài mẫu: Theo công thức $p = F/S$, với cùng lực tác dụng $F$, diện tích tiếp xúc $S$ càng nhỏ thì áp suất $p$ càng lớn (làm mũi đinh nhọn để $S$ nhỏ, dễ tạo áp suất cực lớn xuyên qua gỗ); ngược lại xe tăng quá nặng cần bản xích có $S$ thật lớn để giảm áp suất xuống mặt đất, giúp xe không bị lún lầy." }
   ]
 };
