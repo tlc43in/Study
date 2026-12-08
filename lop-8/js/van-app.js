@@ -1,6 +1,8 @@
 (function () {
   const VAN_TOPICS = {
     "doc-hieu": "Đọc hiểu văn bản",
+    "tho-ca": "Thơ ca (Đường luật & Hiện đại)",
+    "nghi-luan-thong-tin": "Nghị luận & Văn bản thông tin",
     "tieng-viet": "Kiến thức Tiếng Việt",
     "viet": "Thực hành Viết",
     "noi-nghe": "Nói và Nghe",

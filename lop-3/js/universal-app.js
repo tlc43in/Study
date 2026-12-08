@@ -536,7 +536,11 @@
         <div class="card">
           <div class="flex-between"><span class="badge">${ex.level} • ${ex.type}</span><span class="text-muted">${exIdx + 1}/${list.length}</span></div>
           <p style="font-weight:600;margin:0.75rem 0;">${ex.question}</p>
-          ${ex.options ? `<div class="grid grid-2">${ex.options.map((o, i) => `<button class="btn btn-outline ex-opt" data-i="${i}" style="text-align:left;justify-content:flex-start;">${o}</button>`).join("")}</div>` : `<div style="display:flex;gap:0.4rem;"><input id="ex-inp" type="text" placeholder="Nhập đáp án..." aria-label="Đáp án" style="flex:1;" /><button class="btn btn-primary" id="ex-chk">Kiểm tra</button></div>`}
+          ${ex.options
+            ? `<div class="grid grid-2">${ex.options.map((o, i) => `<button class="btn btn-outline ex-opt" data-i="${i}" style="text-align:left;justify-content:flex-start;">${o}</button>`).join("")}</div>`
+            : ex.isOpenEnded
+              ? `<div style="display:grid;gap:0.5rem;"><textarea id="ex-inp" rows="3" placeholder="Viết bài làm (tự chấm theo bài mẫu)..." aria-label="Bài làm tự luận" style="width:100%;"></textarea><div><button class="btn btn-outline" id="ex-model">📘 Xem bài mẫu</button></div></div>`
+              : `<div style="display:flex;gap:0.4rem;"><input id="ex-inp" type="text" placeholder="Nhập đáp án..." aria-label="Đáp án" style="flex:1;" /><button class="btn btn-primary" id="ex-chk">Kiểm tra</button></div>`}
           <div id="ex-fb" style="margin-top:0.75rem;"></div>
           <div class="flex-between" style="margin-top:0.75rem;">
             <div style="display:flex;gap:0.4rem;">
@@ -568,6 +572,11 @@
     if (chk) chk.addEventListener("click", () => {
       const v = mainEl().querySelector("#ex-inp").value.trim().toLowerCase();
       record((ex.accepts || []).some((a) => normAns(a) === normAns(v)));
+    });
+    const exModel = mainEl().querySelector("#ex-model");
+    if (exModel) exModel.addEventListener("click", () => {
+      mainEl().querySelector("#ex-fb").innerHTML = `<div class="callout ok">${ex.solution}</div>`;
+      renderMath(mainEl());
     });
     mainEl().querySelector("#ex-hint").addEventListener("click", () => {
       mainEl().querySelector("#ex-extra").innerHTML = `<div class="callout info"><ol style="margin:0 0 0 1.1rem;">${(ex.hints || []).map((h) => `<li>${h}</li>`).join("")}</ol></div>`;
@@ -715,7 +724,11 @@
       <div class="card">
         <div class="flex-between"><span class="badge">${ex.level || "Vận dụng cao"} • ${ex.type}</span><span class="text-muted">${ex.topicKey || ""}</span></div>
         <p style="font-weight:600;margin:0.75rem 0;">${ex.question}</p>
-        ${ex.options ? `<div class="grid grid-2">${ex.options.map((o, i) => `<button class="btn btn-outline adv-opt" data-i="${i}" style="text-align:left;justify-content:flex-start;">${o}</button>`).join("")}</div>` : `<div style="display:flex;gap:0.4rem;"><input id="adv-inp" type="text" placeholder="Nhập đáp án..." aria-label="Đáp án" style="flex:1;" /><button class="btn btn-primary" id="adv-chk">Kiểm tra</button></div>`}
+        ${ex.options
+          ? `<div class="grid grid-2">${ex.options.map((o, i) => `<button class="btn btn-outline adv-opt" data-i="${i}" style="text-align:left;justify-content:flex-start;">${o}</button>`).join("")}</div>`
+          : ex.isOpenEnded
+            ? `<div style="display:grid;gap:0.5rem;"><textarea id="adv-inp" rows="3" placeholder="Viết bài làm (tự chấm theo bài mẫu)..." aria-label="Bài làm tự luận" style="width:100%;"></textarea><div><button class="btn btn-outline" id="adv-model">📘 Xem bài mẫu</button></div></div>`
+            : `<div style="display:flex;gap:0.4rem;"><input id="adv-inp" type="text" placeholder="Nhập đáp án..." aria-label="Đáp án" style="flex:1;" /><button class="btn btn-primary" id="adv-chk">Kiểm tra</button></div>`}
         <div id="adv-fb" style="margin-top:0.75rem;"></div>
         <div class="flex-between" style="margin-top:0.75rem;">
           <div style="display:flex;gap:0.4rem;">
@@ -743,6 +756,11 @@
     if (chk) chk.addEventListener("click", () => {
       const v = mainEl().querySelector("#adv-inp").value.trim().toLowerCase();
       record((ex.accepts || []).some((a) => normAns(a) === normAns(v)));
+    });
+    const advModel = mainEl().querySelector("#adv-model");
+    if (advModel) advModel.addEventListener("click", () => {
+      mainEl().querySelector("#adv-fb").innerHTML = `<div class="callout ok">${ex.solution}</div>`;
+      renderMath(mainEl());
     });
     mainEl().querySelector("#adv-hint").addEventListener("click", () => {
       mainEl().querySelector("#adv-extra").innerHTML = `<div class="callout info"><ol style="margin:0 0 0 1.1rem;">${(ex.hints || []).map((h) => `<li>${h}</li>`).join("")}</ol></div>`;

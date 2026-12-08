@@ -24,21 +24,21 @@
       icon: "⏳",
       summary: "Sắp xếp các sự kiện chính của truyện theo đúng trình tự thời gian để nắm vững cốt truyện.",
       steps: [
-        "Bước 1: Chọn truyện (*Lão Hạc* hoặc *Tức nước vỡ bờ*).",
+        "Bước 1: Chọn truyện (<em>Lá cờ thêu sáu chữ vàng</em> hoặc <em>Mắt sói</em>).",
         "Bước 2: Dùng nút ⬆️ / ⬇️ để sắp xếp các thẻ sự kiện từ mở đầu đến kết thúc.",
         "Bước 3: Nhấn 'Kiểm tra trình tự' để đối chiếu với cốt truyện gốc."
       ],
       safetyTip: "Kể lại cốt truyện cần trung thành với diễn biến gốc, không thêm chi tiết bạo lực hay phản cảm ngoài tác phẩm.",
       question: {
-        prompt: "Trong <em>Tức nước vỡ bờ</em>, sự kiện nào diễn ra ngay trước khi chị Dậu quật ngã tên cai lệ?",
+        prompt: "Trong đoạn trích <em>Lá cờ thêu sáu chữ vàng</em>, sự kiện nào diễn ra ngay trước khi Trần Quốc Toản tự tập hợp gia binh dựng cờ khởi nghĩa?",
         options: [
-          "Chị Dậu thiết tha van xin nhưng cai lệ vẫn xông vào định trói anh Dậu",
-          "Anh Dậu chạy ra đồng làm việc",
-          "Lí trưởng đến tặng gạo cho nhà chị Dậu",
-          "Chị Dậu đi chợ bán khoai"
+          "Hoài Văn Hầu bị ngăn ngoài bờ sông ở bến Bình Than, uất ức bóp nát quả cam vua ban",
+          "Trần Quốc Toản được phong làm Tổng chỉ huy thủy quân ngay tại hội nghị",
+          "Quân Nguyên – Mông tự rút lui khỏi bờ cõi",
+          "Trần Quốc Toản bỏ về quê làm ruộng"
         ],
         answer: 0,
-        explain: "Chính sự tàn ác của cai lệ khi không màng lời van xin mà xông vào đánh trói anh Dậu đã làm 'tức nước vỡ bờ'."
+        explain: "Nỗi uất ức vì còn nhỏ tuổi chưa được dự bàn việc nước và lòng căm thù giặc đã thôi thúc Trần Quốc Toản bóp nát quả cam rồi đứng lên chiêu binh mãi mã."
       }
     },
     {
@@ -47,11 +47,11 @@
       icon: "🎭",
       summary: "Chọn nhân vật văn học để khám phá đặc điểm tính cách, dẫn chứng tiêu biểu và nghệ thuật xây dựng nhân vật.",
       steps: [
-        "Bước 1: Chọn nhân vật (Bé Hồng, Chị Dậu, Lão Hạc, Ông đồ).",
+        "Bước 1: Chọn nhân vật (Trần Quốc Toản, Sói Lam, Cụ Bơ-men, Người bà trong Bếp lửa).",
         "Bước 2: Chuyển qua lại các thẻ Đặc điểm – Dẫn chứng – Nghệ thuật – Đánh giá.",
         "Bước 3: Ghi nhớ ít nhất 1 dẫn chứng nguyên văn để dùng khi viết đoạn văn."
       ],
-      safetyTip: "Khi nhận xét nhân vật phản diện (như bà cô hay cai lệ), dùng ngôn ngữ phân tích văn học khách quan, không dùng từ ngữ thô tục.",
+      safetyTip: "Khi nhận xét các thế lực đối lập trong tác phẩm (như thợ săn hay giặc ngoại xâm), dùng ngôn ngữ phân tích văn học khách quan, không dùng từ ngữ thô tục.",
       question: {
         prompt: "Khi phân tích nhân vật văn học, yếu tố nào giúp nhận xét của em có sức thuyết phục nhất?",
         options: [
@@ -70,21 +70,21 @@
       icon: "⚖️",
       summary: "Đặt hai tác phẩm hoặc hai nhân vật lên bảng tiêu chí để thấy rõ điểm giống và nét độc đáo riêng.",
       steps: [
-        "Bước 1: Chọn cặp so sánh (Chiếu dời đô vs Nước Đại Việt ta; Lão Hạc vs Chị Dậu; Đập đá ở Côn Lôn vs Khi con tu hú).",
-        "Bước 2: Bấm vào từng tiêu chí (Hoàn cảnh, Tư tưởng, Nghệ thuật) để xem đối chiếu.",
+        "Bước 1: Chọn cặp so sánh (Hịch tướng sĩ vs Tinh thần yêu nước của nhân dân ta; Thu điếu vs Qua Đèo Ngang).",
+        "Bước 2: Bấm vào từng tiêu chí (Thể loại, Tư tưởng, Nghệ thuật) để xem đối chiếu.",
         "Bước 3: Rút ra điểm chung và điểm riêng nổi bật."
       ],
       safetyTip: "So sánh văn học nhằm tôn vinh nét đẹp riêng của mỗi tác phẩm, tránh chê bai phiến diện.",
       question: {
-        prompt: "Điểm chung lớn nhất giữa <em>Chiếu dời đô</em> và <em>Nước Đại Việt ta</em> là gì?",
+        prompt: "Điểm chung lớn nhất giữa <em>Hịch tướng sĩ</em> (Trần Quốc Tuấn) và <em>Tinh thần yêu nước của nhân dân ta</em> (Hồ Chí Minh) là gì?",
         options: [
-          "Đều là văn nghị luận trung đại mẫu mực, thể hiện tầm nhìn và lòng yêu nước sâu sắc",
-          "Đều viết bằng thể thơ lục bát",
-          "Đều kể chuyện về tuổi thơ",
+          "Đều là văn nghị luận mẫu mực, lập luận chặt chẽ nhằm khơi dậy và cổ vũ lòng yêu nước chống ngoại xâm",
+          "Đều viết bằng thể thơ thất ngôn bát cú Đường luật",
+          "Đều kể chuyện cổ tích dân gian",
           "Đều là văn bản thông tin khoa học"
         ],
         answer: 0,
-        explain: "Cả hai đều là áng văn nghị luận trung đại xuất sắc vì lợi ích và chủ quyền dân tộc."
+        explain: "Cả hai tác phẩm đều kết hợp lý lẽ đanh thép với dẫn chứng lịch sử thuyết phục để khơi dậy tinh thần yêu nước của toàn dân tộc."
       }
     },
     {
@@ -137,23 +137,23 @@
       id: "vsim-theater",
       title: "7. Sân khấu hóa Tác phẩm",
       icon: "🎬",
-      summary: "Nhập vai nhân vật trong phân cảnh kịch tính (*Tức nước vỡ bờ*, *Trong lòng mẹ*) để hiểu rõ xung đột truyện.",
+      summary: "Nhập vai nhân vật trong phân cảnh kịch tính (<em>Lá cờ thêu sáu chữ vàng</em>, <em>Quang Trung đại phá quân Thanh</em>) để hiểu rõ xung đột truyện.",
       steps: [
-        "Bước 1: Chọn phân cảnh tác phẩm muốn diễn lại.",
-        "Bước 2: Bấm chọn nhân vật và lời thoại tiếp theo theo đúng diễn biến tâm lý.",
-        "Bước 3: Quan sát thanh 'Mức độ xung đột' và lời bình nghệ thuật sau mỗi lượt thoại."
+        "Bước 1: Theo dõi phân cảnh bến Bình Than trong tác phẩm lịch sử.",
+        "Bước 2: Bấm lần lượt từng lời thoại theo diễn biến tâm lý nhân vật.",
+        "Bước 3: Quan sát thanh 'Mức độ cao trào' và lời bình nghệ thuật sau mỗi lượt thoại."
       ],
-      safetyTip: "Khi diễn kịch hay sân khấu hóa trên lớp, tập trung thể hiện nội tâm và thông điệp nhân văn, tránh cường điệu bạo lực.",
+      safetyTip: "Khi diễn kịch hay sân khấu hóa trên lớp, tập trung thể hiện khí phách, nội tâm và thông điệp yêu nước.",
       question: {
-        prompt: "Đỉnh điểm xung đột trong cảnh chị Dậu đối đầu với cai lệ dạy cho người đọc điều gì?",
+        prompt: "Hành động bóp nát quả cam của Trần Quốc Toản ở bến Bình Than thể hiện điều gì?",
         options: [
-          "Sức mạnh phản kháng tiềm tàng của người phụ nữ hiền lành khi bảo vệ người thân yêu",
-          "Cai lệ là người tốt bụng",
-          "Chị Dậu thích gây gổ với hàng xóm",
-          "Không có xung đột nào xảy ra"
+          "Lòng căm thù giặc sâu sắc và nỗi uất ức hào hùng khi chưa được dự bàn việc nước",
+          "Sự ghen tị với các tướng lĩnh khác",
+          "Sự sợ hãi khi thấy thuyền giặc",
+          "Ý định bỏ về không tham gia đánh giặc"
         ],
         answer: 0,
-        explain: "Tình thương chồng con và sự dồn nén quá mức đã biến người phụ nữ nhẫn nhục thành người phản kháng mạnh mẽ."
+        explain: "Chi tiết thể hiện khát vọng cứu nước cháy bỏng và khí phách anh hùng của người thiếu niên Hoài Văn Hầu."
       }
     },
     {
@@ -257,39 +257,39 @@
   // 1. Mindmap
   function mountMindmap(stage, resetBtn) {
     const works = {
-      "toi-di-hoc": {
-        name: "Tôi đi học (Thanh Tịnh)",
+      "la-co-theu": {
+        name: "Lá cờ thêu sáu chữ vàng (Nguyễn Huy Tưởng)",
         branches: {
-          "Tác giả & Hoàn cảnh": "Thanh Tịnh (1911–1988), in trong tập <em>Quê mẹ</em> (1941). Phong cách nhẹ nhàng, giàu chất thơ.",
-          "Nhân vật": "Nhân vật 'tôi' (hồi hộp, bỡ ngỡ, trong sáng); Mẹ (dịu dàng, âu yếm dắt tay con); Ông đốc (từ tốn, nhân hậu).",
-          "Sự kiện chính": "Trên con đường làng tới trường → Sân trường đông vui → Xếp hàng vào lớp và đón giờ học đầu tiên.",
-          "Nghệ thuật": "Kết hợp tự sự + miêu tả + biểu cảm; so sánh tinh tế ('như mấy cành hoa tươi', 'như con chim con').",
-          "Chủ đề & Thông điệp": "Kỷ niệm thiêng liêng ngày đầu đến trường, nuôi dưỡng tình yêu học tập và lòng biết ơn thầy cô, cha mẹ."
+          "Tác giả & Hoàn cảnh": "Nguyễn Huy Tưởng (1912–1960), viết năm 1960 cho thiếu nhi về người anh hùng trẻ tuổi thời Trần kháng chiến chống Nguyên – Mông.",
+          "Nhân vật": "Trần Quốc Toản (Hoài Văn Hầu: yêu nước, tự trọng, dũng cảm); Vua Trần Nhân Tông (khoan dung, trân trọng tấm lòng trẻ).",
+          "Sự kiện chính": "Quốc Toản tìm đến bến Bình Than → Bị ngăn ngoài hội nghị, uất ức bóp nát quả cam → Dựng cờ 'Phá cường địch, báo hoàng ân'.",
+          "Nghệ thuật": "Truyện lịch sử giàu kịch tính, miêu tả tâm lý hào hùng qua chi tiết biểu tượng quả cam và lá cờ.",
+          "Chủ đề & Thông điệp": "Ca ngợi lòng yêu nước nồng nàn và ý chí lập công cứu nước không phân biệt tuổi tác của thiếu niên Việt Nam."
         }
       },
-      "lao-hac": {
-        name: "Lão Hạc (Nam Cao)",
+      "chiec-la": {
+        name: "Chiếc lá cuối cùng (O. Hen-ri)",
         branches: {
-          "Tác giả & Hoàn cảnh": "Nam Cao (1915–1951), viết năm 1943 – bức tranh hiện thực nông thôn trước Cách mạng tháng Tám.",
-          "Nhân vật": "Lão Hạc (nghèo khổ, thương con, giàu tự trọng); Ông giáo (nhân hậu, thấu cảm); Cậu Vàng (kỷ vật tình phụ tử).",
-          "Sự kiện chính": "Con trai đi đồn điền → Lão bán cậu Vàng trong đau đớn → Gửi tiền và vườn cho ông giáo → Cái chết dữ dội.",
-          "Nghệ thuật": "Ngôi kể thứ nhất qua ông giáo, miêu tả tâm lý bậc thầy, ngôn ngữ đối thoại – độc thoại nội tâm sâu sắc.",
-          "Chủ đề & Thông điệp": "Trân trọng vẻ đẹp nhân phẩm của người nông dân nghèo: dù đói khổ vẫn giữ trọn lòng tự trọng và tình thương con."
+          "Tác giả & Hoàn cảnh": "O. Hen-ri (1862–1910), bậc thầy truyện ngắn Mỹ nổi tiếng với những cái kết bất ngờ giàu tình người.",
+          "Nhân vật": "Giôn-xi (họa sĩ trẻ tuyệt vọng vì bệnh tật); Xiu (tận tụy chăm sóc bạn); Cụ Bơ-men (bề ngoài cộc cằn nhưng giàu lòng hi sinh).",
+          "Sự kiện chính": "Giôn-xi đếm từng chiếc lá thường xuân → Đêm mưa tuyết → Chiếc lá cuối cùng vẫn bám trụ giúp Giôn-xi hồi sinh → Sự thật về kiệt tác của cụ Bơ-men.",
+          "Nghệ thuật": "Kết cấu đảo ngược tình huống bất ngờ, chi tiết chiếc lá thường xuân mang ý nghĩa biểu tượng kép.",
+          "Chủ đề & Thông điệp": "Ca ngợi tình yêu thương cao cả giữa những người nghệ sĩ nghèo và sức mạnh cứu rỗi của nghệ thuật chân chính."
         }
       },
-      "que-huong": {
-        name: "Quê hương (Tế Hanh)",
+      "bep-lua": {
+        name: "Bếp lửa (Bằng Việt)",
         branches: {
-          "Tác giả & Hoàn cảnh": "Tế Hanh (1921–2009), viết năm 1939 khi tác giả mới 18 tuổi đang học xa nhà tại Huế.",
-          "Nhân vật": "Người dân chài làn da ngăm rám nắng, nồng thắm vị biển; hình ảnh con thuyền và cánh buồm mang hồn làng.",
-          "Sự kiện chính": "Cảnh đoàn thuyền ra khơi lúc bình minh → Cảnh thuyền cá trở về tấp nập → Nỗi nhớ quê hương da diết.",
-          "Nghệ thuật": "Thể thơ 8 chữ hiện đại, so sánh ('như mảnh hồn làng'), nhân hóa, ẩn dụ chuyển đổi cảm giác.",
-          "Chủ đề & Thông điệp": "Tình yêu quê hương sâu nặng, gắn bó máu thịt với thiên nhiên và người lao động."
+          "Tác giả & Hoàn cảnh": "Bằng Việt (sinh 1941), sáng tác năm 1963 khi đang du học tại Liên Xô, nỗi nhớ quê hương và người bà da diết.",
+          "Nhân vật": "Người bà (tần tảo, kiên cường, giàu tình thương); Người cháu (trưởng thành nơi phương xa nhưng luôn hướng về cội nguồn).",
+          "Sự kiện chính": "Hình ảnh bếp lửa khơi nguồn → Kí ức 8 năm sống bên bà thời kháng chiến → Suy ngẫm về cuộc đời bà và lời tri ân.",
+          "Nghệ thuật": "Kết hợp biểu cảm với tự sự, hồi tưởng; điệp ngữ 'nhóm', hình ảnh biểu tượng bếp lửa ấm áp.",
+          "Chủ đề & Thông điệp": "Tình bà cháu thiêng liêng hòa quyện cùng tình yêu gia đình, quê hương đất nước sâu nặng."
         }
       }
     };
 
-    let curWork = "toi-di-hoc", curBranch = "Tác giả & Hoàn cảnh";
+    let curWork = "la-co-theu", curBranch = "Tác giả & Hoàn cảnh";
     function render() {
       const w = works[curWork];
       stage.innerHTML = `
@@ -319,34 +319,34 @@
         b.onclick = () => { curBranch = b.dataset.br; render(); };
       });
     }
-    resetBtn.onclick = () => { curWork = "toi-di-hoc"; curBranch = "Tác giả & Hoàn cảnh"; render(); };
+    resetBtn.onclick = () => { curWork = "la-co-theu"; curBranch = "Tác giả & Hoàn cảnh"; render(); };
     render();
   }
 
   // 2. Story Timeline
   function mountTimeline(stage, resetBtn) {
     const stories = {
-      laohac: {
-        name: "Lão Hạc (Nam Cao)",
+      lacotheu: {
+        name: "Lá cờ thêu sáu chữ vàng (Nguyễn Huy Tưởng)",
         correct: [
-          "1. Con trai lão Hạc phẫn chí bỏ đi làm phu đồn điền cao su, để lại cậu Vàng.",
-          "2. Vì túng quẫn và ốm đau, lão Hạc đành bán cậu Vàng rồi òa khóc vì ân hận.",
-          "3. Lão mang 30 đồng bạc và văn tự mảnh vườn sang gửi ông giáo giữ hộ cho con.",
-          "4. Lão xin Binh Tư ít bả chó và kết thúc cuộc đời trong đau đớn để giữ trọn tự trọng."
+          "1. Nghe tin quân Nguyên – Mông sắp sang xâm lược, Hoài Văn Hầu Trần Quốc Toản nôn nóng tìm đến bến Bình Than.",
+          "2. Vì còn nhỏ tuổi không được xuống thuyền dự họp bàn việc nước, Quốc Toản đứng trên bờ uất ức.",
+          "3. Được vua Trần ban cho quả cam quý, lòng hờn tủi và căm thù giặc khiến chàng vô tình bóp nát quả cam.",
+          "4. Quốc Toản trở về tập hợp gia binh, tự thêu lá cờ sáu chữ vàng 'Phá cường địch, báo hoàng ân' ra trận."
         ]
       },
-      tucnuoc: {
-        name: "Tức nước vỡ bờ (Ngô Tất Tố)",
+      matsoi: {
+        name: "Mắt sói (Đa-ni-en Pen-nắc)",
         correct: [
-          "1. Anh Dậu ốm nặng vừa tỉnh dậy, chị Dậu múc bát cháo đặt trước mặt chồng.",
-          "2. Cai lệ và người nhà lí trưởng sầm sập xông vào đòi sưu, quát tháo ầm ĩ.",
-          "3. Chị Dậu run run van xin nhưng cai lệ vẫn bịch vào ngực chị và sấn đến trói anh Dậu.",
-          "4. Tức nước vỡ bờ, chị Dậu vùng lên túm cổ cai lệ ấn dúi ra cửa và quật ngã người nhà lí trưởng."
+          "1. Cậu bé Phi Châu đứng lặng trước chuồng sói trong vườn thú, kiên nhẫn giao tiếp với sói Lam bằng ánh mắt.",
+          "2. Nhìn sâu vào mắt sói, kí ức Bắc Cực hiện ra: sói Lam chiến đấu cứu em gái Ánh Vàng khỏi lưới thợ săn.",
+          "3. Sói Lam bị thương hỏng một mắt, mất tự do và bị đưa về giam cầm trong vườn thú.",
+          "4. Sói Lam nhìn lại vào mắt cậu bé, lắng nghe câu chuyện tuổi thơ châu Phi đầy biến cố để tìm thấy sự đồng cảm."
         ]
       }
     };
 
-    let curKey = "laohac";
+    let curKey = "lacotheu";
     let items = [];
 
     function shuffleOrder() {
@@ -418,35 +418,35 @@
   function mountCharacter(stage, resetBtn) {
     const chars = [
       {
-        id: "behong", name: "Bé Hồng (Trong lòng mẹ)",
-        traits: "Nhạy cảm, thông minh, giàu tình yêu thương mẹ và căm ghét hủ tục phong kiến.",
-        evidence: "Không tin lời gièm pha của bà cô; khi gặp mẹ thì 'chạy theo, thở hồng hộc', cảm nhận hơi ấm tình mẫu tử.",
-        art: "Miêu tả nội tâm tinh tế kết hợp động từ mạnh và hình ảnh so sánh giàu cảm xúc.",
-        comment: "Đại diện cho tuổi thơ chịu nhiều thiệt thòi nhưng có trái tim nhân hậu, khao khát yêu thương."
+        id: "quoctoan", name: "Trần Quốc Toản (Lá cờ thêu sáu chữ vàng)",
+        traits: "Yêu nước nồng nàn, giàu lòng tự trọng, dũng cảm và có chí lớn từ thuở thiếu niên.",
+        evidence: "Bị ngăn ở bến Bình Than nhưng vẫn cương quyết xin đánh; uất ức bóp nát quả cam vua ban rồi dựng cờ 'Phá cường địch, báo hoàng ân'.",
+        art: "Khắc họa tâm lý nhân vật qua cử chỉ kịch tính và chi tiết biểu tượng giàu khí phách.",
+        comment: "Hình tượng tiêu biểu cho tinh thần tuổi trẻ sẵn sàng gánh vác vận mệnh đất nước."
       },
       {
-        id: "chidau", name: "Chị Dậu (Tức nước vỡ bờ)",
-        traits: "Hiền dịu, thương chồng con hết mực nhưng kiên cường, mạnh mẽ khi bị dồn đến bước đường cùng.",
-        evidence: "Nhường phần ăn, nấu cháo cho chồng; ban đầu van xin ('Cháu van ông') rồi vùng lên quật ngã cai lệ ('Mày trói ngay chồng bà đi...').",
-        art: "Nghệ thuật tương phản trong lời nói, hành động; thay đổi cách xưng hô sắc nét.",
-        comment: "Tiêu biểu cho vẻ đẹp và sức sống tiềm tàng của người phụ nữ nông dân Việt Nam."
+        id: "soilam", name: "Sói Lam (Mắt sói)",
+        traits: "Dũng cảm, trọng tình nghĩa gia đình, kiêu hãnh và khao khát tự do.",
+        evidence: "Lao vào cứu em gái Ánh Vàng khỏi lưới thợ săn dù bị thương hỏng một mắt; giữ thái độ điềm tĩnh trong vườn thú.",
+        art: "Cấu trúc truyện lồng truyện độc đáo, miêu tả thế giới nội tâm loài vật qua ánh nhìn.",
+        comment: "Gợi lòng trắc ẩn với số phận thiên nhiên và giá trị của sự thấu cảm vượt qua giống loài."
       },
       {
-        id: "laohac", name: "Lão Hạc (Lão Hạc)",
-        traits: "Hiền lành, chất phác, hết lòng thương con và giữ trọn lòng tự trọng đến phút cuối.",
-        evidence: "Đau đớn khóc khi bán cậu Vàng; gửi ông giáo 30 đồng bạc lo ma chay và giữ mảnh vườn cho con.",
-        art: "Khắc họa ngoại hình ('mặt co rúm lại') và diễn biến tâm lý chân thực qua lời kể của ông giáo.",
-        comment: "Khẳng định phẩm chất cao quý ẩn sau vẻ ngoài nghèo khổ của người nông dân."
+        id: "bomen", name: "Cụ Bơ-men (Chiếc lá cuối cùng)",
+        traits: "Bề ngoài cục cằn nhưng trái tim nhân hậu, giàu đức hi sinh thầm lặng vì bạn bè.",
+        evidence: "Âm thầm đội mưa tuyết suốt đêm vẽ chiếc lá thường xuân lên tường để giữ lại niềm tin sống cho Giôn-xi.",
+        art: "Tạo dựng cái kết bất ngờ, đảo ngược tình thế làm tỏa sáng vẻ đẹp nhân cách người họa sĩ già.",
+        comment: "Khẳng định giá trị cao quý của tình thương và nghệ thuật chân chính vì con người."
       },
       {
-        id: "ongdo", name: "Ông đồ (Ông đồ)",
-        traits: "Tài hoa, cần mẫn giữ nét chữ đẹp của dân tộc nhưng dần cô đơn, bị lãng quên.",
-        evidence: "'Bao nhiêu người thuê viết / Tấm tắc ngợi khen tài' đối lập với 'Người thuê viết nay đâu?'.",
-        art: "Tả cảnh ngụ tình ('Giấy đỏ buồn không thắm / Mực đọng trong nghiên sầu'), kết cấu đầu cuối tương ứng.",
-        comment: "Gợi niềm thương cảm sâu sắc trước sự mai một của một giá trị văn hóa truyền thống."
+        id: "nguoiba", name: "Người bà (Bếp lửa)",
+        traits: "Tần tảo, nhẫn nại, kiên cường vượt qua chiến tranh gian khổ và hết lòng thương yêu cháu.",
+        evidence: "Nhóm lửa mỗi sớm sương rơi, dạy cháu làm, chăm cháu học suốt tám năm trời; 'Dẫu có đốt nhà... vững lòng bà dặn cháu đinh ninh'.",
+        art: "Điệp ngữ 'nhóm' kết hợp ẩn dụ nâng hình ảnh bếp lửa thành biểu tượng của tình bà và quê hương.",
+        comment: "Tượng trưng cho đức hi sinh thầm lặng và chỗ dựa tinh thần bền vững của mỗi con người."
       }
     ];
-    let selId = "behong";
+    let selId = "quoctoan";
 
     function render() {
       const c = chars.find((x) => x.id === selId);
@@ -465,7 +465,7 @@
         b.onclick = () => { selId = b.dataset.ch; render(); };
       });
     }
-    resetBtn.onclick = () => { selId = "behong"; render(); };
+    resetBtn.onclick = () => { selId = "quoctoan"; render(); };
     render();
   }
 
@@ -473,21 +473,21 @@
   function mountCompare(stage, resetBtn) {
     const pairs = [
       {
-        id: "nghiluan", label: "Chiếu dời đô vs Nước Đại Việt ta",
-        aName: "Chiếu dời đô (Lý Công Uẩn – 1010)", bName: "Nước Đại Việt ta (Nguyễn Trãi – 1428)",
+        id: "nghiluan", label: "Hịch tướng sĩ vs Tinh thần yêu nước của nhân dân ta",
+        aName: "Hịch tướng sĩ (Trần Quốc Tuấn)", bName: "Tinh thần yêu nước của nhân dân ta (Hồ Chí Minh)",
         rows: [
-          ["Thể loại", "Chiếu (ban bố chủ trương lớn)", "Cáo (tổng kết chiến thắng, tuyên bố độc lập)"],
-          ["Mục đích", "Thuyết phục dời đô từ Hoa Lư về Đại La", "Khẳng định chân lý độc lập dân tộc & nhân nghĩa"],
-          ["Điểm chung", "Văn chính luận trung đại mẫu mực, lập luận chặt chẽ, giàu lòng tự hào dân tộc", "Văn chính luận trung đại mẫu mực, lập luận chặt chẽ, giàu lòng tự hào dân tộc"]
+          ["Hoàn cảnh", "Trước cuộc kháng chiến chống quân Nguyên – Mông lần thứ hai", "Trong cuộc kháng chiến chống thực dân Pháp (1951)"],
+          ["Đối tượng & Mục đích", "Khích lệ tướng sĩ học binh thư, quyết tâm đánh giặc cứu nước", "Kêu gọi toàn dân phát huy truyền thống yêu nước vào kháng chiến"],
+          ["Điểm chung", "Văn nghị luận mẫu mực, lập luận chặt chẽ, dẫn chứng lịch sử hùng hồn", "Văn nghị luận mẫu mực, lập luận chặt chẽ, dẫn chứng lịch sử hùng hồn"]
         ]
       },
       {
-        id: "nhanvat", label: "Lão Hạc vs Chị Dậu",
-        aName: "Lão Hạc (Nam Cao)", bName: "Chị Dậu (Ngô Tất Tố)",
+        id: "thoduong", label: "Thu điếu vs Qua Đèo Ngang",
+        aName: "Thu điếu (Nguyễn Khuyến)", bName: "Qua Đèo Ngang (Bà Huyện Thanh Quan)",
         rows: [
-          ["Hoàn cảnh", "Nghèo đói, cô độc, con trai đi đồn điền", "Bị sưu thuế đè nặng, chồng ốm liệt giường"],
-          ["Cách ứng xử", "Âm thầm hy sinh, giữ lòng tự trọng", "Vùng lên phản kháng trực diện bọn tay sai"],
-          ["Điểm chung", "Người nông dân giàu tình yêu thương gia đình và phẩm chất cao đẹp", "Người nông dân giàu tình yêu thương gia đình và phẩm chất cao đẹp"]
+          ["Bức tranh thiên nhiên", "Ao thu đồng bằng Bắc Bộ thanh sơ, tĩnh lặng, vần 'eo' tinh tế", "Cảnh Đèo Ngang lúc xế tà hoang sơ, heo hút, cỏ cây chen đá"],
+          ["Tâm trạng trữ tình", "Tình yêu thiên nhiên gắn với nỗi ưu tư trầm lắng trước thời cuộc", "Nỗi nhớ nước thương nhà hoài cổ và niềm cô đơn 'ta với ta'"],
+          ["Điểm chung", "Thể thơ thất ngôn bát cú Đường luật điêu luyện, bút pháp tả cảnh ngụ tình", "Thể thơ thất ngôn bát cú Đường luật điêu luyện, bút pháp tả cảnh ngụ tình"]
         ]
       }
     ];
@@ -530,14 +530,14 @@
         keywords: ["môi trường", "rác", "học sinh", "hành động", "trách nhiệm"]
       },
       {
-        id: "w-bc", title: "Biểu cảm: Cảm nhận về tình mẫu tử trong 'Trong lòng mẹ'",
+        id: "w-bc", title: "Biểu cảm: Tình bà cháu qua hình ảnh 'Bếp lửa' (Bằng Việt)",
         cards: [
-          "Mở bài: Giới thiệu đoạn trích 'Trong lòng mẹ' và tình mẫu tử thiêng liêng.",
-          "Thân bài 1: Nỗi đau của bé Hồng trước lời cay nghiệt của bà cô.",
-          "Thân bài 2: Niềm hạnh phúc vỡ òa khi bé Hồng được sà vào lòng mẹ.",
-          "Kết bài: Khẳng định sức mạnh kỳ diệu của tình mẹ."
+          "Mở bài: Giới thiệu bài thơ 'Bếp lửa' (Bằng Việt) và hình ảnh bếp lửa ấm áp.",
+          "Thân bài 1: Kí ức tuổi thơ gian khổ nhưng đầy ắp tình thương bên bà.",
+          "Thân bài 2: Ý nghĩa biểu tượng của bếp lửa – ngọn lửa niềm tin và quê hương.",
+          "Kết bài: Khẳng định lòng biết ơn và trân trọng cội nguồn."
         ],
-        keywords: ["bé hồng", "mẹ", "tình mẫu tử", "hạnh phúc", "nguyên hồng"]
+        keywords: ["bếp lửa", "bà", "cháu", "bằng việt", "yêu thương"]
       }
     ];
     let curP = prompts[0];
@@ -641,9 +641,9 @@
       },
       {
         title: "Tình huống 2: Phản biện ý kiến bạn trong giờ Đọc hiểu",
-        context: "Bạn B cho rằng Lão Hạc bán cậu Vàng vì không thương chó. Em muốn nêu góc nhìn khác.",
+        context: "Bạn B cho rằng cụ Bơ-men vẽ chiếc lá cuối cùng chỉ vì muốn chứng tỏ tài năng hội họa. Em muốn nêu góc nhìn khác.",
         choices: [
-          { text: "'Mình hiểu góc nhìn của bạn, nhưng theo chi tiết lão Hạc khóc rưng rức và ân hận, mình nghĩ lão rất thương cậu Vàng mà chỉ vì hoàn cảnh quá cùng quẫn.'", score: "Xuất sắc", msg: "Phản biện tôn trọng, có dẫn chứng văn bản thuyết phục." },
+          { text: "'Mình hiểu suy nghĩ của bạn, nhưng theo chi tiết cụ lặng lẽ vẽ trong đêm mưa tuyết giữa lúc Giôn-xi tuyệt vọng, mình thấy động lực lớn nhất của cụ là tình thương và sự hi sinh thầm lặng.'", score: "Xuất sắc", msg: "Phản biện tôn trọng, có dẫn chứng văn bản thuyết phục." },
           { text: "'Bạn đọc truyện kiểu gì mà nói sai bét vậy?'", score: "Chưa khéo", msg: "Thiếu tôn trọng người nói và không đưa ra dẫn chứng." }
         ]
       }
@@ -683,10 +683,10 @@
   // 7. Theater / Dramatization
   function mountTheater(stage, resetBtn) {
     const scenes = [
-      { actor: "Cai lệ", line: "Thằng kia! Ông tưởng mày chết đêm qua, còn sống đấy à? Nộp tiền sưu mau!", tension: 45, note: "Giọng hách dịch, tàn nhẫn mở đầu xung đột." },
-      { actor: "Chị Dậu", line: "Cháu van ông, nhà cháu vừa mới tỉnh được một lúc, ông tha cho!", tension: 70, note: "Chị Dậu nhẫn nhục, hạ mình cầu xin để bảo vệ chồng." },
-      { actor: "Cai lệ", line: "Mày nói láo! (Bịch vào ngực chị Dậu rồi sấn đến trói anh Dậu)", tension: 90, note: "Giọt nước tràn ly – xung đột lên đến đỉnh điểm." },
-      { actor: "Chị Dậu", line: "Chồng tôi đau ốm, ông không được phép hành hạ! Mày trói ngay chồng bà đi, bà cho mày xem!", tension: 100, note: "Tức nước vỡ bờ! Chị Dậu vùng lên đánh ngã cai lệ, khẳng định sức mạnh phản kháng." }
+      { actor: "Quân lính giữ bờ", line: "Phận trẻ nhỏ không được phép tự tiện xuống thuyền rồng bàn việc quân cơ! Xin mời Hoài Văn Hầu lui ra.", tension: 45, note: "Nỗi ngăn cách đầu tiên khiến Trần Quốc Toản cảm thấy tủi hổ vì còn nhỏ tuổi." },
+      { actor: "Trần Quốc Toản", line: "Giặc Nguyên đang lăm le bờ cõi, ta tuy ít tuổi nhưng cũng quyết một lòng đánh giặc cứu nước!", tension: 70, note: "Ý chí hào hùng bùng cháy bên trong người anh hùng thiếu niên." },
+      { actor: "Sứ giả truyền lệnh", line: "Vua ban cho Hoài Văn Hầu quả cam quý để khen ngợi tấm lòng trung nghĩa, nhưng việc nước đã có các bậc lão thành lo liệu.", tension: 90, note: "Được vua thương nhưng vẫn bị xem là trẻ con — cảm xúc dồn nén lên đỉnh điểm." },
+      { actor: "Trần Quốc Toản", line: "(Hai bàn tay siết chặt làm quả cam nát bấy) Vua ban cam quý mà coi ta như trẻ nhỏ ư? Ta sẽ tự lập đội quân, thêu sáu chữ vàng đánh giặc!", tension: 100, note: "Cao trào khí phách! Từ nỗi uất ức biến thành hành động quả cảm ra trận." }
     ];
     let step = 0;
 
@@ -695,8 +695,8 @@
       stage.innerHTML = `
         <div class="card" style="background:var(--surface-2)">
           <div class="flex-between mb-1">
-            <strong>🎬 Phân cảnh: Tức nước vỡ bờ (Chương XVIII – Tắt đèn)</strong>
-            <span class="badge badge-danger">Mức độ xung đột: ${cur.tension}%</span>
+            <strong>🎬 Phân cảnh: Bến Bình Than (Lá cờ thêu sáu chữ vàng)</strong>
+            <span class="badge badge-danger">Mức độ cao trào: ${cur.tension}%</span>
           </div>
           <div class="progress-track mb-1"><div class="progress-fill" style="width:${cur.tension}%;background:#dc2626"></div></div>
           <div class="quote-box">

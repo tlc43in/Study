@@ -39,29 +39,63 @@
 2,"Kết nối tri thức","daoduc2","Đạo đức 2","dd2-c1","Chủ đề: Nhận lỗi, Sửa lỗi & Yêu quý thầy cô, bạn bè","dd2-b1","Bài 1: Nhận lỗi, Sửa lỗi & Bảo quản đồ dùng",5,0,1,5
 2,"Kết nối tri thức","daoduc2","Đạo đức 2","dd2-c1","Chủ đề: Nhận lỗi, Sửa lỗi & Yêu quý thầy cô, bạn bè","dd2-b2","Bài 2: Quê hương em & Kính trọng thầy cô",5,0,1,5
 2,"Kết nối tri thức","daoduc2","Đạo đức 2","dd2-c1","Chủ đề: Nhận lỗi, Sửa lỗi & Yêu quý thầy cô, bạn bè","dd2-b3","Bài 3: Quý trọng thời gian & Kiềm chế cảm xúc",5,0,1,5
-3,"Kết nối tri thức","toan3","Toán 3","t3-c1","Chương 1: Ôn tập, Bảng nhân và Bảng chia (3, 4, 6, 7, 8, 9)","t3-b1","Bài 1: Ôn tập số đến 1000 & Cộng trừ có nhớ",6,9,3,6
-3,"Kết nối tri thức","toan3","Toán 3","t3-c1","Chương 1: Ôn tập, Bảng nhân và Bảng chia (3, 4, 6, 7, 8, 9)","t3-b2","Bài 2: Bảng nhân, Bảng chia & Gấp/Giảm một số đi nhiều lần",6,9,3,6
-3,"Kết nối tri thức","toan3","Toán 3","t3-c2","Chương 2: Nhân chia trong phạm vi 1000 & Biểu thức","t3-b3","Bài 3: Tính giá trị biểu thức số",6,9,3,6
-3,"Kết nối tri thức","toan3","Toán 3","t3-c2","Chương 2: Nhân chia trong phạm vi 1000 & Biểu thức","t3-b4","Bài 4: Phép chia hết và Phép chia có dư",6,9,3,6
-3,"Kết nối tri thức","toan3","Toán 3","t3-c3","Chương 3: Chu vi, Diện tích & Các số đến 100.000","t3-b5","Bài 5: Chu vi và Diện tích Hình chữ nhật, Hình vuông",6,9,3,6
-3,"Kết nối tri thức","toan3","Toán 3","t3-c4","Chương 4: Chuyên đề Toán Nâng Cao & Bồi dưỡng HSG Lớp 3","t3-b6","Bài 6: Dãy số quy luật & Tính nhanh biểu thức",6,9,3,6
-3,"Kết nối tri thức","toan3","Toán 3","t3-c4","Chương 4: Chuyên đề Toán Nâng Cao & Bồi dưỡng HSG Lớp 3","t3-b7","Bài 7: Tìm X nhiều phép tính & Rút về đơn vị mở rộng",6,9,3,6
-3,"Kết nối tri thức","toan3","Toán 3","t3-c4","Chương 4: Chuyên đề Toán Nâng Cao & Bồi dưỡng HSG Lớp 3","t3-b8","Bài 8: Toán trồng cây, Toán lịch & Đếm hình tư duy",6,9,3,6
-3,"Kết nối tri thức","tiengviet3","Tiếng Việt 3","tv3-c1","Chủ điểm 1: Từ loại & Biện pháp So sánh","tv3-b1","Bài 1: Từ chỉ sự vật, hoạt động, đặc điểm",5,1,1,5
-3,"Kết nối tri thức","tiengviet3","Tiếng Việt 3","tv3-c1","Chủ điểm 1: Từ loại & Biện pháp So sánh","tv3-b2","Bài 2: Biện pháp tu từ So sánh",5,1,1,5
-3,"Kết nối tri thức","tiengviet3","Tiếng Việt 3","tv3-c2","Chủ điểm 2: Các kiểu câu & Tập làm văn viết đoạn","tv3-b3","Bài 3: Câu kể, Câu hỏi, Câu cảm, Câu khiến",5,1,1,5
-3,"Kết nối tri thức","tienganh3","Tiếng Anh 3","e3-c1","Module 1 (Global Success U1–U10): Greetings, School & Friends","e3-b1","Lesson 1: Hello, Names & Ages (Units 1–2)",5,1,1,5
-3,"Kết nối tri thức","tienganh3","Tiếng Anh 3","e3-c1","Module 1 (Global Success U1–U10): Greetings, School & Friends","e3-b2","Lesson 2: School Things & Colours (Units 8–9)",5,1,1,5
-3,"Kết nối tri thức","tienganh3","Tiếng Anh 3","e3-c2","Module 2 (Global Success U11–U20): Family, House, Pets & Activities","e3-b3","Lesson 3: Family, Jobs & Activities (Units 11–18)",5,1,1,5
-3,"Kết nối tri thức","tnxh3","Tự nhiên & Xã hội 3","tn3-c1","Chủ đề 1: Thực vật, Động vật & Cơ quan cơ thể người","tn3-b1","Bài 1: Các bộ phận của cây xanh và chức năng",5,0,1,5
-3,"Kết nối tri thức","tnxh3","Tự nhiên & Xã hội 3","tn3-c1","Chủ đề 1: Thực vật, Động vật & Cơ quan cơ thể người","tn3-b2","Bài 2: Cơ quan Tiêu hóa, Tuần hoàn và Thần kinh",5,0,1,5
-3,"Kết nối tri thức","tnxh3","Tự nhiên & Xã hội 3","tn3-c2","Chủ đề 2: Trái Đất và Bầu trời","tn3-b3","Bài 3: Trái Đất, Mặt Trời và Mặt Trăng",5,0,1,5
-3,"Kết nối tri thức","daoduc3","Đạo đức 3","dd3-c1","Chủ đề: Trung thực, Trách nhiệm & An toàn","dd3-b1","Bài 1: Giữ lời hứa & Ham học hỏi",5,0,1,5
-3,"Kết nối tri thức","daoduc3","Đạo đức 3","dd3-c1","Chủ đề: Trung thực, Trách nhiệm & An toàn","dd3-b2","Bài 2: Tuân thủ quy tắc An toàn giao thông",5,0,1,5
-3,"Kết nối tri thức","tinhoc3","Tin học 3","th3-c1","Chủ đề: Khám phá máy tính, Thư mục & An toàn số","th3-b1","Bài 1: Các thành phần của máy tính & Tư thế ngồi đúng",5,0,1,5
-3,"Kết nối tri thức","tinhoc3","Tin học 3","th3-c1","Chủ đề: Khám phá máy tính, Thư mục & An toàn số","th3-b2","Bài 2: Thư mục (Folder), Tệp (File) & An toàn Internet",5,0,1,5
-3,"Kết nối tri thức","congnghe3","Công nghệ 3","cn3-c1","Chủ đề: Công nghệ trong đời sống & Làm đồ dùng học tập","cn3-b1","Bài 1: Sử dụng đèn học và quạt điện an toàn",5,0,1,5
-3,"Kết nối tri thức","congnghe3","Công nghệ 3","cn3-c1","Chủ đề: Công nghệ trong đời sống & Làm đồ dùng học tập","cn3-b2","Bài 2: Làm đồ dùng học tập & Biển báo giao thông",5,0,1,5
+3,"Kết nối tri thức","toan3","Toán 3","t3-c1","Chương 1: Ôn tập, Bảng nhân và Bảng chia (3, 4, 6, 7, 8, 9)","t3-b1","Bài 1: Ôn tập số đến 1000 & Cộng trừ có nhớ",18,9,3,6
+3,"Kết nối tri thức","toan3","Toán 3","t3-c1","Chương 1: Ôn tập, Bảng nhân và Bảng chia (3, 4, 6, 7, 8, 9)","t3-b2","Bài 2: Bảng nhân, Bảng chia & Gấp/Giảm một số đi nhiều lần",18,9,3,6
+3,"Kết nối tri thức","toan3","Toán 3","t3-c2","Chương 2: Nhân chia trong phạm vi 1000 & Biểu thức","t3-b3","Bài 3: Tính giá trị biểu thức số",18,9,3,6
+3,"Kết nối tri thức","toan3","Toán 3","t3-c2","Chương 2: Nhân chia trong phạm vi 1000 & Biểu thức","t3-b4","Bài 4: Phép chia hết và Phép chia có dư",18,9,3,6
+3,"Kết nối tri thức","toan3","Toán 3","t3-c3","Chương 3: Hình học phẳng, Khối hình, Chu vi – Diện tích & Một phần mấy","t3-b5","Bài 5: Chu vi và Diện tích Hình chữ nhật, Hình vuông",18,9,3,6
+3,"Kết nối tri thức","toan3","Toán 3","t3-c3","Chương 3: Hình học phẳng, Khối hình, Chu vi – Diện tích & Một phần mấy","t3-b9","Bài 6: Một phần mấy, Góc vuông, Hình tròn & Khối hình",18,9,3,6
+3,"Kết nối tri thức","toan3","Toán 3","t3-c5","Chương 4: Các số đến 100.000, Phép tính & Đơn vị đo lường","t3-b10","Bài 7: Các số đến 100.000 & Cộng, trừ, nhân, chia",18,9,3,6
+3,"Kết nối tri thức","toan3","Toán 3","t3-c5","Chương 4: Các số đến 100.000, Phép tính & Đơn vị đo lường","t3-b11","Bài 8: Đơn vị đo (mm, g, ml), Xem đồng hồ & Tiền Việt Nam",18,9,3,6
+3,"Kết nối tri thức","toan3","Toán 3","t3-c4","Chương 5: Chuyên đề Toán Nâng Cao & Bồi dưỡng HSG Lớp 3","t3-b6","Bài 9: Dãy số quy luật & Tính nhanh biểu thức",18,9,3,6
+3,"Kết nối tri thức","toan3","Toán 3","t3-c4","Chương 5: Chuyên đề Toán Nâng Cao & Bồi dưỡng HSG Lớp 3","t3-b7","Bài 10: Tìm X nhiều phép tính & Rút về đơn vị mở rộng",18,9,3,6
+3,"Kết nối tri thức","toan3","Toán 3","t3-c4","Chương 5: Chuyên đề Toán Nâng Cao & Bồi dưỡng HSG Lớp 3","t3-b8","Bài 11: Toán trồng cây, Toán lịch & Đếm hình tư duy",18,9,3,6
+3,"Kết nối tri thức","tiengviet3","Tiếng Việt 3","tv3-c1","Chủ điểm 1: Từ loại & Biện pháp So sánh","tv3-b1","Bài 1: Từ chỉ sự vật, hoạt động, đặc điểm",18,6,4,5
+3,"Kết nối tri thức","tiengviet3","Tiếng Việt 3","tv3-c1","Chủ điểm 1: Từ loại & Biện pháp So sánh","tv3-b2","Bài 2: Biện pháp tu từ So sánh",18,6,4,5
+3,"Kết nối tri thức","tiengviet3","Tiếng Việt 3","tv3-c1","Chủ điểm 1: Từ loại & Biện pháp So sánh","tv3-b4","Bài 3: Biện pháp Nhân hóa & Từ cùng nghĩa, Từ trái nghĩa",18,6,4,5
+3,"Kết nối tri thức","tiengviet3","Tiếng Việt 3","tv3-c2","Chủ điểm 2: Kiểu câu, Bộ phận câu & Dấu câu","tv3-b3","Bài 4: Câu kể, Câu hỏi, Câu cảm, Câu khiến",18,6,4,5
+3,"Kết nối tri thức","tiengviet3","Tiếng Việt 3","tv3-c2","Chủ điểm 2: Kiểu câu, Bộ phận câu & Dấu câu","tv3-b5","Bài 5: Bộ phận câu & Dấu câu (Hai chấm, Ngoặc kép, Gạch ngang)",18,6,4,5
+3,"Kết nối tri thức","tiengviet3","Tiếng Việt 3","tv3-c3","Chủ điểm 3: Đọc hiểu văn bản & Tập làm văn viết đoạn","tv3-b6","Bài 6: Đọc hiểu văn bản – Nắm ý chính & Cảm nhận chi tiết",18,6,4,5
+3,"Kết nối tri thức","tiengviet3","Tiếng Việt 3","tv3-c3","Chủ điểm 3: Đọc hiểu văn bản & Tập làm văn viết đoạn","tv3-b7","Bài 7: Viết đoạn văn tả đồ vật, kể sự việc & Viết thư ngắn",18,6,4,5
+3,"Kết nối tri thức","tienganh3","Tiếng Anh 3","e3-c1","Chương 1: Units 1–5 – Hello, Names, Friends & Hobbies","e3-b1","Lesson 1: Hello & How Are You? (Unit 1)",40,12,4,10
+3,"Kết nối tri thức","tienganh3","Tiếng Anh 3","e3-c1","Chương 1: Units 1–5 – Hello, Names, Friends & Hobbies","e3-b2","Lesson 2: Names, Ages & Numbers 1–10 (Unit 2)",40,12,4,10
+3,"Kết nối tri thức","tienganh3","Tiếng Anh 3","e3-c1","Chương 1: Units 1–5 – Hello, Names, Friends & Hobbies","e3-b3","Lesson 3: Friends, Body Parts & Hobbies (Units 3–5)",40,12,4,10
+3,"Kết nối tri thức","tienganh3","Tiếng Anh 3","e3-c2","Chương 2: Units 6–10 – School, Instructions, Things & Break Time","e3-b4","Lesson 4: Our School & Classroom Instructions (Units 6–7)",40,12,4,10
+3,"Kết nối tri thức","tienganh3","Tiếng Anh 3","e3-c2","Chương 2: Units 6–10 – School, Instructions, Things & Break Time","e3-b5","Lesson 5: School Things & Colours (Units 8–9)",40,12,4,10
+3,"Kết nối tri thức","tienganh3","Tiếng Anh 3","e3-c2","Chương 2: Units 6–10 – School, Instructions, Things & Break Time","e3-b6","Lesson 6: Break Time Activities (Unit 10)",40,12,4,10
+3,"Kết nối tri thức","tienganh3","Tiếng Anh 3","e3-c3","Chương 3: Units 11–15 – Family, Jobs, House, Rooms & Food","e3-b7","Lesson 7: My Family & Numbers 11–20 (Unit 11)",40,12,4,10
+3,"Kết nối tri thức","tienganh3","Tiếng Anh 3","e3-c3","Chương 3: Units 11–15 – Family, Jobs, House, Rooms & Food","e3-b8","Lesson 8: Jobs & My House (Units 12–13)",40,12,4,10
+3,"Kết nối tri thức","tienganh3","Tiếng Anh 3","e3-c3","Chương 3: Units 11–15 – Family, Jobs, House, Rooms & Food","e3-b9","Lesson 9: Bedroom Things & Food & Drinks (Units 14–15)",40,12,4,10
+3,"Kết nối tri thức","tienganh3","Tiếng Anh 3","e3-c4","Chương 4: Units 16–20 – Pets, Toys, Activities & The Zoo","e3-b10","Lesson 10: My Pets & Our Toys (Units 16–17)",40,12,4,10
+3,"Kết nối tri thức","tienganh3","Tiếng Anh 3","e3-c4","Chương 4: Units 16–20 – Pets, Toys, Activities & The Zoo","e3-b11","Lesson 11: Playing & Outdoor Activities (Units 18–19)",40,12,4,10
+3,"Kết nối tri thức","tienganh3","Tiếng Anh 3","e3-c4","Chương 4: Units 16–20 – Pets, Toys, Activities & The Zoo","e3-b12","Lesson 12: At the Zoo (Unit 20)",40,12,4,10
+3,"Kết nối tri thức","tnxh3","Tự nhiên & Xã hội 3","tn3-c1","Chương 1: Gia đình & Cộng đồng địa phương","tn3-b1","Bài 1: Họ hàng & Ngày kỉ niệm của gia đình",24,7,3,8
+3,"Kết nối tri thức","tnxh3","Tự nhiên & Xã hội 3","tn3-c1","Chương 1: Gia đình & Cộng đồng địa phương","tn3-b2","Bài 2: Phòng tránh hỏa hoạn khi ở nhà",24,7,3,8
+3,"Kết nối tri thức","tnxh3","Tự nhiên & Xã hội 3","tn3-c1","Chương 1: Gia đình & Cộng đồng địa phương","tn3-b3","Bài 3: Hoạt động sản xuất & Tiêu dùng tiết kiệm",24,7,3,8
+3,"Kết nối tri thức","tnxh3","Tự nhiên & Xã hội 3","tn3-c2","Chương 2: Trường học & Giữ vệ sinh an toàn","tn3-b4","Bài 4: Truyền thống & Hoạt động kết nối cộng đồng ở trường",24,7,3,8
+3,"Kết nối tri thức","tnxh3","Tự nhiên & Xã hội 3","tn3-c2","Chương 2: Trường học & Giữ vệ sinh an toàn","tn3-b5","Bài 5: Giữ gìn vệ sinh trường lớp & Khu vực xung quanh",24,7,3,8
+3,"Kết nối tri thức","tnxh3","Tự nhiên & Xã hội 3","tn3-c3","Chương 3: Thực vật, Động vật & Bảo vệ đa dạng sinh học","tn3-b6","Bài 6: Các bộ phận của cây xanh và chức năng",24,7,3,8
+3,"Kết nối tri thức","tnxh3","Tự nhiên & Xã hội 3","tn3-c3","Chương 3: Thực vật, Động vật & Bảo vệ đa dạng sinh học","tn3-b7","Bài 7: Các bộ phận của động vật & Sử dụng hợp lí tài nguyên",24,7,3,8
+3,"Kết nối tri thức","tnxh3","Tự nhiên & Xã hội 3","tn3-c4","Chương 4: Cơ thể người, Sức khỏe & Trái Đất – Bầu trời","tn3-b8","Bài 8: Cơ quan Tiêu hóa, Tuần hoàn và Thần kinh",24,7,3,8
+3,"Kết nối tri thức","tnxh3","Tự nhiên & Xã hội 3","tn3-c4","Chương 4: Cơ thể người, Sức khỏe & Trái Đất – Bầu trời","tn3-b9","Bài 9: Phương hướng, Trái Đất, Mặt Trời và Mặt Trăng",24,7,3,8
+3,"Kết nối tri thức","daoduc3","Đạo đức 3","dd3-c1","Chương 1: Tự hào Tổ quốc, Hàng xóm & Giữ lời hứa","dd3-b1","Bài 1: Chào cờ, Tự hào Tổ quốc & Quan tâm hàng xóm",24,6,3,8
+3,"Kết nối tri thức","daoduc3","Đạo đức 3","dd3-c1","Chương 1: Tự hào Tổ quốc, Hàng xóm & Giữ lời hứa","dd3-b2","Bài 2: Giữ lời hứa với bạn bè và người thân",24,6,3,8
+3,"Kết nối tri thức","daoduc3","Đạo đức 3","dd3-c2","Chương 2: Ham học hỏi, Tích cực & Khám phá bản thân","dd3-b3","Bài 3: Ham học hỏi & Tích cực hoàn thành nhiệm vụ",24,6,3,8
+3,"Kết nối tri thức","daoduc3","Đạo đức 3","dd3-c2","Chương 2: Ham học hỏi, Tích cực & Khám phá bản thân","dd3-b4","Bài 4: Khám phá bản thân & Xử lí bất hòa với bạn bè",24,6,3,8
+3,"Kết nối tri thức","daoduc3","Đạo đức 3","dd3-c3","Chương 3: Tiết kiệm, Bảo vệ môi trường & An toàn giao thông","dd3-b5","Bài 5: Tiết kiệm điện, nước & Bảo vệ môi trường",24,6,3,8
+3,"Kết nối tri thức","daoduc3","Đạo đức 3","dd3-c3","Chương 3: Tiết kiệm, Bảo vệ môi trường & An toàn giao thông","dd3-b6","Bài 6: Tuân thủ quy tắc An toàn giao thông",24,6,3,8
+3,"Kết nối tri thức","tinhoc3","Tin học 3","th3-c1","Chương 1: Thông tin, Quyết định & Khám phá Máy tính","th3-b1","Bài 1: Thông tin và Quyết định",24,6,3,8
+3,"Kết nối tri thức","tinhoc3","Tin học 3","th3-c1","Chương 1: Thông tin, Quyết định & Khám phá Máy tính","th3-b2","Bài 2: Các bộ phận của máy tính & Tư thế ngồi đúng",24,6,3,8
+3,"Kết nối tri thức","tinhoc3","Tin học 3","th3-c2","Chương 2: Gõ bàn phím đúng cách & Quản lí Thư mục","th3-b3","Bài 3: Làm quen bàn phím & Cách đặt tay gõ 10 ngón",24,6,3,8
+3,"Kết nối tri thức","tinhoc3","Tin học 3","th3-c2","Chương 2: Gõ bàn phím đúng cách & Quản lí Thư mục","th3-b4","Bài 4: Thư mục (Folder), Tệp tin (File) & Sắp xếp thông tin",24,6,3,8
+3,"Kết nối tri thức","tinhoc3","Tin học 3","th3-c3","Chương 3: Bài trình chiếu, An toàn Internet & Giải quyết vấn đề","th3-b5","Bài 5: Làm quen bài trình chiếu & An toàn thông tin trên mạng",24,6,3,8
+3,"Kết nối tri thức","tinhoc3","Tin học 3","th3-c3","Chương 3: Bài trình chiếu, An toàn Internet & Giải quyết vấn đề","th3-b6","Bài 6: Chia việc lớn thành các việc nhỏ để giải quyết vấn đề",24,6,3,8
+3,"Kết nối tri thức","congnghe3","Công nghệ 3","cn3-c1","Chương 1: Tự nhiên, Công nghệ & An toàn công nghệ trong nhà","cn3-b1","Bài 1: Tự nhiên và Công nghệ trong đời sống",24,6,3,8
+3,"Kết nối tri thức","congnghe3","Công nghệ 3","cn3-c1","Chương 1: Tự nhiên, Công nghệ & An toàn công nghệ trong nhà","cn3-b2","Bài 2: An toàn với môi trường công nghệ trong gia đình",24,6,3,8
+3,"Kết nối tri thức","congnghe3","Công nghệ 3","cn3-c2","Chương 2: Sử dụng Đèn học, Quạt điện, Máy thu thanh & Ti vi","cn3-b3","Bài 3: Sử dụng đèn học và quạt điện đúng cách",24,6,3,8
+3,"Kết nối tri thức","congnghe3","Công nghệ 3","cn3-c2","Chương 2: Sử dụng Đèn học, Quạt điện, Máy thu thanh & Ti vi","cn3-b4","Bài 4: Sử dụng Máy thu thanh (Ra-đi-ô) và Máy thu hình (Ti vi)",24,6,3,8
+3,"Kết nối tri thức","congnghe3","Công nghệ 3","cn3-c3","Chương 3: Làm đồ dùng học tập, Biển báo & Đồ chơi thủ công","cn3-b5","Bài 5: Quy trình làm đồ dùng học tập & Đồ chơi an toàn",24,6,3,8
+3,"Kết nối tri thức","congnghe3","Công nghệ 3","cn3-c3","Chương 3: Làm đồ dùng học tập, Biển báo & Đồ chơi thủ công","cn3-b6","Bài 6: Làm mô hình Biển báo giao thông",24,6,3,8
 4,"Kết nối tri thức","toan4","Toán 4","t4-c1","Chương 1: Số có nhiều chữ số, Góc & Đơn vị đo","t4-b1","Bài 1: Số có nhiều chữ số & Góc nhọn, góc tù, góc bẹt",5,2,1,5
 4,"Kết nối tri thức","toan4","Toán 4","t4-c1","Chương 1: Số có nhiều chữ số, Góc & Đơn vị đo","t4-b4","Bài 4: Hai đường thẳng vuông góc, song song & Thế kỉ",5,2,1,5
 4,"Kết nối tri thức","toan4","Toán 4","t4-c2","Chương 2: Trung bình cộng, Tổng–Hiệu & Phân số","t4-b2","Bài 2: Tìm số Trung bình cộng & Bài toán Tổng – Hiệu",5,2,1,5
