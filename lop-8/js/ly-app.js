@@ -1,10 +1,10 @@
 (function () {
   const LY_TOPICS = {
-    "klr-ap-suat": "Khối lượng riêng & Áp suất",
-    "moment-luc": "Moment lực & Đòn bẩy",
-    "dien-hoc": "Điện",
-    "nhiet-hoc": "Nhiệt",
-    "ngoai-ct": "Ôn tập/mở rộng (ngoài KHTN 8)"
+    "co-hoc": "Cơ học (Chuyển động, Vận tốc, Lực)",
+    "ap-suat": "Áp suất & Lực đẩy Ác-si-mét",
+    "cong-co-nang": "Công, Công suất & Cơ năng",
+    "nhiet-hoc": "Nhiệt học & Thực hành",
+    "dien-hoc": "Khối lượng riêng, Moment lực & Điện học"
   };
 
   let selectedLessonId = null;

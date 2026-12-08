@@ -1,12 +1,10 @@
 (function () {
   const TIN_TOPICS = {
-    "may-tinh": "Máy tính và cộng đồng (CĐ1)",
-    "mang": "Thông tin trong môi trường số (CĐ2)",
-    "an-toan": "Đạo đức, pháp luật & văn hoá số (CĐ3)",
-    "ung-dung": "Ứng dụng tin học (CĐ4)",
-    "lap-trinh": "Lập trình (CĐ5)",
-    "nghe-nghiep": "Hướng nghiệp với tin học (CĐ6)",
-    "mo-rong": "Ôn tập Tin học 6–7"
+    "may-tinh": "Máy tính & Phần mềm",
+    "mang": "Mạng & Internet",
+    "ung-dung": "Ứng dụng Tin học",
+    "lap-trinh": "Thuật toán & Lập trình",
+    "an-toan": "An toàn thông tin & Đạo đức số"
   };
 
   let selectedTinLessonId = null;

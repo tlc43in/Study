@@ -1,10 +1,10 @@
 (function () {
   const HOA_TOPICS = {
-    "phan-ung": "Phản ứng hoá học & PTHH",
-    "mol": "Mol & tính toán hoá học",
-    "dung-dich": "Dung dịch & nồng độ",
-    "hop-chat": "Acid, base, oxide, muối, phân bón",
-    "nguyen-tu": "Ôn tập KHTN 7 (nguyên tử, CTHH)"
+    "nguyen-tu": "Nguyên tử, CTHH & Hóa trị",
+    "phan-ung": "Phản ứng & PTHH",
+    "mol": "Mol & Tính toán Hóa học",
+    "dung-dich": "Dung dịch & Nồng độ",
+    "hop-chat": "Oxit, Axit, Bazơ, Muối & pH"
   };
 
   let selectedLessonId = null;

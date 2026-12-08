@@ -1,9 +1,9 @@
 (function () {
   const DIA_TOPICS = {
-    "tu-nhien": "Vị trí, địa hình & khoáng sản",
-    "khi-hau-thuy-van": "Khí hậu & thủy văn",
-    "dat-sinh-vat": "Thổ nhưỡng, sinh vật & kĩ năng",
-    "bien-dao-viet-nam": "Biển đảo & Chủ đề chung"
+    "tu-nhien": "Vị trí địa lí & Địa hình",
+    "khi-hau-thuy-van": "Khí hậu & Thủy văn",
+    "dat-sinh-vat": "Đất, Sinh vật & Kỹ năng Địa lí",
+    "dan-cu-kinh-te": "Dân cư & Kinh tế Việt Nam"
   };
 
   let selectedLessonId = null;

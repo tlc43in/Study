@@ -1,15 +1,14 @@
 (function () {
   const TOPIC_NAMES = {
-    "dai-so": "Đa thức & Hằng đẳng thức",
+    "dai-so": "Đại số & Hằng đẳng thức",
     "phan-thuc": "Phân thức đại số",
-    "phuong-trinh": "Phương trình bậc nhất một ẩn",
-    "ham-so-bac-nhat": "Hàm số và đồ thị",
-    "hinh-hoc": "Tứ giác",
-    "ta-let-dong-dang": "Định lí Thalès & Tam giác đồng dạng",
-    "thong-ke": "Dữ liệu và biểu đồ",
-    "xac-suat": "Xác suất của biến cố",
-    "hinh-khong-gian": "Hình khối trong thực tiễn",
-    "ky-nang": "Kĩ năng giải toán"
+    "phuong-trinh": "Phương trình",
+    "bat-phuong-trinh": "Bất phương trình",
+    "hinh-hoc": "Hình học (Tứ giác)",
+    "ta-let-dong-dang": "Ta-lét & Tam giác đồng dạng",
+    "hinh-khong-gian": "Hình không gian",
+    "thong-ke": "Thống kê & Xác suất",
+    "ky-nang": "Kỹ năng giải toán"
   };
 
   let currentRoute = "home";

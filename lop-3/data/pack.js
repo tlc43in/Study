@@ -16,140 +16,364 @@ window.APP_PACK = {
       "curriculum": [
         {
           "id": "t3-c1",
-          "week": "Tuần 1 – 9",
-          "title": "Chương 1: Ôn tập, Bảng nhân và Bảng chia (3, 4, 6, 7, 8, 9)",
-          "topicKey": "bang-nhan-chia",
-          "description": "Ôn tập số đến 1000, cộng trừ có nhớ và làm chủ toàn bộ bảng nhân, bảng chia.",
+          "week": "Tập 1",
+          "title": "Chủ đề 1: Ôn tập và bổ sung",
+          "topicKey": "t3-cd1",
+          "description": "SGK Toán 3 KNTT – Bài 1–8.",
           "lessons": [
             {
-              "id": "t3-b1",
-              "title": "Bài 1: Ôn tập số đến 1000 & Cộng trừ có nhớ",
+              "id": "t3-cd1",
+              "title": "Chủ đề 1: Ôn tập và bổ sung (Bài 1–8)",
+              "sgk": {
+                "bai": [
+                  1,
+                  8
+                ]
+              },
               "objectives": [
-                "Đọc, viết, so sánh được các số có ba chữ số theo hàng trăm, chục, đơn vị.",
-                "Đặt tính rồi tính đúng phép cộng, phép trừ có nhớ trong phạm vi 1000."
+                "Ôn tập đọc, viết, so sánh các số đến 1 000; cộng, trừ có nhớ trong phạm vi 1 000.",
+                "Tìm được thành phần chưa biết trong phép cộng, phép trừ; thuộc bảng nhân, chia 2, 3, 4, 5."
               ],
               "coreKnowledge": [
                 "<strong>Cấu tạo số:</strong> Số có 3 chữ số gồm hàng <strong>trăm</strong>, hàng <strong>chục</strong>, hàng <strong>đơn vị</strong>. Ví dụ: $458 = 400 + 50 + 8$.",
                 "<strong>So sánh:</strong> So sánh từ hàng lớn nhất (trăm $\\rightarrow$ chục $\\rightarrow$ đơn vị).",
-                "<strong>Đặt tính:</strong> Viết các chữ số cùng hàng thẳng cột với nhau, tính từ phải sang trái (từ hàng đơn vị)."
+                "<strong>Đặt tính:</strong> Viết các chữ số cùng hàng thẳng cột với nhau, tính từ phải sang trái (từ hàng đơn vị).",
+                "<strong>Tìm thành phần (Bài 3):</strong> số hạng = tổng − số hạng kia; số bị trừ = hiệu + số trừ; số trừ = số bị trừ − hiệu.",
+                "<strong>Bảng nhân, bảng chia 3 và 4 (Bài 5–6):</strong> ví dụ $3 \\times 7 = 21$ nên $21 : 3 = 7$; $4 \\times 8 = 32$ nên $32 : 4 = 8$."
               ],
               "realLife": "Đọc số trang sách (trang 125), đếm số bước chân mỗi ngày (850 bước) hoặc tính tiền mua đồ dùng học tập.",
               "simpleExplain": "Khi cộng hai số, nếu hàng đơn vị cộng lại bằng 10 trở lên thì viết chữ số hàng đơn vị và 'nhớ 1' sang hàng chục.",
               "advancedAnalysis": "Tìm thành phần chưa biết: Muốn tìm số hạng chưa biết, lấy tổng trừ đi số hạng đã biết; muốn tìm số bị trừ, lấy hiệu cộng với số trừ.",
               "quickCheck": {
-                "question": "Kết quả của phép tính $368 + 245$ là:",
+                "question": "Tìm $x$, biết $x - 125 = 340$.",
                 "options": [
-                  "603",
-                  "613",
-                  "513",
-                  "612"
+                  "$x = 465$",
+                  "$x = 215$",
+                  "$x = 365$",
+                  "$x = 475$"
                 ],
-                "answerIndex": 1,
-                "explain": "$8 + 5 = 13$ viết 3 nhớ 1; $6 + 4 + 1 = 11$ viết 1 nhớ 1; $3 + 2 + 1 = 6$. Kết quả là $613$."
-              }
-            },
-            {
-              "id": "t3-b2",
-              "title": "Bài 2: Bảng nhân, Bảng chia & Gấp/Giảm một số đi nhiều lần",
-              "objectives": [
-                "Thuộc và vận dụng nhanh bảng nhân, bảng chia 3, 4, 6, 7, 8, 9.",
-                "Giải được bài toán gấp một số lên nhiều lần và giảm một số đi nhiều lần."
-              ],
-              "coreKnowledge": [
-                "<strong>Gấp một số lên nhiều lần:</strong> Lấy số đó <strong>nhân</strong> với số lần. Ví dụ: Gấp 7 lên 4 lần được $7 \\times 4 = 28$.",
-                "<strong>Giảm một số đi nhiều lần:</strong> Lấy số đó <strong>chia</strong> cho số lần. Ví dụ: Giảm 36 đi 6 lần được $36 : 6 = 6$.",
-                "<strong>Mối liên hệ:</strong> Từ $7 \\times 8 = 56$ suy ra ngay $56 : 7 = 8$ và $56 : 8 = 7$."
-              ],
-              "realLife": "Một hộp có 6 cái bút chì, 4 hộp như thế có $6 \\times 4 = 24$ cái bút chì.",
-              "simpleExplain": "'Gấp lên' thì làm phép nhân ($\\times$), còn 'giảm đi' thì làm phép chia ($:$).",
-              "advancedAnalysis": "Phân biệt 'nhiều hơn 4 đơn vị' ($+4$) với 'gấp 4 lần' ($\\times 4$) để không nhầm lẫn khi giải toán có lời văn.",
-              "quickCheck": {
-                "question": "Lan có 8 bông hoa, số hoa của Mai gấp 3 lần số hoa của Lan. Mai có bao nhiêu bông hoa?",
-                "options": [
-                  "32 bông hoa",
-                  "11 bông hoa",
-                  "5 bông hoa",
-                  "24 bông hoa"
-                ],
-                "answerIndex": 3,
-                "explain": "Gấp 3 lần nên lấy $8 \\times 3 = 24$ (bông hoa)."
+                "answerIndex": 0,
+                "explain": "Số bị trừ = hiệu + số trừ: $340 + 125 = 465$."
               }
             }
           ]
         },
         {
           "id": "t3-c2",
-          "week": "Tuần 10 – 18",
-          "title": "Chương 2: Nhân chia trong phạm vi 1000 & Biểu thức",
-          "topicKey": "bieu-thuc-nhan-chia",
-          "description": "Nhân số có 2, 3 chữ số với số có 1 chữ số; chia cho số có 1 chữ số và tính giá trị biểu thức.",
+          "week": "Tập 1",
+          "title": "Chủ đề 2: Bảng nhân, bảng chia",
+          "topicKey": "t3-cd2",
+          "description": "SGK Toán 3 KNTT – Bài 9–15.",
           "lessons": [
             {
-              "id": "t3-b3",
-              "title": "Bài 3: Tính giá trị biểu thức số",
+              "id": "t3-cd2",
+              "title": "Chủ đề 2: Bảng nhân, bảng chia (Bài 9–15)",
+              "sgk": {
+                "bai": [
+                  9,
+                  15
+                ]
+              },
               "objectives": [
-                "Nhớ đúng quy tắc thứ tự thực hiện phép tính trong biểu thức.",
-                "Tính đúng giá trị biểu thức có dấu ngoặc và không có dấu ngoặc."
+                "Thuộc bảng nhân, bảng chia 6, 7, 8, 9.",
+                "Tìm thành phần trong phép nhân, phép chia; nhận biết và tìm \"một phần mấy\" của một số."
               ],
               "coreKnowledge": [
-                "<strong>Chỉ có $+$ và $-$ (hoặc chỉ có $\\times$ và $:$):</strong> Thực hiện từ <strong>trái sang phải</strong>.",
-                "<strong>Có cả $\\times, :$ và $+, -$:</strong> Thực hiện <strong>nhân, chia trước</strong>; <strong>cộng, trừ sau</strong>.",
-                "<strong>Có dấu ngoặc $(~)$:</strong> Thực hiện phép tính <strong>trong ngoặc trước</strong>."
+                "<strong>Bảng nhân, chia 6, 7, 8, 9 (Bài 9–12):</strong> phép chia là phép tính ngược của phép nhân: $7 \\times 8 = 56 \\Rightarrow 56 : 8 = 7$ và $56 : 7 = 8$.",
+                "<strong>Tìm thành phần (Bài 13):</strong> thừa số = tích : thừa số kia; số bị chia = thương $\\times$ số chia; số chia = số bị chia : thương.",
+                "<strong>Một phần mấy (Bài 14):</strong> muốn tìm $\\frac{1}{4}$ của 24 ta lấy $24 : 4 = 6$."
               ],
-              "realLife": "Tính tổng tiền mua 2 quyển vở giá 8.000 đồng/quyển và 1 cây bút giá 5.000 đồng: $8000 \\times 2 + 5000 = 21000$ đồng.",
-              "simpleExplain": "Nhớ câu thần chú: 'Trong ngoặc trước, nhân chia trước, cộng trừ sau, cùng cấp từ trái sang phải'.",
-              "advancedAnalysis": "Có thể vận dụng tính chất giao hoán và kết hợp để nhóm các số tròn chục, tròn trăm giúp tính nhẩm nhanh.",
+              "realLife": "Chia đều 36 cái kẹo cho 6 bạn, mỗi bạn được $36 : 6 = 6$ cái; $\\frac{1}{6}$ số kẹo là 6 cái.",
+              "simpleExplain": "Thuộc bảng nhân thì suy ra được bảng chia: nhân ngược lại là chia.",
+              "advancedAnalysis": "Dùng tính chất giao hoán $a \\times b = b \\times a$ để nhớ nhanh: biết $6 \\times 9$ thì biết $9 \\times 6$.",
               "quickCheck": {
-                "question": "Giá trị của biểu thức $24 + 16 : 4$ là:",
+                "question": "$\\frac{1}{7}$ của 42 kg là bao nhiêu ki-lô-gam?",
                 "options": [
-                  "30",
-                  "10",
-                  "28",
-                  "20"
+                  "7 kg",
+                  "6 kg",
+                  "35 kg",
+                  "49 kg"
                 ],
-                "answerIndex": 2,
-                "explain": "Làm phép chia trước: $16 : 4 = 4$, sau đó $24 + 4 = 28$."
-              }
-            },
-            {
-              "id": "t3-b4",
-              "title": "Bài 4: Phép chia hết và Phép chia có dư",
-              "objectives": [
-                "Thực hiện được phép chia số có 2, 3 chữ số cho số có 1 chữ số.",
-                "Nhận biết quy tắc số dư luôn bé hơn số chia."
-              ],
-              "coreKnowledge": [
-                "<strong>Phép chia hết:</strong> Số dư bằng $0$. Ví dụ: $48 : 6 = 8$.",
-                "<strong>Phép chia có dư:</strong> Số dư khác $0$ và <strong>số dư luôn bé hơn số chia</strong>.",
-                "<strong>Kiểm tra lại:</strong> $\\text{Số bị chia} = \\text{Thương} \\times \\text{Số chia} + \\text{Số dư}$."
-              ],
-              "realLife": "Có 29 bạn học sinh đi đò, mỗi đò chở được tối đa 6 bạn. Vì $29 : 6 = 4$ (dư 5) nên cần ít nhất $4 + 1 = 5$ chiếc đò.",
-              "simpleExplain": "Chia hết là chia đều không thừa cái nào. Chia có dư là chia xong vẫn còn thừa một ít (và phần thừa luôn ít hơn số người được chia).",
-              "advancedAnalysis": "Trong phép chia cho 7, số dư lớn nhất có thể là 6.",
-              "quickCheck": {
-                "question": "Phép chia $38 : 5$ có thương và số dư là:",
-                "options": [
-                  "Thương 7, dư 3",
-                  "Thương 6, dư 8",
-                  "Thương 7, dư 2",
-                  "Thương 8, dư 2"
-                ],
-                "answerIndex": 0,
-                "explain": "$7 \\times 5 = 35$, $38 - 35 = 3$ (bé hơn 5). Vậy thương là 7, dư 3."
+                "answerIndex": 1,
+                "explain": "$42 : 7 = 6$ (kg)."
               }
             }
           ]
         },
         {
           "id": "t3-c3",
-          "week": "Tuần 19 – 26",
-          "title": "Chương 3: Hình học phẳng, Khối hình, Chu vi – Diện tích & Một phần mấy",
-          "topicKey": "chu-vi-dien-tich",
-          "description": "Một phần mấy (1/2 đến 1/9), góc vuông – góc không vuông, hình tròn, khối lập phương/hộp chữ nhật, chu vi và diện tích.",
+          "week": "Tập 1",
+          "title": "Chủ đề 3: Làm quen với hình phẳng, hình khối",
+          "topicKey": "t3-cd3",
+          "description": "SGK Toán 3 KNTT – Bài 16–22.",
           "lessons": [
             {
-              "id": "t3-b5",
-              "title": "Bài 5: Chu vi và Diện tích Hình chữ nhật, Hình vuông",
+              "id": "t3-cd3",
+              "title": "Chủ đề 3: Làm quen với hình phẳng, hình khối (Bài 16–22)",
+              "sgk": {
+                "bai": [
+                  16,
+                  22
+                ]
+              },
+              "objectives": [
+                "Nhận biết điểm ở giữa, trung điểm của đoạn thẳng; tâm, bán kính, đường kính hình tròn.",
+                "Nhận biết góc vuông, góc không vuông; hình tam giác, tứ giác, hình chữ nhật, hình vuông; khối lập phương, khối hộp chữ nhật."
+              ],
+              "coreKnowledge": [
+                "<strong>Trung điểm (Bài 16):</strong> M là trung điểm của AB khi M nằm giữa A, B và $MA = MB$.",
+                "<strong>Hình tròn (Bài 17):</strong> đường kính dài gấp 2 lần bán kính; vẽ đường tròn bằng com-pa.",
+                "<strong>Góc (Bài 18):</strong> dùng ê-ke để kiểm tra góc vuông.",
+                "<strong>Hình chữ nhật, hình vuông (Bài 19):</strong> có 4 góc vuông; hình vuông có 4 cạnh bằng nhau.",
+                "<strong>Khối lập phương, khối hộp chữ nhật (Bài 21):</strong> có 8 đỉnh, 12 cạnh, 6 mặt."
+              ],
+              "realLife": "Góc bàn học, góc quyển vở là góc vuông; hộp phấn có dạng khối hộp chữ nhật; con xúc xắc có dạng khối lập phương.",
+              "simpleExplain": "Trung điểm chia đoạn thẳng thành hai phần bằng nhau; bán kính bằng một nửa đường kính.",
+              "advancedAnalysis": "Khối lập phương là khối hộp chữ nhật đặc biệt có các cạnh bằng nhau.",
+              "quickCheck": {
+                "question": "Hình tròn có bán kính 5 cm thì đường kính dài bao nhiêu?",
+                "options": [
+                  "5 cm",
+                  "15 cm",
+                  "10 cm",
+                  "25 cm"
+                ],
+                "answerIndex": 2,
+                "explain": "Đường kính gấp 2 lần bán kính: $5 \\times 2 = 10$ (cm)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "t3-c4",
+          "week": "Tập 1",
+          "title": "Chủ đề 4: Phép nhân, phép chia trong phạm vi 100",
+          "topicKey": "t3-cd4",
+          "description": "SGK Toán 3 KNTT – Bài 23–29.",
+          "lessons": [
+            {
+              "id": "t3-cd4",
+              "title": "Chủ đề 4: Phép nhân, phép chia trong phạm vi 100 (Bài 23–29)",
+              "sgk": {
+                "bai": [
+                  23,
+                  29
+                ]
+              },
+              "objectives": [
+                "Nhân, chia số có hai chữ số với (cho) số có một chữ số; nhận biết phép chia có dư.",
+                "Gấp một số lên một số lần, giảm một số đi một số lần; giải bài toán bằng hai bước tính."
+              ],
+              "coreKnowledge": [
+                "<strong>Phép chia hết:</strong> Số dư bằng $0$. Ví dụ: $48 : 6 = 8$.",
+                "<strong>Phép chia có dư:</strong> Số dư khác $0$ và <strong>số dư luôn bé hơn số chia</strong>.",
+                "<strong>Kiểm tra lại:</strong> $\\text{Số bị chia} = \\text{Thương} \\times \\text{Số chia} + \\text{Số dư}$.",
+                "<strong>Gấp, giảm (Bài 24, 27):</strong> gấp một số lên n lần thì nhân với n; giảm một số đi n lần thì chia cho n.",
+                "<strong>Bài toán hai bước tính (Bài 28):</strong> bước 1 tìm số trung gian, bước 2 tìm kết quả; ví dụ 54 cái bánh xếp đều 6 hộp, 4 hộp có $54 : 6 \\times 4 = 36$ cái."
+              ],
+              "realLife": "Có 29 bạn học sinh đi đò, mỗi đò chở được tối đa 6 bạn. Vì $29 : 6 = 4$ (dư 5) nên cần ít nhất $4 + 1 = 5$ chiếc đò.",
+              "simpleExplain": "Chia hết là chia đều không thừa cái nào. Chia có dư là chia xong vẫn còn thừa một ít (và phần thừa luôn ít hơn số người được chia).",
+              "advancedAnalysis": "Trong phép chia cho 7, số dư lớn nhất có thể là 6.",
+              "quickCheck": {
+                "question": "Số dư trong phép chia $47 : 5$ là:",
+                "options": [
+                  "7",
+                  "9",
+                  "5",
+                  "2"
+                ],
+                "answerIndex": 3,
+                "explain": "$47 = 5 \\times 9 + 2$, số dư là 2 (nhỏ hơn số chia 5)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "t3-c5",
+          "week": "Tập 1",
+          "title": "Chủ đề 5: Một số đơn vị đo độ dài, khối lượng, dung tích, nhiệt độ",
+          "topicKey": "t3-cd5",
+          "description": "SGK Toán 3 KNTT – Bài 30–35.",
+          "lessons": [
+            {
+              "id": "t3-cd5",
+              "title": "Chủ đề 5: Một số đơn vị đo độ dài, khối lượng, dung tích, nhiệt độ (Bài 30–35)",
+              "sgk": {
+                "bai": [
+                  30,
+                  35
+                ]
+              },
+              "objectives": [
+                "Nhận biết và sử dụng các đơn vị mi-li-mét (mm), gam (g), mi-li-lít (ml), độ C (°C).",
+                "Đổi đơn vị đơn giản và ước lượng số đo trong thực tế."
+              ],
+              "coreKnowledge": [
+                "<strong>Mi-li-mét (Bài 30):</strong> $1\\text{ cm} = 10\\text{ mm}$; $1\\text{ m} = 1\\,000\\text{ mm}$.",
+                "<strong>Gam (Bài 31):</strong> $1\\text{ kg} = 1\\,000\\text{ g}$.",
+                "<strong>Mi-li-lít (Bài 32):</strong> $1\\text{ l} = 1\\,000\\text{ ml}$.",
+                "<strong>Nhiệt độ (Bài 33):</strong> đo bằng nhiệt kế, đơn vị độ C (°C); nhiệt độ cơ thể người khoẻ mạnh khoảng $37^\\circ\\text{C}$."
+              ],
+              "realLife": "Hộp sữa ghi 180 ml; gói kẹo ghi 200 g; bản tin thời tiết báo Hà Nội $25^\\circ\\text{C}$.",
+              "simpleExplain": "mm đo vật rất nhỏ, g cân vật nhẹ, ml đong lượng nước ít, °C cho biết nóng hay lạnh.",
+              "advancedAnalysis": "Khi đổi đơn vị lớn sang đơn vị nhỏ thì nhân (cm → mm nhân 10, kg → g nhân 1 000).",
+              "quickCheck": {
+                "question": "$4\\text{ cm} = \\dots\\text{ mm}$",
+                "options": [
+                  "40 mm",
+                  "4 mm",
+                  "400 mm",
+                  "14 mm"
+                ],
+                "answerIndex": 0,
+                "explain": "$1\\text{ cm} = 10\\text{ mm}$ nên $4\\text{ cm} = 40\\text{ mm}$."
+              }
+            }
+          ]
+        },
+        {
+          "id": "t3-c6",
+          "week": "Tập 1",
+          "title": "Chủ đề 6: Phép nhân, phép chia trong phạm vi 1 000",
+          "topicKey": "t3-cd6",
+          "description": "SGK Toán 3 KNTT – Bài 36–40.",
+          "lessons": [
+            {
+              "id": "t3-cd6",
+              "title": "Chủ đề 6: Phép nhân, phép chia trong phạm vi 1 000 (Bài 36–40)",
+              "sgk": {
+                "bai": [
+                  36,
+                  40
+                ]
+              },
+              "objectives": [
+                "Nhân, chia số có ba chữ số với (cho) số có một chữ số.",
+                "Tính giá trị biểu thức số; so sánh số lớn gấp mấy lần số bé."
+              ],
+              "coreKnowledge": [
+                "<strong>Chỉ có $+$ và $-$ (hoặc chỉ có $\\times$ và $:$):</strong> Thực hiện từ <strong>trái sang phải</strong>.",
+                "<strong>Có cả $\\times, :$ và $+, -$:</strong> Thực hiện <strong>nhân, chia trước</strong>; <strong>cộng, trừ sau</strong>.",
+                "<strong>Có dấu ngoặc $(~)$:</strong> Thực hiện phép tính <strong>trong ngoặc trước</strong>.",
+                "<strong>So sánh gấp mấy lần (Bài 39):</strong> lấy số lớn chia cho số bé; ví dụ 24 gấp $24 : 6 = 4$ lần 6."
+              ],
+              "realLife": "Tính tổng tiền mua 2 quyển vở giá 8.000 đồng/quyển và 1 cây bút giá 5.000 đồng: $8000 \\times 2 + 5000 = 21000$ đồng.",
+              "simpleExplain": "Nhớ câu thần chú: 'Trong ngoặc trước, nhân chia trước, cộng trừ sau, cùng cấp từ trái sang phải'.",
+              "advancedAnalysis": "Có thể vận dụng tính chất giao hoán và kết hợp để nhóm các số tròn chục, tròn trăm giúp tính nhẩm nhanh.",
+              "quickCheck": {
+                "question": "Số 35 gấp mấy lần số 7?",
+                "options": [
+                  "7 lần",
+                  "5 lần",
+                  "28 lần",
+                  "42 lần"
+                ],
+                "answerIndex": 1,
+                "explain": "$35 : 7 = 5$, vậy 35 gấp 5 lần 7."
+              }
+            }
+          ]
+        },
+        {
+          "id": "t3-c7",
+          "week": "Tập 1",
+          "title": "Chủ đề 7: Ôn tập học kì 1",
+          "topicKey": "t3-cd7",
+          "description": "SGK Toán 3 KNTT – Bài 41–44.",
+          "lessons": [
+            {
+              "id": "t3-cd7",
+              "title": "Chủ đề 7: Ôn tập học kì 1 (Bài 41–44)",
+              "sgk": {
+                "bai": [
+                  41,
+                  44
+                ]
+              },
+              "objectives": [
+                "Ôn tập phép nhân, phép chia trong phạm vi 100, 1 000; biểu thức số; hình học và đo lường."
+              ],
+              "coreKnowledge": [
+                "<strong>Ôn phép tính:</strong> bảng nhân, chia 2–9; nhân, chia số có hai, ba chữ số với số có một chữ số.",
+                "<strong>Ôn biểu thức:</strong> nhân, chia trước; cộng, trừ sau; có ngoặc thì tính trong ngoặc trước.",
+                "<strong>Ôn hình học, đo lường:</strong> trung điểm, hình tròn, góc vuông; mm, g, ml, °C."
+              ],
+              "realLife": "Làm đề ôn tập theo từng mạch, ghi lại lỗi sai để luyện thêm.",
+              "simpleExplain": "Ôn tập là gom lại các kiến thức đã học trong học kì 1.",
+              "advancedAnalysis": "Khi làm bài, kiểm tra lại bằng phép tính ngược (nhân lại để thử phép chia).",
+              "quickCheck": {
+                "question": "Giá trị của biểu thức $(36 + 14) : 5$ là:",
+                "options": [
+                  "38",
+                  "16",
+                  "10",
+                  "50"
+                ],
+                "answerIndex": 2,
+                "explain": "Tính trong ngoặc trước: $50 : 5 = 10$."
+              }
+            }
+          ]
+        },
+        {
+          "id": "t3-c8",
+          "week": "Tập 2",
+          "title": "Chủ đề 8: Các số đến 10 000",
+          "topicKey": "t3-cd8",
+          "description": "SGK Toán 3 KNTT – Bài 45–49.",
+          "lessons": [
+            {
+              "id": "t3-cd8",
+              "title": "Chủ đề 8: Các số đến 10 000 (Bài 45–49)",
+              "sgk": {
+                "bai": [
+                  45,
+                  49
+                ]
+              },
+              "objectives": [
+                "Đọc, viết, so sánh các số có bốn chữ số; số 10 000.",
+                "Làm quen với chữ số La Mã; làm tròn số đến hàng chục, hàng trăm."
+              ],
+              "coreKnowledge": [
+                "<strong>Số có bốn chữ số (Bài 45):</strong> gồm hàng nghìn, trăm, chục, đơn vị; ví dụ $4\\,705 = 4\\,000 + 700 + 5$.",
+                "<strong>So sánh (Bài 46):</strong> so sánh từ hàng nghìn.",
+                "<strong>Chữ số La Mã (Bài 47):</strong> I = 1, V = 5, X = 10; ví dụ IV = 4, IX = 9, XII = 12, XX = 20.",
+                "<strong>Làm tròn (Bài 48):</strong> chữ số hàng sau nhỏ hơn 5 thì làm tròn xuống, từ 5 trở lên thì làm tròn lên; ví dụ 1 247 làm tròn đến hàng trăm là 1 200."
+              ],
+              "realLife": "Mặt đồng hồ dùng chữ số La Mã; số tiền ước lượng thường được làm tròn.",
+              "simpleExplain": "Chữ số La Mã ghép bằng I, V, X; số nhỏ đứng trước số lớn là trừ (IV = 5 − 1).",
+              "advancedAnalysis": "Làm tròn giúp ước lượng nhanh kết quả phép tính.",
+              "quickCheck": {
+                "question": "Số IX viết bằng chữ số La Mã là số nào?",
+                "options": [
+                  "11",
+                  "4",
+                  "6",
+                  "9"
+                ],
+                "answerIndex": 3,
+                "explain": "I đứng trước X nghĩa là $10 - 1 = 9$."
+              }
+            }
+          ]
+        },
+        {
+          "id": "t3-c9",
+          "week": "Tập 2",
+          "title": "Chủ đề 9: Chu vi, diện tích một số hình phẳng",
+          "topicKey": "t3-cd9",
+          "description": "SGK Toán 3 KNTT – Bài 50–53.",
+          "lessons": [
+            {
+              "id": "t3-cd9",
+              "title": "Chủ đề 9: Chu vi, diện tích một số hình phẳng (Bài 50–53)",
+              "sgk": {
+                "bai": [
+                  50,
+                  53
+                ]
+              },
               "objectives": [
                 "Tính được chu vi và diện tích hình chữ nhật, hình vuông cùng đơn vị đo.",
                 "Phân biệt rõ đơn vị đo độ dài (cm, m) và đơn vị đo diện tích ($\\text{cm}^2$)."
@@ -165,117 +389,320 @@ window.APP_PACK = {
               "quickCheck": {
                 "question": "Một hình chữ nhật có chiều dài $8\\text{ cm}$, chiều rộng $5\\text{ cm}$. Diện tích hình chữ nhật đó là:",
                 "options": [
+                  "$40\\text{ cm}^2$",
                   "$13\\text{ cm}^2$",
                   "$26\\text{ cm}^2$",
-                  "$40\\text{ cm}^2$",
                   "$40\\text{ cm}$"
                 ],
-                "answerIndex": 2,
+                "answerIndex": 0,
                 "explain": "Diện tích hình chữ nhật $= 8 \\times 5 = 40\\text{ cm}^2$."
               }
-            },
-            {
-              "id": "t3-b9",
-              "title": "Bài 6: Một phần mấy, Góc vuông, Hình tròn & Khối hình",
-              "objectives": [
-                "Nhận biết được một phần hai ($\\frac{1}{2}$) đến một phần chín ($\\frac{1}{9}$) của một hình hoặc một nhóm đồ vật.",
-                "Nhận biết góc vuông, góc không vuông bằng ê-ke; tâm, bán kính, đường kính hình tròn; đỉnh, cạnh, mặt của khối lập phương, khối hộp chữ nhật."
-              ],
-              "coreKnowledge": [
-                "<strong>Một phần mấy:</strong> Chia hình thành $n$ phần bằng nhau, lấy 1 phần được $\\frac{1}{n}$ hình (ví dụ $\\frac{1}{2}, \\frac{1}{3}, \\dots, \\frac{1}{9}$).",
-                "<strong>Hình tròn:</strong> Đường kính dài gấp <strong>2 lần</strong> bán kính ($d = 2 \\times r$); tâm $O$ là trung điểm của đường kính.",
-                "<strong>Khối lập phương & Khối hộp chữ nhật:</strong> Đều có <strong>8 đỉnh, 12 cạnh, 6 mặt</strong>."
-              ],
-              "realLife": "Chia chiếc bánh pizza thành 8 miếng bằng nhau thì mỗi miếng là $\\frac{1}{8}$ chiếc bánh; bánh xe đạp có nan hoa nối từ tâm ra vành bánh là bán kính.",
-              "simpleExplain": "Muốn tìm $\\frac{1}{4}$ của 20 cái kẹo, ta chỉ cần chia đều 20 cái kẹo cho 4 phần ($20 : 4 = 5$ cái kẹo).",
-              "advancedAnalysis": "Dùng thước ê-ke để kiểm tra góc vuông: đặt đỉnh góc vuông của ê-ke trùng đỉnh góc, nếu hai cạnh góc trùng hai cạnh ê-ke thì đó là góc vuông.",
-              "quickCheck": {
-                "question": "Một hình tròn có bán kính $6\\text{ cm}$. Độ dài đường kính của hình tròn đó là:",
-                "options": [
-                  "$3\\text{ cm}$",
-                  "$12\\text{ cm}$",
-                  "$8\\text{ cm}$",
-                  "$18\\text{ cm}$"
-                ],
-                "answerIndex": 1,
-                "explain": "Đường kính gấp 2 lần bán kính: $6 \\times 2 = 12\\text{ cm}$."
-              }
             }
           ]
         },
         {
-          "id": "t3-c5",
-          "week": "Tuần 27 – 35",
-          "title": "Chương 4: Các số đến 100.000, Phép tính & Đơn vị đo lường",
-          "topicKey": "so-100000-do-luong",
-          "description": "Đọc viết so sánh các số đến 100.000, phép cộng trừ nhân chia, đơn vị đo (mm, g, ml), xem đồng hồ và tiền Việt Nam.",
+          "id": "t3-c10",
+          "week": "Tập 2",
+          "title": "Chủ đề 10: Cộng, trừ, nhân, chia trong phạm vi 10 000",
+          "topicKey": "t3-cd10",
+          "description": "SGK Toán 3 KNTT – Bài 54–58.",
           "lessons": [
             {
-              "id": "t3-b10",
-              "title": "Bài 7: Các số đến 100.000 & Cộng, trừ, nhân, chia",
+              "id": "t3-cd10",
+              "title": "Chủ đề 10: Cộng, trừ, nhân, chia trong phạm vi 10 000 (Bài 54–58)",
+              "sgk": {
+                "bai": [
+                  54,
+                  58
+                ]
+              },
               "objectives": [
-                "Đọc, viết, phân tích cấu tạo thập phân và so sánh các số trong phạm vi 100.000.",
-                "Thực hiện phép cộng, trừ có nhớ và nhân, chia số có đến 5 chữ số cho số có 1 chữ số."
+                "Đặt tính rồi tính cộng, trừ các số trong phạm vi 10 000.",
+                "Nhân, chia số có bốn chữ số với (cho) số có một chữ số."
               ],
               "coreKnowledge": [
-                "<strong>Các hàng từ phải sang trái:</strong> Đơn vị, Chục, Trăm, Nghìn, Chục nghìn ($10\\,000 = 10$ nghìn).",
-                "<strong>Làm tròn số:</strong> Làm tròn đến hàng chục, hàng trăm, hàng nghìn dựa vào chữ số ngay bên phải (từ 5 trở lên làm tròn lên, dưới 5 làm tròn xuống).",
-                "<strong>Chữ số La Mã:</strong> I (1), V (5), X (10) dùng đọc giờ trên mặt đồng hồ hoặc số thứ tự chương."
+                "<strong>Cộng, trừ (Bài 54–55):</strong> đặt tính thẳng hàng, tính từ phải sang trái, nhớ sang hàng liền trước.",
+                "<strong>Nhân (Bài 56):</strong> nhân lần lượt từ hàng đơn vị; ví dụ $2\\,104 \\times 4 = 8\\,416$.",
+                "<strong>Chia (Bài 57):</strong> chia lần lượt từ hàng cao nhất; ví dụ $6\\,824 : 4 = 1\\,706$."
               ],
-              "realLife": "Đọc giá tiền một quyển sách ($35\\,000$ đồng) hay quãng đường từ Hà Nội vào Đà Nẵng (khoảng $765\\,000\\text{ m}$).",
-              "simpleExplain": "Số có 5 chữ số thì cứ đếm đủ 3 chữ số từ phải sang trái (nghìn) rồi đọc phần chục nghìn – nghìn trước.",
-              "advancedAnalysis": "Khi so sánh hai số tự nhiên, số nào có nhiều chữ số hơn thì lớn hơn; nếu bằng số chữ số thì so sánh từng cặp chữ số từ trái sang phải.",
+              "realLife": "Tính tổng số trang của nhiều cuốn sách, chia đều số vở cho các lớp.",
+              "simpleExplain": "Đặt tính cẩn thận, viết các chữ số cùng hàng thẳng cột.",
+              "advancedAnalysis": "Thử lại phép chia bằng phép nhân: thương $\\times$ số chia + số dư = số bị chia.",
               "quickCheck": {
-                "question": "Số liền sau của số $49\\,999$ là:",
+                "question": "$1\\,205 \\times 3 = ?$",
                 "options": [
-                  "$50\\,000$",
-                  "$49\\,998$",
-                  "$40\\,000$",
-                  "$59\\,999$"
+                  "3 605",
+                  "3 615",
+                  "3 515",
+                  "1 208"
                 ],
-                "answerIndex": 0,
-                "explain": "$49\\,999 + 1 = 50\\,000$."
-              }
-            },
-            {
-              "id": "t3-b11",
-              "title": "Bài 8: Đơn vị đo (mm, g, ml), Xem đồng hồ & Tiền Việt Nam",
-              "objectives": [
-                "Chuyển đổi đúng các đơn vị độ dài ($\\text{m, dm, cm, mm}$), khối lượng ($\\text{kg, g}$), dung tích ($\\text{l, ml}$) và nhiệt độ ($^\\circ\\text{C}$).",
-                "Đọc chính xác giờ trên đồng hồ (tính đến từng phút) và tính toán tiền Việt Nam khi mua sắm."
-              ],
-              "coreKnowledge": [
-                "<strong>Độ dài:</strong> $1\\text{ km} = 1000\\text{ m}$; $1\\text{ m} = 10\\text{ dm} = 100\\text{ cm} = 1000\\text{ mm}$; $1\\text{ cm} = 10\\text{ mm}$.",
-                "<strong>Khối lượng & Dung tích:</strong> $1\\text{ kg} = 1000\\text{ g}$; $1\\text{ lít} = 1000\\text{ ml}$.",
-                "<strong>Xem đồng hồ:</strong> Kim ngắn chỉ giờ, kim dài chỉ phút (mỗi số trên mặt đồng hồ tương ứng 5 phút)."
-              ],
-              "realLife": "Đo bề dày quyển sách bằng milimét (mm), xem dung tích hộp sữa $180\\text{ ml}$, cân gói bánh $250\\text{ g}$ và tính tiền thừa khi đi siêu thị.",
-              "simpleExplain": "Nhớ nhanh bộ ba 'nghìn': $1\\text{ km} = 1000\\text{ m}$, $1\\text{ kg} = 1000\\text{ g}$, $1\\text{ lít} = 1000\\text{ ml}$!",
-              "advancedAnalysis": "Đọc giờ kém: ví dụ 7 giờ 50 phút còn đọc là 8 giờ kém 10 phút ($60 - 50 = 10$).",
-              "quickCheck": {
-                "question": "Một chai nước khoáng có dung tích $1\\text{ lít}$. Đổ ra cốc $350\\text{ ml}$ thì trong chai còn lại bao nhiêu mililít nước?",
-                "options": [
-                  "$750\\text{ ml}$",
-                  "$550\\text{ ml}$",
-                  "$650\\text{ ml}$",
-                  "$350\\text{ ml}$"
-                ],
-                "answerIndex": 2,
-                "explain": "Đổi $1\\text{ lít} = 1000\\text{ ml}$. Số nước còn lại là $1000 - 350 = 650\\text{ ml}$."
+                "answerIndex": 1,
+                "explain": "$5 \\times 3 = 15$ viết 5 nhớ 1; $0 \\times 3 + 1 = 1$; $2 \\times 3 = 6$; $1 \\times 3 = 3$ → 3 615."
               }
             }
           ]
         },
         {
-          "id": "t3-c4",
-          "week": "Chuyên đề Nâng cao",
-          "title": "Chương 5: Chuyên đề Toán Nâng Cao & Bồi dưỡng HSG Lớp 3",
+          "id": "t3-c11",
+          "week": "Tập 2",
+          "title": "Chủ đề 11: Các số đến 100 000",
+          "topicKey": "t3-cd11",
+          "description": "SGK Toán 3 KNTT – Bài 59–62.",
+          "lessons": [
+            {
+              "id": "t3-cd11",
+              "title": "Chủ đề 11: Các số đến 100 000 (Bài 59–62)",
+              "sgk": {
+                "bai": [
+                  59,
+                  62
+                ]
+              },
+              "objectives": [
+                "Đọc, viết, so sánh các số có năm chữ số; số 100 000.",
+                "Làm tròn số đến hàng nghìn, hàng chục nghìn."
+              ],
+              "coreKnowledge": [
+                "<strong>Số có năm chữ số (Bài 59):</strong> gồm hàng chục nghìn, nghìn, trăm, chục, đơn vị; ví dụ $72\\,508$ đọc là bảy mươi hai nghìn năm trăm linh tám.",
+                "<strong>So sánh (Bài 60):</strong> số nào có nhiều chữ số hơn thì lớn hơn; cùng số chữ số thì so sánh từ hàng cao nhất.",
+                "<strong>Làm tròn (Bài 61):</strong> $36\\,740$ làm tròn đến hàng nghìn là $37\\,000$."
+              ],
+              "realLife": "Đọc số dân của một xã, số tiền trên hoá đơn điện.",
+              "simpleExplain": "Số có năm chữ số: đọc từng lớp, nhóm \"nghìn\" trước rồi đến phần còn lại.",
+              "advancedAnalysis": "Làm tròn đến hàng chục nghìn: xét chữ số hàng nghìn.",
+              "quickCheck": {
+                "question": "Số lớn nhất trong các số $63\\,450$; $63\\,540$; $64\\,350$; $63\\,054$ là:",
+                "options": [
+                  "$63\\,540$",
+                  "$63\\,450$",
+                  "$64\\,350$",
+                  "$63\\,054$"
+                ],
+                "answerIndex": 2,
+                "explain": "So sánh hàng nghìn: 4 > 3 nên $64\\,350$ lớn nhất."
+              }
+            }
+          ]
+        },
+        {
+          "id": "t3-c12",
+          "week": "Tập 2",
+          "title": "Chủ đề 12: Cộng, trừ trong phạm vi 100 000",
+          "topicKey": "t3-cd12",
+          "description": "SGK Toán 3 KNTT – Bài 63–65.",
+          "lessons": [
+            {
+              "id": "t3-cd12",
+              "title": "Chủ đề 12: Cộng, trừ trong phạm vi 100 000 (Bài 63–65)",
+              "sgk": {
+                "bai": [
+                  63,
+                  65
+                ]
+              },
+              "objectives": [
+                "Đặt tính rồi tính cộng, trừ các số trong phạm vi 100 000.",
+                "Giải bài toán thực tế có phép cộng, trừ."
+              ],
+              "coreKnowledge": [
+                "<strong>Phép cộng (Bài 63):</strong> ví dụ $24\\,350 + 15\\,650 = 40\\,000$.",
+                "<strong>Phép trừ (Bài 64):</strong> ví dụ $50\\,000 - 16\\,000 = 34\\,000$.",
+                "<strong>Tính nhẩm:</strong> cộng, trừ các số tròn nghìn, tròn chục nghìn."
+              ],
+              "realLife": "Tính số tiền còn lại sau khi mua đồ: $50\\,000 - 16\\,000 = 34\\,000$ đồng.",
+              "simpleExplain": "Cộng, trừ số lớn làm giống số nhỏ, chỉ cần cẩn thận nhớ đúng hàng.",
+              "advancedAnalysis": "Thử lại phép trừ bằng phép cộng: hiệu + số trừ = số bị trừ.",
+              "quickCheck": {
+                "question": "$45\\,000 + 30\\,000 = ?$",
+                "options": [
+                  "$15\\,000$",
+                  "$48\\,000$",
+                  "$7\\,500$",
+                  "$75\\,000$"
+                ],
+                "answerIndex": 3,
+                "explain": "Nhẩm: 45 nghìn + 30 nghìn = 75 nghìn."
+              }
+            }
+          ]
+        },
+        {
+          "id": "t3-c13",
+          "week": "Tập 2",
+          "title": "Chủ đề 13: Xem đồng hồ. Tháng – năm. Tiền Việt Nam",
+          "topicKey": "t3-cd13",
+          "description": "SGK Toán 3 KNTT – Bài 66–69.",
+          "lessons": [
+            {
+              "id": "t3-cd13",
+              "title": "Chủ đề 13: Xem đồng hồ. Tháng – năm. Tiền Việt Nam (Bài 66–69)",
+              "sgk": {
+                "bai": [
+                  66,
+                  69
+                ]
+              },
+              "objectives": [
+                "Xem đồng hồ chính xác đến phút; biết số ngày trong tháng, các tháng trong năm và xem lịch.",
+                "Nhận biết các tờ tiền Việt Nam và tính toán đơn giản với tiền."
+              ],
+              "coreKnowledge": [
+                "<strong>Xem đồng hồ (Bài 66):</strong> 8 giờ 45 phút còn gọi là 9 giờ kém 15 phút.",
+                "<strong>Tháng – năm (Bài 66–67):</strong> một năm có 12 tháng; tháng 4, 6, 9, 11 có 30 ngày; tháng 2 có 28 hoặc 29 ngày; các tháng còn lại có 31 ngày.",
+                "<strong>Tiền Việt Nam (Bài 68):</strong> các tờ tiền 1 000, 2 000, 5 000, 10 000, 20 000, 50 000, 100 000 đồng…"
+              ],
+              "realLife": "Đo bề dày quyển sách bằng milimét (mm), xem dung tích hộp sữa $180\\text{ ml}$, cân gói bánh $250\\text{ g}$ và tính tiền thừa khi đi siêu thị.",
+              "simpleExplain": "Kim ngắn chỉ giờ, kim dài chỉ phút; mỗi vạch nhỏ là 1 phút.",
+              "advancedAnalysis": "Xem lịch để tính ngày: tuần sau cùng thứ thì cộng thêm 7 ngày.",
+              "quickCheck": {
+                "question": "Tháng nào sau đây có 30 ngày?",
+                "options": [
+                  "Tháng 6",
+                  "Tháng 5",
+                  "Tháng 7",
+                  "Tháng 8"
+                ],
+                "answerIndex": 0,
+                "explain": "Tháng 4, 6, 9, 11 có 30 ngày."
+              }
+            }
+          ]
+        },
+        {
+          "id": "t3-c14",
+          "week": "Tập 2",
+          "title": "Chủ đề 14: Nhân, chia trong phạm vi 100 000",
+          "topicKey": "t3-cd14",
+          "description": "SGK Toán 3 KNTT – Bài 70–72.",
+          "lessons": [
+            {
+              "id": "t3-cd14",
+              "title": "Chủ đề 14: Nhân, chia trong phạm vi 100 000 (Bài 70–72)",
+              "sgk": {
+                "bai": [
+                  70,
+                  72
+                ]
+              },
+              "objectives": [
+                "Nhân, chia số có năm chữ số với (cho) số có một chữ số.",
+                "Vận dụng vào bài toán thực tế."
+              ],
+              "coreKnowledge": [
+                "<strong>Nhân (Bài 70):</strong> ví dụ $12\\,035 \\times 3 = 36\\,105$.",
+                "<strong>Chia (Bài 71):</strong> ví dụ $48\\,060 : 6 = 8\\,010$.",
+                "<strong>Chia có dư:</strong> số dư luôn nhỏ hơn số chia."
+              ],
+              "realLife": "Tính số tiền phải trả khi mua nhiều món cùng giá; chia đều số cây giống cho các tổ.",
+              "simpleExplain": "Làm từng hàng, từ phải sang trái khi nhân và từ trái sang phải khi chia.",
+              "advancedAnalysis": "Ước lượng trước bằng làm tròn để kiểm tra kết quả có hợp lí không.",
+              "quickCheck": {
+                "question": "$24\\,000 : 4 = ?$",
+                "options": [
+                  "$600$",
+                  "$6\\,000$",
+                  "$60\\,000$",
+                  "$8\\,000$"
+                ],
+                "answerIndex": 1,
+                "explain": "Nhẩm: 24 nghìn : 4 = 6 nghìn."
+              }
+            }
+          ]
+        },
+        {
+          "id": "t3-c15",
+          "week": "Tập 2",
+          "title": "Chủ đề 15: Làm quen với yếu tố thống kê, xác suất",
+          "topicKey": "t3-cd15",
+          "description": "SGK Toán 3 KNTT – Bài 73–75.",
+          "lessons": [
+            {
+              "id": "t3-cd15",
+              "title": "Chủ đề 15: Làm quen với yếu tố thống kê, xác suất (Bài 73–75)",
+              "sgk": {
+                "bai": [
+                  73,
+                  75
+                ]
+              },
+              "objectives": [
+                "Thu thập, phân loại, ghi chép số liệu; đọc và mô tả bảng số liệu đơn giản.",
+                "Nhận biết khả năng xảy ra của một sự kiện: chắc chắn, có thể, không thể."
+              ],
+              "coreKnowledge": [
+                "<strong>Thu thập số liệu (Bài 73):</strong> đếm, kiểm đếm bằng vạch, ghi vào bảng số liệu.",
+                "<strong>Bảng số liệu:</strong> đọc hàng, cột để trả lời câu hỏi (nhiều nhất, ít nhất, hơn kém bao nhiêu).",
+                "<strong>Khả năng xảy ra (Bài 74):</strong> hộp chỉ có bi đỏ thì lấy được bi đỏ là <em>chắc chắn</em>, lấy được bi xanh là <em>không thể</em>; hộp có cả bi đỏ và bi xanh thì lấy được bi đỏ là <em>có thể</em>."
+              ],
+              "realLife": "Khảo sát món ăn sáng yêu thích của các bạn trong lớp rồi lập bảng số liệu.",
+              "simpleExplain": "Thống kê là đếm và ghi lại; xác suất ở lớp 3 là đoán xem việc gì chắc chắn, có thể hay không thể xảy ra.",
+              "advancedAnalysis": "Khi đọc bảng số liệu, xác định đúng đơn vị và tên hàng, tên cột trước khi tính.",
+              "quickCheck": {
+                "question": "Trong hộp chỉ có 5 quả bóng màu vàng. Lấy ra 1 quả, khả năng lấy được quả bóng màu xanh là:",
+                "options": [
+                  "Chắc chắn",
+                  "Có thể",
+                  "Không thể",
+                  "Rất dễ xảy ra"
+                ],
+                "answerIndex": 2,
+                "explain": "Trong hộp không có bóng xanh nên không thể lấy được."
+              }
+            }
+          ]
+        },
+        {
+          "id": "t3-c16",
+          "week": "Tập 2",
+          "title": "Chủ đề 16: Ôn tập cuối năm",
+          "topicKey": "t3-cd16",
+          "description": "SGK Toán 3 KNTT – Bài 76–81.",
+          "lessons": [
+            {
+              "id": "t3-cd16",
+              "title": "Chủ đề 16: Ôn tập cuối năm (Bài 76–81)",
+              "sgk": {
+                "bai": [
+                  76,
+                  81
+                ]
+              },
+              "objectives": [
+                "Ôn tập số trong phạm vi 100 000, bốn phép tính, hình học – đo lường, bảng số liệu và khả năng xảy ra."
+              ],
+              "coreKnowledge": [
+                "<strong>Số và phép tính:</strong> đọc, viết, so sánh, làm tròn; cộng, trừ, nhân, chia trong phạm vi 100 000.",
+                "<strong>Hình học và đo lường:</strong> chu vi, diện tích hình chữ nhật, hình vuông; đồng hồ, lịch, tiền Việt Nam.",
+                "<strong>Thống kê, xác suất:</strong> đọc bảng số liệu; chắc chắn, có thể, không thể."
+              ],
+              "realLife": "Làm đề ôn tập tổng hợp, tự chấm và luyện lại phần còn sai.",
+              "simpleExplain": "Ôn tập cuối năm gom lại toàn bộ kiến thức Toán 3.",
+              "advancedAnalysis": "Ưu tiên luyện các dạng hay nhầm: biểu thức có ngoặc, đổi đơn vị, bài toán hai bước tính.",
+              "quickCheck": {
+                "question": "Hình vuông có cạnh 6 cm. Diện tích hình vuông là:",
+                "options": [
+                  "$24\\text{ cm}^2$",
+                  "$12\\text{ cm}^2$",
+                  "$36\\text{ cm}$",
+                  "$36\\text{ cm}^2$"
+                ],
+                "answerIndex": 3,
+                "explain": "Diện tích hình vuông = cạnh $\\times$ cạnh $= 6 \\times 6 = 36\\text{ cm}^2$."
+              }
+            }
+          ]
+        },
+        {
+          "id": "t3-mr",
+          "week": "Tự chọn",
+          "title": "Mở rộng – ngoài SGK: Toán tư duy, bồi dưỡng HSG",
           "topicKey": "toan-nang-cao-3",
-          "description": "Dãy số quy luật, tính nhanh, tìm X nhiều bước, rút về đơn vị mở rộng, toán trồng cây, lịch & hình học tư duy.",
+          "description": "Dãy số quy luật, tính nhanh, tìm X nhiều phép tính, toán trồng cây, toán lịch, đếm hình. Không có trong 81 bài SGK Toán 3 KNTT; dùng để mở rộng.",
           "lessons": [
             {
               "id": "t3-b6",
-              "title": "Bài 9: Dãy số quy luật & Tính nhanh biểu thức",
+              "title": "[Mở rộng – ngoài SGK] Dãy số quy luật & Tính nhanh biểu thức",
               "objectives": [
                 "Tìm được quy luật và đếm đúng số số hạng của một dãy số cách đều.",
                 "Vận dụng tính chất giao hoán, kết hợp và đặt thừa số chung để tính nhanh."
@@ -298,11 +725,14 @@ window.APP_PACK = {
                 ],
                 "answerIndex": 1,
                 "explain": "Đặt thừa số chung 18: $18 \\times (7 + 3) = 18 \\times 10 = 180$."
+              },
+              "sgk": {
+                "ngoaiSGK": true
               }
             },
             {
               "id": "t3-b7",
-              "title": "Bài 10: Tìm X nhiều phép tính & Rút về đơn vị mở rộng",
+              "title": "[Mở rộng – ngoài SGK] Tìm X nhiều phép tính & Rút về đơn vị mở rộng",
               "objectives": [
                 "Biết thu gọn vế phải trước, rồi bóc tách dần từ ngoài vào trong để tìm $X$.",
                 "Giải thành thạo bài toán rút về đơn vị qua 3–4 bước tính."
@@ -324,11 +754,14 @@ window.APP_PACK = {
                 ],
                 "answerIndex": 3,
                 "explain": "$(X + 4) \\times 5 = 45 \\Rightarrow X + 4 = 45 : 5 = 9 \\Rightarrow X = 9 - 4 = 5$."
+              },
+              "sgk": {
+                "ngoaiSGK": true
               }
             },
             {
               "id": "t3-b8",
-              "title": "Bài 11: Toán trồng cây, Toán lịch & Đếm hình tư duy",
+              "title": "[Mở rộng – ngoài SGK] Toán trồng cây, Toán lịch & Đếm hình tư duy",
               "objectives": [
                 "Phân biệt 3 trường hợp bài toán trồng cây: cả 2 đầu, chỉ 1 đầu, và vòng tròn khép kín.",
                 "Dùng phép chia có dư cho 7 để tìm thứ của $N$ ngày sau."
@@ -352,6 +785,9 @@ window.APP_PACK = {
                 ],
                 "answerIndex": 0,
                 "explain": "$16 : 7 = 2$ (tuần) dư $2$ (ngày). Từ Chủ Nhật đếm thêm 2 ngày: Thứ Hai (1), Thứ Ba (2)."
+              },
+              "sgk": {
+                "ngoaiSGK": true
               }
             }
           ]
@@ -497,7 +933,7 @@ window.APP_PACK = {
       "exercises": [
         {
           "id": "t3-ex1",
-          "topicKey": "bang-nhan-chia",
+          "topicKey": "t3-cd1",
           "level": "Nhận biết",
           "type": "Trắc nghiệm",
           "question": "Số gồm 5 trăm, 0 chục và 7 đơn vị viết là:",
@@ -517,7 +953,7 @@ window.APP_PACK = {
         },
         {
           "id": "t3-ex2",
-          "topicKey": "bang-nhan-chia",
+          "topicKey": "t3-cd2",
           "level": "Thông hiểu",
           "type": "Điền đáp án",
           "question": "Tìm $x$ biết $x \\times 7 = 63$. Nhập giá trị của $x$:",
@@ -533,7 +969,7 @@ window.APP_PACK = {
         },
         {
           "id": "t3-ex3",
-          "topicKey": "bieu-thuc-nhan-chia",
+          "topicKey": "t3-cd6",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Giá trị của biểu thức $(18 + 12) : 5$ là:",
@@ -553,7 +989,7 @@ window.APP_PACK = {
         },
         {
           "id": "t3-ex4",
-          "topicKey": "bieu-thuc-nhan-chia",
+          "topicKey": "t3-cd4",
           "level": "Vận dụng",
           "type": "Trắc nghiệm",
           "question": "Trong phép chia một số cho 8, số dư lớn nhất có thể là bao nhiêu?",
@@ -573,7 +1009,7 @@ window.APP_PACK = {
         },
         {
           "id": "t3-ex5",
-          "topicKey": "chu-vi-dien-tich",
+          "topicKey": "t3-cd9",
           "level": "Vận dụng",
           "type": "Điền đáp án",
           "question": "Một hình vuông có cạnh dài $9\\text{ cm}$. Chu vi hình vuông đó là bao nhiêu cm?",
@@ -591,7 +1027,7 @@ window.APP_PACK = {
         },
         {
           "id": "t3-ex6",
-          "topicKey": "chu-vi-dien-tich",
+          "topicKey": "t3-cd9",
           "level": "Vận dụng cao",
           "type": "Trắc nghiệm",
           "question": "Một mảnh giấy hình chữ nhật có chiều dài $1\\text{ dm}$, chiều rộng $6\\text{ cm}$. Diện tích mảnh giấy đó là:",
@@ -611,7 +1047,7 @@ window.APP_PACK = {
         },
         {
           "id": "t3-ex7",
-          "topicKey": "chu-vi-dien-tich",
+          "topicKey": "t3-cd3",
           "level": "Nhận biết",
           "type": "Trắc nghiệm",
           "question": "Một hình hộp chữ nhật có bao nhiêu đỉnh, bao nhiêu cạnh và bao nhiêu mặt?",
@@ -631,7 +1067,7 @@ window.APP_PACK = {
         },
         {
           "id": "t3-ex8",
-          "topicKey": "chu-vi-dien-tich",
+          "topicKey": "t3-cd2",
           "level": "Thông hiểu",
           "type": "Điền đáp án",
           "question": "An có 24 viên bi, An cho Bình $\\frac{1}{4}$ số viên bi đó. Hỏi An đã cho Bình bao nhiêu viên bi?",
@@ -648,7 +1084,7 @@ window.APP_PACK = {
         },
         {
           "id": "t3-ex9",
-          "topicKey": "chu-vi-dien-tich",
+          "topicKey": "t3-cd3",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Một hình tròn tâm $O$ có đường kính $AB = 14\\text{ cm}$. Độ dài bán kính $OA$ bằng:",
@@ -667,7 +1103,7 @@ window.APP_PACK = {
         },
         {
           "id": "t3-ex10",
-          "topicKey": "so-100000-do-luong",
+          "topicKey": "t3-cd11",
           "level": "Nhận biết",
           "type": "Trắc nghiệm",
           "question": "Số $72\\,508$ được đọc là:",
@@ -686,7 +1122,7 @@ window.APP_PACK = {
         },
         {
           "id": "t3-ex11",
-          "topicKey": "so-100000-do-luong",
+          "topicKey": "t3-cd12",
           "level": "Thông hiểu",
           "type": "Điền đáp án",
           "question": "Đặt tính rồi tính: $24\\,350 + 15\\,650 = \\dots$ Nhập kết quả:",
@@ -703,7 +1139,7 @@ window.APP_PACK = {
         },
         {
           "id": "t3-ex12",
-          "topicKey": "so-100000-do-luong",
+          "topicKey": "t3-cd11",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Làm tròn số $36\\,740$ đến hàng nghìn ta được số nào?",
@@ -722,7 +1158,7 @@ window.APP_PACK = {
         },
         {
           "id": "t3-ex13",
-          "topicKey": "so-100000-do-luong",
+          "topicKey": "t3-cd5",
           "level": "Thông hiểu",
           "type": "Điền đáp án",
           "question": "Đổi đơn vị: $2\\text{ kg } 350\\text{ g} = \\dots\\text{ g}$. Nhập số thích hợp:",
@@ -738,7 +1174,7 @@ window.APP_PACK = {
         },
         {
           "id": "t3-ex14",
-          "topicKey": "so-100000-do-luong",
+          "topicKey": "t3-cd8",
           "level": "Nhận biết",
           "type": "Trắc nghiệm",
           "question": "Số $14$ được viết bằng chữ số La Mã là:",
@@ -757,7 +1193,7 @@ window.APP_PACK = {
         },
         {
           "id": "t3-ex15",
-          "topicKey": "so-100000-do-luong",
+          "topicKey": "t3-cd13",
           "level": "Vận dụng",
           "type": "Trắc nghiệm",
           "question": "Lan mua 2 quyển vở giá $8\\,000$ đồng/quyển và đưa cô bán hàng tờ tiền $50\\,000$ đồng. Cô bán hàng phải trả lại Lan bao nhiêu tiền?",
@@ -776,7 +1212,7 @@ window.APP_PACK = {
         },
         {
           "id": "t3-ex16",
-          "topicKey": "so-100000-do-luong",
+          "topicKey": "t3-cd13",
           "level": "Thông hiểu",
           "type": "Điền đáp án",
           "question": "Đồng hồ chỉ 8 giờ 45 phút (tức 9 giờ kém ____ phút). Nhập số thích hợp:",
@@ -792,7 +1228,7 @@ window.APP_PACK = {
         },
         {
           "id": "t3-ex17",
-          "topicKey": "bang-nhan-chia",
+          "topicKey": "t3-cd4",
           "level": "Vận dụng",
           "type": "Trắc nghiệm",
           "question": "Năm nay em 6 tuổi, tuổi anh gấp 3 lần tuổi em. Hỏi tổng số tuổi của hai anh em là bao nhiêu?",
@@ -811,7 +1247,7 @@ window.APP_PACK = {
         },
         {
           "id": "t3-ex18",
-          "topicKey": "bieu-thuc-nhan-chia",
+          "topicKey": "t3-cd4",
           "level": "Vận dụng",
           "type": "Điền đáp án",
           "question": "Có 54 chiếc bánh xếp đều vào 6 hộp. Hỏi 4 hộp như thế có bao nhiêu chiếc bánh?",
@@ -825,6 +1261,238 @@ window.APP_PACK = {
             "4 hộp có $9 \\times 4$ chiếc."
           ],
           "solution": "Mỗi hộp có $54 : 6 = 9$ chiếc. Vậy 4 hộp có $9 \\times 4 = 36$ (chiếc bánh)."
+        },
+        {
+          "id": "t3-ex19",
+          "topicKey": "t3-cd1",
+          "level": "Thông hiểu",
+          "type": "Điền đáp án",
+          "question": "Tìm $x$, biết $x + 256 = 600$. Nhập giá trị của $x$:",
+          "accepts": [
+            "344"
+          ],
+          "hints": [
+            "Đọc kĩ đề, xác định cái đã cho và cái cần tìm.",
+            "Số hạng chưa biết = tổng − số hạng đã biết.",
+            "$600 - 256 = ?$"
+          ],
+          "solution": "$x = 600 - 256 = 344$."
+        },
+        {
+          "id": "t3-ex20",
+          "topicKey": "t3-cd3",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "Điểm M là trung điểm của đoạn thẳng AB dài 10 cm. Độ dài đoạn MA là:",
+          "options": [
+            "5 cm",
+            "10 cm",
+            "20 cm",
+            "2 cm"
+          ],
+          "answer": 0,
+          "hints": [
+            "Đọc kĩ đề, xác định cái đã cho và cái cần tìm.",
+            "Trung điểm chia đoạn thẳng thành hai phần bằng nhau.",
+            "$10 : 2 = ?$"
+          ],
+          "solution": "M là trung điểm nên $MA = MB = 10 : 2 = 5$ (cm)."
+        },
+        {
+          "id": "t3-ex21",
+          "topicKey": "t3-cd5",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "Đơn vị nào dùng để đo nhiệt độ?",
+          "options": [
+            "Mi-li-lít (ml)",
+            "Độ C (°C)",
+            "Gam (g)",
+            "Mi-li-mét (mm)"
+          ],
+          "answer": 1,
+          "hints": [
+            "Đọc kĩ đề, xác định cái đã cho và cái cần tìm.",
+            "Nhớ tên các đơn vị đo đã học ở Chủ đề 5.",
+            "Nhiệt kế đo nóng, lạnh."
+          ],
+          "solution": "Nhiệt độ đo bằng độ C (°C)."
+        },
+        {
+          "id": "t3-ex22",
+          "topicKey": "t3-cd5",
+          "level": "Thông hiểu",
+          "type": "Điền đáp án",
+          "question": "Đổi đơn vị: $2\\text{ l} = \\dots\\text{ ml}$. Nhập số thích hợp:",
+          "accepts": [
+            "2000",
+            "2 000",
+            "2.000"
+          ],
+          "hints": [
+            "Đọc kĩ đề, xác định cái đã cho và cái cần tìm.",
+            "$1\\text{ l} = 1\\,000\\text{ ml}$.",
+            "Nhân với 1 000."
+          ],
+          "solution": "$2\\text{ l} = 2\\,000\\text{ ml}$."
+        },
+        {
+          "id": "t3-ex23",
+          "topicKey": "t3-cd4",
+          "level": "Vận dụng",
+          "type": "Trắc nghiệm",
+          "question": "Một cửa hàng có 8 thùng sữa, mỗi thùng 6 hộp. Cửa hàng đã bán 15 hộp. Hỏi còn lại bao nhiêu hộp sữa?",
+          "options": [
+            "48 hộp",
+            "63 hộp",
+            "33 hộp",
+            "29 hộp"
+          ],
+          "answer": 2,
+          "hints": [
+            "Đọc kĩ đề, xác định cái đã cho và cái cần tìm.",
+            "Bước 1: tính tổng số hộp sữa $8 \\times 6$.",
+            "Bước 2: trừ đi số hộp đã bán."
+          ],
+          "solution": "$8 \\times 6 = 48$ (hộp); $48 - 15 = 33$ (hộp)."
+        },
+        {
+          "id": "t3-ex24",
+          "topicKey": "t3-cd6",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "$126 \\times 4 = ?$",
+          "options": [
+            "484",
+            "524",
+            "404",
+            "504"
+          ],
+          "answer": 3,
+          "hints": [
+            "Đọc kĩ đề, xác định cái đã cho và cái cần tìm.",
+            "Nhân lần lượt từ hàng đơn vị.",
+            "$6 \\times 4 = 24$ viết 4 nhớ 2."
+          ],
+          "solution": "$126 \\times 4 = 504$."
+        },
+        {
+          "id": "t3-ex25",
+          "topicKey": "t3-cd8",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Làm tròn số $2\\,478$ đến hàng trăm ta được số:",
+          "options": [
+            "$2\\,500$",
+            "$2\\,400$",
+            "$2\\,480$",
+            "$3\\,000$"
+          ],
+          "answer": 0,
+          "hints": [
+            "Đọc kĩ đề, xác định cái đã cho và cái cần tìm.",
+            "Xét chữ số hàng chục.",
+            "Chữ số hàng chục là 7 ≥ 5 nên làm tròn lên."
+          ],
+          "solution": "$2\\,478 \\approx 2\\,500$."
+        },
+        {
+          "id": "t3-ex26",
+          "topicKey": "t3-cd10",
+          "level": "Thông hiểu",
+          "type": "Điền đáp án",
+          "question": "Tính: $3\\,650 + 2\\,480 = \\dots$. Nhập kết quả:",
+          "accepts": [
+            "6130",
+            "6 130",
+            "6.130"
+          ],
+          "hints": [
+            "Đọc kĩ đề, xác định cái đã cho và cái cần tìm.",
+            "Đặt tính thẳng hàng.",
+            "Cộng từ hàng đơn vị, nhớ sang hàng liền trước."
+          ],
+          "solution": "$3\\,650 + 2\\,480 = 6\\,130$."
+        },
+        {
+          "id": "t3-ex27",
+          "topicKey": "t3-cd14",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "$15\\,210 \\times 3 = ?$",
+          "options": [
+            "$45\\,620$",
+            "$45\\,630$",
+            "$45\\,360$",
+            "$18\\,210$"
+          ],
+          "answer": 1,
+          "hints": [
+            "Đọc kĩ đề, xác định cái đã cho và cái cần tìm.",
+            "Nhân lần lượt từ hàng đơn vị.",
+            "Nhớ đúng sang hàng liền trước."
+          ],
+          "solution": "$15\\,210 \\times 3 = 45\\,630$."
+        },
+        {
+          "id": "t3-ex28",
+          "topicKey": "t3-cd15",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "Bảng số liệu: Lớp 3A có 12 bạn thích bơi, 8 bạn thích cầu lông, 15 bạn thích bóng đá. Môn nào được nhiều bạn thích nhất?",
+          "options": [
+            "Bơi",
+            "Cầu lông",
+            "Bóng đá",
+            "Ba môn bằng nhau"
+          ],
+          "answer": 2,
+          "hints": [
+            "Đọc kĩ đề, xác định cái đã cho và cái cần tìm.",
+            "So sánh các số 12, 8, 15.",
+            "Số lớn nhất ứng với môn được thích nhiều nhất."
+          ],
+          "solution": "15 là số lớn nhất nên bóng đá được nhiều bạn thích nhất."
+        },
+        {
+          "id": "t3-ex29",
+          "topicKey": "t3-cd15",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Trong túi có 3 viên bi đỏ và 2 viên bi xanh. Lấy ra 1 viên bi. Khả năng lấy được viên bi đỏ là:",
+          "options": [
+            "Chắc chắn",
+            "Không thể",
+            "Không xác định được",
+            "Có thể"
+          ],
+          "answer": 3,
+          "hints": [
+            "Đọc kĩ đề, xác định cái đã cho và cái cần tìm.",
+            "Túi có cả bi đỏ và bi xanh.",
+            "Lấy ra có thể là bi đỏ, cũng có thể là bi xanh."
+          ],
+          "solution": "Túi có cả bi đỏ và bi xanh nên lấy được bi đỏ là có thể."
+        },
+        {
+          "id": "t3-ex30",
+          "topicKey": "t3-cd13",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "Một năm có bao nhiêu tháng?",
+          "options": [
+            "12 tháng",
+            "10 tháng",
+            "30 tháng",
+            "52 tháng"
+          ],
+          "answer": 0,
+          "hints": [
+            "Đọc kĩ đề, xác định cái đã cho và cái cần tìm.",
+            "Kể tên các tháng từ tháng 1.",
+            "Tháng cuối năm là tháng 12."
+          ],
+          "solution": "Một năm có 12 tháng."
         }
       ],
       "exams": [
@@ -836,7 +1504,7 @@ window.APP_PACK = {
           "questions": [
             {
               "id": "t3-15p-q1",
-              "topicKey": "bang-nhan-chia",
+              "topicKey": "t3-cd2",
               "level": "Nhận biết",
               "type": "Trắc nghiệm",
               "question": "Kết quả của phép tính $8 \\times 7$ là:",
@@ -854,7 +1522,7 @@ window.APP_PACK = {
             },
             {
               "id": "t3-15p-q2",
-              "topicKey": "bang-nhan-chia",
+              "topicKey": "t3-cd4",
               "level": "Thông hiểu",
               "type": "Điền đáp án",
               "question": "Giảm số $48$ đi $6$ lần ta được số ____.",
@@ -868,7 +1536,7 @@ window.APP_PACK = {
             },
             {
               "id": "t3-15p-q3",
-              "topicKey": "bieu-thuc-nhan-chia",
+              "topicKey": "t3-cd6",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "question": "Giá trị của biểu thức $45 + 15 \\times 2$ là:",
@@ -886,7 +1554,7 @@ window.APP_PACK = {
             },
             {
               "id": "t3-15p-q4",
-              "topicKey": "chu-vi-dien-tich",
+              "topicKey": "t3-cd9",
               "level": "Vận dụng",
               "type": "Điền đáp án",
               "question": "Một hình chữ nhật có chiều dài $10\\text{ cm}$, chiều rộng $4\\text{ cm}$. Chu vi hình chữ nhật đó là ____ $\\text{cm}$.",
@@ -900,7 +1568,7 @@ window.APP_PACK = {
             },
             {
               "id": "t3-15p-q5",
-              "topicKey": "so-100000-do-luong",
+              "topicKey": "t3-cd11",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "question": "Số lớn nhất trong các số $63\\,450; 63\\,540; 64\\,350; 63\\,054$ là:",
@@ -918,7 +1586,7 @@ window.APP_PACK = {
             },
             {
               "id": "t3-15p-q6",
-              "topicKey": "so-100000-do-luong",
+              "topicKey": "t3-cd5",
               "level": "Vận dụng",
               "type": "Điền đáp án",
               "question": "Đổi đơn vị: $5\\text{ cm } 8\\text{ mm} = \\dots\\text{ mm}$. Nhập số thích hợp:",
@@ -940,7 +1608,7 @@ window.APP_PACK = {
           "questions": [
             {
               "id": "t3-hk-q1",
-              "topicKey": "so-100000-do-luong",
+              "topicKey": "t3-cd8",
               "level": "Nhận biết",
               "type": "Trắc nghiệm",
               "question": "Số gồm 4 nghìn, 7 trăm, 0 chục và 5 đơn vị viết là:",
@@ -958,7 +1626,7 @@ window.APP_PACK = {
             },
             {
               "id": "t3-hk-q2",
-              "topicKey": "so-100000-do-luong",
+              "topicKey": "t3-cd10",
               "level": "Thông hiểu",
               "type": "Điền đáp án",
               "question": "Kết quả của phép tính $2104 \\times 4$ là ____.",
@@ -972,7 +1640,7 @@ window.APP_PACK = {
             },
             {
               "id": "t3-hk-q3",
-              "topicKey": "chu-vi-dien-tich",
+              "topicKey": "t3-cd9",
               "level": "Thông hiểu",
               "type": "Điền đáp án",
               "question": "Một hình chữ nhật có chiều dài $12\\text{ cm}$ và chiều rộng $6\\text{ cm}$. Diện tích hình chữ nhật đó là ____ $\\text{cm}^2$.",
@@ -986,7 +1654,7 @@ window.APP_PACK = {
             },
             {
               "id": "t3-hk-q4",
-              "topicKey": "so-100000-do-luong",
+              "topicKey": "t3-cd5",
               "level": "Nhận biết",
               "type": "Trắc nghiệm",
               "question": "Đổi đơn vị: $3\\text{ m } 5\\text{ cm} = \\dots\\text{ cm}$. Số thích hợp điền vào chỗ chấm là:",
@@ -1004,7 +1672,7 @@ window.APP_PACK = {
             },
             {
               "id": "t3-hk-q5",
-              "topicKey": "bang-nhan-chia",
+              "topicKey": "t3-cd4",
               "level": "Vận dụng",
               "type": "Điền đáp án",
               "question": "Có 42 lít mật ong chia đều vào 7 can. Hỏi 4 can như thế có bao nhiêu lít mật ong?",
@@ -1018,7 +1686,7 @@ window.APP_PACK = {
             },
             {
               "id": "t3-hk-q6",
-              "topicKey": "bieu-thuc-nhan-chia",
+              "topicKey": "t3-cd6",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "question": "Giá trị của biểu thức $150 - 30 \\times 3$ là:",
@@ -1038,7 +1706,7 @@ window.APP_PACK = {
         },
         {
           "id": "t3-exam-hsg",
-          "title": "Đề luyện HSG & Tư duy – Toán 3 Nâng cao",
+          "title": "Đề luyện HSG & Tư duy – Toán 3 (Mở rộng – ngoài SGK)",
           "mode": "Nâng cao HSG",
           "durationMin": 30,
           "questions": [
@@ -1059,7 +1727,7 @@ window.APP_PACK = {
         "exercises": [
           {
             "id": "t3-adv1",
-            "topicKey": "chu-vi-dien-tich",
+            "topicKey": "t3-cd9",
             "level": "Vận dụng cao",
             "type": "Trắc nghiệm",
             "question": "Một hình chữ nhật có chu vi $28\\text{ cm}$, chiều dài $9\\text{ cm}$. Chiều rộng hình chữ nhật đó là:",
@@ -1236,105 +1904,359 @@ window.APP_PACK = {
       "lang": "vi",
       "curriculum": [
         {
-          "id": "tv3-c1",
-          "week": "Tuần 1 – 18",
-          "title": "Chủ điểm 1: Từ loại & Biện pháp So sánh",
-          "topicKey": "tu-loai-so-sanh",
-          "description": "Phân biệt từ chỉ sự vật, hoạt động, đặc điểm; nhận biết hình ảnh so sánh trong thơ văn.",
+          "id": "tv3-c-cd1",
+          "week": "Tập 1 – Tuần 1–4",
+          "title": "Chủ điểm 1: Những trải nghiệm thú vị",
+          "topicKey": "tv3-cd1",
+          "description": "Tiếng Việt 3 tập 1, Bài 1–8.",
           "lessons": [
             {
-              "id": "tv3-b1",
-              "title": "Bài 1: Từ chỉ sự vật, hoạt động, đặc điểm",
+              "id": "tv3-cd1",
+              "title": "Chủ điểm 1: Những trải nghiệm thú vị",
+              "sgk": {
+                "tap": 1,
+                "bai": [
+                  1,
+                  8
+                ]
+              },
               "objectives": [
-                "Phân biệt được 3 nhóm từ cơ bản: sự vật, hoạt động, đặc điểm.",
-                "Đặt được câu có sử dụng đúng các từ loại vừa học."
+                "Đọc hiểu các bài đọc kể về trải nghiệm mùa hè, chuyến đi.",
+                "Nhận biết từ chỉ sự vật, hoạt động, đặc điểm; dùng dấu hai chấm; viết tin nhắn ngắn."
               ],
               "coreKnowledge": [
-                "<strong>Từ chỉ sự vật:</strong> Tên người, đồ vật, con vật, cây cối, hiện tượng tự nhiên (ví dụ: <em>cô giáo, quyển vở, chú mèo, cơn mưa</em>).",
-                "<strong>Từ chỉ hoạt động:</strong> Chỉ việc làm, vận động của người, vật (ví dụ: <em>chạy, đọc sách, bay lượn</em>).",
-                "<strong>Từ chỉ đặc điểm:</strong> Chỉ màu sắc, hình dáng, tính chất (ví dụ: <em>xanh biếc, cao vút, chăm chỉ</em>)."
+                "<strong>Bài đọc (Tập 1, Bài 1–8):</strong> Ngày gặp lại; Về thăm quê; Cánh rừng trong nắng; Lần đầu ra biển; Nhật kí tập bơi; Tập nấu ăn; Mùa hè lấp lánh; Tạm biệt mùa hè.",
+                "<strong>Luyện từ và câu:</strong> từ chỉ sự vật, từ chỉ hoạt động; từ chỉ đặc điểm; mở rộng vốn từ về hoạt động, về mùa hè; dấu hai chấm.",
+                "<strong>Viết:</strong> viết tin nhắn; đoạn văn kể về hoạt động cùng người thân; đoạn văn nêu cảm nghĩ về một người bạn."
               ],
-              "realLife": "Khi tả một chú cún con, em dùng từ chỉ sự vật (cái đuôi), hoạt động (vẫy đuôi) và đặc điểm (mượt mà, tinh nghịch).",
-              "simpleExplain": "Sự vật là 'cái gì / ai', hoạt động là 'làm gì', còn đặc điểm là 'như thế nào'.",
-              "advancedAnalysis": "Một số từ vừa có thể chỉ hoạt động vừa chỉ trạng thái (như <em>suy nghĩ, lo lắng</em>) — cần đặt vào ngữ cảnh câu để xác định chính xác.",
+              "realLife": "Viết tin nhắn cho bạn kể chuyến về quê thăm ông bà; dùng dấu hai chấm khi liệt kê đồ mang theo.",
+              "simpleExplain": "Chủ điểm đầu năm giúp em kể lại những điều thú vị của mùa hè vừa qua.",
+              "advancedAnalysis": "Tin nhắn cần ngắn gọn, đủ ý: gửi ai, nói việc gì, kí tên.",
               "quickCheck": {
-                "question": "Dòng nào dưới đây gồm toàn các từ chỉ đặc điểm?",
+                "question": "Trong câu \"Em mang theo: mũ, áo phao, kem chống nắng\", dấu hai chấm dùng để làm gì?",
                 "options": [
-                  "học bài, lắng nghe, chăm chú",
-                  "bàn học, chạy bộ, xanh tươi",
-                  "mặt trời, tỏa nắng, ấm áp",
-                  "hiền hậu, rực rỡ, thon thả"
+                  "Kết thúc câu hỏi",
+                  "Báo hiệu phần liệt kê",
+                  "Bộc lộ cảm xúc",
+                  "Ngăn cách hai câu"
                 ],
-                "answerIndex": 3,
-                "explain": "'hiền hậu, rực rỡ, thon thả' đều trả lời cho câu hỏi 'Như thế nào?', là từ chỉ đặc điểm."
+                "answerIndex": 1,
+                "explain": "Dấu hai chấm báo hiệu phần liệt kê các đồ vật phía sau."
               }
-            },
+            }
+          ]
+        },
+        {
+          "id": "tv3-c-cd2",
+          "week": "Tập 1 – Tuần 5–8 (Tuần 9: Ôn tập giữa HKI)",
+          "title": "Chủ điểm 2: Cổng trường rộng mở",
+          "topicKey": "tv3-cd2",
+          "description": "Tiếng Việt 3 tập 1, Bài 9–16.",
+          "lessons": [
             {
-              "id": "tv3-b2",
-              "title": "Bài 2: Biện pháp tu từ So sánh",
+              "id": "tv3-cd2",
+              "title": "Chủ điểm 2: Cổng trường rộng mở",
+              "sgk": {
+                "tap": 1,
+                "bai": [
+                  9,
+                  16
+                ]
+              },
               "objectives": [
-                "Nhận biết được hai sự vật được so sánh với nhau và từ so sánh (như, là, tựa, giống).",
-                "Viết được câu văn có hình ảnh so sánh sinh động."
+                "Đọc hiểu các bài đọc về trường lớp, thầy cô, bạn bè.",
+                "Dùng đúng dấu chấm, dấu chấm hỏi, dấu chấm than; viết đơn, thông báo theo mẫu."
               ],
               "coreKnowledge": [
-                "<strong>Khái niệm:</strong> So sánh là đối chiếu hai sự vật có nét giống nhau để làm câu văn hay hơn.",
-                "<strong>Cấu trúc:</strong> Sự vật A — Từ so sánh (<em>như, là, tựa, giống như</em>) — Sự vật B.",
-                "<strong>Ví dụ:</strong> 'Trẻ em <strong>như</strong> búp trên cành'."
+                "<strong>Bài đọc (Tập 1, Bài 9–16):</strong> Đi học vui sao; Con đường đến trường; Lời giải toán đặc biệt; Bài tập làm văn; Bàn tay cô giáo; Cuộc họp của chữ viết; Thư viện; Ngày em vào Đội.",
+                "<strong>Luyện từ và câu:</strong> từ chỉ đặc điểm, câu nêu đặc điểm; từ ngữ về nhà trường; câu kể; dấu chấm, dấu chấm hỏi, dấu chấm than; câu cảm.",
+                "<strong>Viết:</strong> đoạn văn nêu tình cảm với người em yêu quý; viết đơn; đoạn văn giới thiệu bản thân; viết thông báo."
               ],
-              "realLife": "Trong bài văn tả cảnh, câu 'Mặt hồ phẳng lặng như một chiếc gương lớn' giúp người đọc dễ hình dung mặt hồ.",
-              "simpleExplain": "So sánh là lấy cái này ví với cái kia có điểm giống nhau, thường có chữ 'như' hoặc 'là' ở giữa.",
-              "advancedAnalysis": "Ngoài so sánh ngang bằng ('như', 'là'), lớp 3 còn gặp so sánh hơn kém ('hơn', 'chẳng bằng').",
+              "realLife": "Viết đơn xin vào câu lạc bộ đọc sách của trường; viết thông báo về buổi sinh hoạt lớp.",
+              "simpleExplain": "Chủ điểm về ngôi trường: em đọc, kể và viết về thầy cô, bạn bè, thư viện.",
+              "advancedAnalysis": "Đơn có quốc hiệu, tiêu ngữ, nơi viết, ngày tháng, tên đơn, người nhận, nội dung, chữ kí.",
               "quickCheck": {
-                "question": "Trong câu 'Những giọt sương mai long lanh như hạt ngọc', sự vật nào được so sánh với nhau?",
+                "question": "Câu nào cần đặt dấu chấm hỏi ở cuối?",
                 "options": [
-                  "Giọt sương với ánh nắng",
-                  "Buổi mai với hạt ngọc",
-                  "Giọt sương mai với hạt ngọc",
-                  "Hạt ngọc với chiếc lá"
+                  "Thư viện trường em rất rộng",
+                  "Ôi, nhiều sách quá",
+                  "Bạn đã đến thư viện chưa",
+                  "Các bạn hãy giữ trật tự"
                 ],
                 "answerIndex": 2,
-                "explain": "Từ so sánh 'như' nối hai sự vật giống nhau về độ long lanh là 'giọt sương mai' và 'hạt ngọc'."
+                "explain": "Câu \"Bạn đã đến thư viện chưa\" là câu hỏi nên cuối câu đặt dấu chấm hỏi."
               }
-            },
+            }
+          ]
+        },
+        {
+          "id": "tv3-c-cd3",
+          "week": "Tập 1 – Tuần 10–13",
+          "title": "Chủ điểm 3: Mái nhà yêu thương",
+          "topicKey": "tv3-cd3",
+          "description": "Tiếng Việt 3 tập 1, Bài 17–24.",
+          "lessons": [
             {
-              "id": "tv3-b4",
-              "title": "Bài 3: Biện pháp Nhân hóa & Từ cùng nghĩa, Từ trái nghĩa",
+              "id": "tv3-cd3",
+              "title": "Chủ điểm 3: Mái nhà yêu thương",
+              "sgk": {
+                "tap": 1,
+                "bai": [
+                  17,
+                  24
+                ]
+              },
               "objectives": [
-                "Nhận biết và hiểu tác dụng của biện pháp nhân hóa (gọi, tả vật bằng từ ngữ của người, trò chuyện với vật).",
-                "Tìm được cặp từ có nghĩa giống nhau (từ cùng nghĩa) và cặp từ có nghĩa trái ngược nhau (từ trái nghĩa)."
+                "Đọc hiểu các bài đọc về gia đình, tình cảm người thân.",
+                "Nhận biết câu khiến, câu kể; nhận biết và dùng biện pháp so sánh; viết đoạn văn tả đồ vật."
               ],
               "coreKnowledge": [
-                "<strong>Biện pháp Nhân hóa:</strong> Gọi hoặc tả con vật, cây cối, đồ vật bằng những từ ngữ vốn dùng để gọi hoặc tả con người (ví dụ: <em>chị Mây, ông Mặt Trời mỉm cười, hàng cây vẫy tay</em>).",
-                "<strong>Từ có nghĩa giống nhau:</strong> Các từ khác nhau nhưng cùng chỉ một sự vật, hoạt động hoặc đặc điểm (ví dụ: <em>chăm chỉ – siêng năng; gan dạ – dũng cảm</em>).",
-                "<strong>Từ có nghĩa trái ngược nhau:</strong> Các từ có nghĩa đối lập nhau (ví dụ: <em>cao – thấp; nhanh – chậm; thật thà – dối trá</em>)."
+                "<strong>Bài đọc (Tập 1, Bài 17–24):</strong> Ngưỡng cửa; Món quà đặc biệt; Khi cả nhà bé tí; Trò chuyện cùng mẹ; Tia nắng bé nhỏ; Để cháu nắm tay ông; Tôi yêu em tôi; Bạn nhỏ trong nhà.",
+                "<strong>Luyện từ và câu:</strong> từ chỉ đặc điểm, câu khiến; mở rộng vốn từ về người thân, dấu hai chấm; từ chỉ hoạt động, đặc điểm, câu kể; biện pháp so sánh.",
+                "<strong>Viết:</strong> đoạn văn tả đồ vật; tả ngôi nhà; nêu tình cảm với người thân."
               ],
-              "realLife": "Dùng phép nhân hóa khi viết đoạn văn tả cây bàng sân trường ('Bác bàng già dang rộng tán lá che nắng cho chúng em') giúp câu văn sinh động, gần gũi.",
-              "simpleExplain": "Nhân hóa là biến con vật, cây cối, đồ vật thành 'người bạn' biết cười, biết nói, biết làm việc như con người!",
-              "advancedAnalysis": "Phân biệt So sánh (đối chiếu 2 sự vật qua 'như, là') với Nhân hóa (gán hành động, tính cách, cách xưng hô của người cho vật).",
+              "realLife": "Viết đoạn văn tả chiếc đồng hồ ở nhà, có một hình ảnh so sánh (mặt đồng hồ tròn như chiếc bánh).",
+              "simpleExplain": "Chủ điểm về gia đình: em thể hiện tình yêu thương người thân qua lời nói và bài viết.",
+              "advancedAnalysis": "So sánh giúp sự vật hiện lên cụ thể, sinh động; từ so sánh thường gặp: như, giống như, tựa.",
               "quickCheck": {
-                "question": "Câu thơ 'Ông trời mặc áo giáp đen / Ra trận' sử dụng biện pháp nghệ thuật nào?",
+                "question": "Câu nào có hình ảnh so sánh?",
                 "options": [
-                  "Nhân hóa",
-                  "So sánh",
-                  "Đảo ngữ",
-                  "Chơi chữ"
+                  "Bà em năm nay bảy mươi tuổi.",
+                  "Bà ơi, bà kể chuyện đi!",
+                  "Bà em đang nấu cơm.",
+                  "Mái tóc bà bạc trắng như cước."
+                ],
+                "answerIndex": 3,
+                "explain": "\"Bạc trắng như cước\" so sánh mái tóc bà với cước qua từ \"như\"."
+              }
+            }
+          ]
+        },
+        {
+          "id": "tv3-c-cd4",
+          "week": "Tập 1 – Tuần 14–17 (Tuần 18: Ôn tập cuối HKI)",
+          "title": "Chủ điểm 4: Cộng đồng gắn bó",
+          "topicKey": "tv3-cd4",
+          "description": "Tiếng Việt 3 tập 1, Bài 25–32.",
+          "lessons": [
+            {
+              "id": "tv3-cd4",
+              "title": "Chủ điểm 4: Cộng đồng gắn bó",
+              "sgk": {
+                "tap": 1,
+                "bai": [
+                  25,
+                  32
+                ]
+              },
+              "objectives": [
+                "Đọc hiểu các bài đọc về những người góp sức cho cộng đồng.",
+                "Tìm từ có nghĩa trái ngược; mở rộng vốn từ nghề nghiệp; viết thư cho bạn."
+              ],
+              "coreKnowledge": [
+                "<strong>Bài đọc (Tập 1, Bài 25–32):</strong> Những bậc đá chạm mây; Đi tìm mặt trời; Những chiếc áo ấm; Con đường của bé; Ngôi nhà trong cỏ; Những ngọn hải đăng; Người làm đồ chơi; Cây bút thần.",
+                "<strong>Luyện từ và câu:</strong> từ có nghĩa trái ngược, câu khiến; mở rộng vốn từ về nghề nghiệp, câu hỏi; từ chỉ sự vật, hoạt động; mở rộng vốn từ về thành thị – nông thôn, so sánh.",
+                "<strong>Viết:</strong> đoạn văn nêu lí do thích hoặc không thích một câu chuyện, một nhân vật; viết thư cho bạn."
+              ],
+              "realLife": "Viết thư cho bạn ở xa kể về một người làm nghề em yêu quý ở khu phố.",
+              "simpleExplain": "Chủ điểm về cộng đồng: mọi người cùng chung tay làm điều tốt cho nhau.",
+              "advancedAnalysis": "Thư có địa điểm, thời gian, lời xưng hô, nội dung, lời chào và kí tên.",
+              "quickCheck": {
+                "question": "Từ nào trái nghĩa với \"chăm chỉ\"?",
+                "options": [
+                  "lười biếng",
+                  "siêng năng",
+                  "cần cù",
+                  "chịu khó"
                 ],
                 "answerIndex": 0,
-                "explain": "Tác giả gọi bầu trời là 'Ông trời' và tả bằng hành động của con người ('mặc áo giáp', 'ra trận') → biện pháp nhân hóa."
+                "explain": "\"Lười biếng\" có nghĩa trái ngược với \"chăm chỉ\"."
+              }
+            }
+          ]
+        },
+        {
+          "id": "tv3-c-cd5",
+          "week": "Tập 2 – Tuần 19–22",
+          "title": "Chủ điểm 5: Những sắc màu thiên nhiên",
+          "topicKey": "tv3-cd5",
+          "description": "Tiếng Việt 3 tập 2, Bài 1–8.",
+          "lessons": [
+            {
+              "id": "tv3-cd5",
+              "title": "Chủ điểm 5: Những sắc màu thiên nhiên",
+              "sgk": {
+                "tap": 2,
+                "bai": [
+                  1,
+                  8
+                ]
+              },
+              "objectives": [
+                "Đọc hiểu các bài đọc về thiên nhiên, cây cối, con vật.",
+                "Đặt và trả lời câu hỏi Khi nào?, Ở đâu?; tìm từ có nghĩa giống nhau."
+              ],
+              "coreKnowledge": [
+                "<strong>Bài đọc (Tập 2, Bài 1–8):</strong> Bầu trời; Mưa; Cóc kiện Trời; Những cái tên đáng yêu; Ngày hội rừng xanh; Cây gạo; Mặt trời xanh của tôi; Bầy voi rừng Trường Sơn.",
+                "<strong>Luyện từ và câu:</strong> từ ngữ về hiện tượng thiên nhiên, câu cảm, câu khiến; từ có nghĩa giống nhau, câu hỏi Khi nào?; so sánh, câu hỏi Ở đâu?; câu hỏi về thời gian, địa điểm.",
+                "<strong>Viết:</strong> đoạn văn kể hoạt động ngoài trời; kể về hoạt động trong tranh; nêu cảm xúc về một bức tranh; nêu tình cảm với cảnh vật."
+              ],
+              "realLife": "Viết đoạn văn kể buổi lao động trồng cây của lớp: diễn ra khi nào, ở đâu, em làm gì.",
+              "simpleExplain": "Chủ điểm về thiên nhiên: em quan sát bầu trời, cơn mưa, cây cối rồi kể và tả lại.",
+              "advancedAnalysis": "Câu hỏi \"Khi nào?\" tìm thời gian, \"Ở đâu?\" tìm địa điểm; trả lời đúng bộ phận được hỏi.",
+              "quickCheck": {
+                "question": "Bộ phận nào trả lời câu hỏi \"Khi nào?\" trong câu \"Mùa xuân, cây gạo nở hoa đỏ rực\"?",
+                "options": [
+                  "cây gạo",
+                  "Mùa xuân",
+                  "nở hoa",
+                  "đỏ rực"
+                ],
+                "answerIndex": 1,
+                "explain": "\"Mùa xuân\" chỉ thời gian, trả lời câu hỏi \"Khi nào?\"."
+              }
+            }
+          ]
+        },
+        {
+          "id": "tv3-c-cd6",
+          "week": "Tập 2 – Tuần 23–26 (Tuần 27: Ôn tập giữa HKII)",
+          "title": "Chủ điểm 6: Bài học từ cuộc sống",
+          "topicKey": "tv3-cd6",
+          "description": "Tiếng Việt 3 tập 2, Bài 9–16.",
+          "lessons": [
+            {
+              "id": "tv3-cd6",
+              "title": "Chủ điểm 6: Bài học từ cuộc sống",
+              "sgk": {
+                "tap": 2,
+                "bai": [
+                  9,
+                  16
+                ]
+              },
+              "objectives": [
+                "Đọc hiểu các câu chuyện rút ra bài học trong cuộc sống.",
+                "Dùng dấu gạch ngang, dấu ngoặc kép; đặt và trả lời câu hỏi Bằng gì?; viết thư điện tử."
+              ],
+              "coreKnowledge": [
+                "<strong>Bài đọc (Tập 2, Bài 9–16):</strong> Lời kêu gọi toàn dân tập thể dục; Quả hồng của thỏ con; Chuyện bên cửa sổ; Tay trái và tay phải; Mèo đi câu cá; Học nghề; Ngày như thế nào là đẹp?; A lô, tớ đây.",
+                "<strong>Luyện từ và câu:</strong> từ có nghĩa giống nhau, dấu gạch ngang; dấu ngoặc kép, câu hỏi Bằng gì?; dấu gạch ngang; câu kể, câu hỏi.",
+                "<strong>Viết:</strong> đoạn văn nêu lí do thích hoặc không thích; đoạn văn nói về ước mơ; viết thư điện tử."
+              ],
+              "realLife": "Viết thư điện tử cho bạn: ghi địa chỉ người nhận, tiêu đề, lời chào, nội dung, lời chúc.",
+              "simpleExplain": "Mỗi câu chuyện là một bài học: biết chia sẻ, đoàn kết, chăm chỉ học tập.",
+              "advancedAnalysis": "Dấu gạch ngang đặt đầu lời nói nhân vật hoặc đầu các ý liệt kê; dấu ngoặc kép đánh dấu lời nói trực tiếp hoặc tên riêng được nhấn mạnh.",
+              "quickCheck": {
+                "question": "Bộ phận nào trả lời câu hỏi \"Bằng gì?\" trong câu \"Hai bạn trò chuyện với nhau bằng điện thoại\"?",
+                "options": [
+                  "Hai bạn",
+                  "trò chuyện",
+                  "bằng điện thoại",
+                  "với nhau"
+                ],
+                "answerIndex": 2,
+                "explain": "\"Bằng điện thoại\" chỉ phương tiện, trả lời câu hỏi \"Bằng gì?\"."
+              }
+            }
+          ]
+        },
+        {
+          "id": "tv3-c-cd7",
+          "week": "Tập 2 – Tuần 28–31",
+          "title": "Chủ điểm 7: Đất nước ngàn năm",
+          "topicKey": "tv3-cd7",
+          "description": "Tiếng Việt 3 tập 2, Bài 17–24.",
+          "lessons": [
+            {
+              "id": "tv3-cd7",
+              "title": "Chủ điểm 7: Đất nước ngàn năm",
+              "sgk": {
+                "tap": 2,
+                "bai": [
+                  17,
+                  24
+                ]
+              },
+              "objectives": [
+                "Đọc hiểu các bài đọc về quê hương, đất nước, lịch sử.",
+                "Mở rộng vốn từ về đất nước; viết đoạn văn tả cảnh đẹp quê hương."
+              ],
+              "coreKnowledge": [
+                "<strong>Bài đọc (Tập 2, Bài 17–24):</strong> Đất nước là gì?; Núi quê tôi; Sông Hương; Tiếng nước mình; Nhà rông; Sự tích ông Đùng, bà Đùng; Hai Bà Trưng; Cùng Bác qua suối.",
+                "<strong>Luyện từ và câu:</strong> từ có nghĩa giống nhau, so sánh; vốn từ về đất nước, câu khiến, câu cảm; dấu ngoặc kép, dấu gạch ngang.",
+                "<strong>Viết:</strong> đoạn văn nêu tình cảm với quê hương; tả một cảnh đẹp; nêu tình cảm với một nhân vật."
+              ],
+              "realLife": "Viết đoạn văn tả một cảnh đẹp nơi em sống (dòng sông, ngọn núi, cánh đồng).",
+              "simpleExplain": "Chủ điểm về đất nước: cảnh đẹp, con người và những anh hùng của dân tộc.",
+              "advancedAnalysis": "Khi tả cảnh, quan sát theo trình tự (xa – gần, trên – dưới) và kết hợp so sánh.",
+              "quickCheck": {
+                "question": "Từ nào dưới đây thuộc nhóm từ ngữ về đất nước?",
+                "options": [
+                  "bút chì",
+                  "cặp sách",
+                  "bánh mì",
+                  "non sông"
+                ],
+                "answerIndex": 3,
+                "explain": "\"Non sông\" chỉ đất nước."
+              }
+            }
+          ]
+        },
+        {
+          "id": "tv3-c-cd8",
+          "week": "Tập 2 – Tuần 32–35 (Tuần 35: Ôn tập cuối HKII)",
+          "title": "Chủ điểm 8: Trái Đất của chúng mình",
+          "topicKey": "tv3-cd8",
+          "description": "Tiếng Việt 3 tập 2, Bài 25–30.",
+          "lessons": [
+            {
+              "id": "tv3-cd8",
+              "title": "Chủ điểm 8: Trái Đất của chúng mình",
+              "sgk": {
+                "tap": 2,
+                "bai": [
+                  25,
+                  30
+                ]
+              },
+              "objectives": [
+                "Đọc hiểu các bài đọc về Trái Đất, khoa học và con người.",
+                "Đặt và trả lời câu hỏi Để làm gì?; viết bản tin ngắn."
+              ],
+              "coreKnowledge": [
+                "<strong>Bài đọc (Tập 2, Bài 25–30):</strong> Ngọn lửa Ô-lim-pích; Rô-bốt ở quanh ta; Thư của ông Trái Đất gửi các bạn nhỏ; Những điều nhỏ tớ làm cho Trái Đất; Bác sĩ Y-éc-xanh; Một mái nhà chung.",
+                "<strong>Luyện từ và câu:</strong> dấu hai chấm, câu hỏi Để làm gì?; dấu hai chấm, dấu gạch ngang, dấu ngoặc kép; vốn từ về Trái Đất, ôn câu cảm, câu khiến.",
+                "<strong>Viết:</strong> viết bản tin; đoạn văn kể việc làm bảo vệ môi trường; tả một bức tranh."
+              ],
+              "realLife": "Viết bản tin ngắn cho lớp về buổi nhặt rác ở công viên: khi nào, ở đâu, ai tham gia, kết quả.",
+              "simpleExplain": "Chủ điểm cuối năm: Trái Đất là ngôi nhà chung, ai cũng cần chung tay bảo vệ.",
+              "advancedAnalysis": "Bản tin trả lời các câu hỏi: Việc gì? Khi nào? Ở đâu? Ai tham gia? Kết quả thế nào?",
+              "quickCheck": {
+                "question": "Bộ phận nào trả lời câu hỏi \"Để làm gì?\" trong câu \"Chúng em trồng cây để bảo vệ môi trường\"?",
+                "options": [
+                  "để bảo vệ môi trường",
+                  "Chúng em",
+                  "trồng cây",
+                  "môi trường"
+                ],
+                "answerIndex": 0,
+                "explain": "\"Để bảo vệ môi trường\" chỉ mục đích, trả lời câu hỏi \"Để làm gì?\"."
               }
             }
           ]
         },
         {
           "id": "tv3-c2",
-          "week": "Tuần 19 – 28",
-          "title": "Chủ điểm 2: Kiểu câu, Bộ phận câu & Dấu câu",
+          "week": "Ôn tập",
+          "title": "Ôn tập theo mạch: Kiểu câu, câu hỏi & dấu câu",
           "topicKey": "kieu-cau-viet-doan",
-          "description": "Phân biệt 4 kiểu câu, xác định bộ phận câu (Ở đâu, Khi nào, Bằng gì) và dùng đúng dấu hai chấm, ngoặc kép, gạch ngang.",
+          "description": "Hệ thống lại kiến thức câu và dấu câu đã học trong các chủ điểm.",
           "lessons": [
             {
               "id": "tv3-b3",
-              "title": "Bài 4: Câu kể, Câu hỏi, Câu cảm, Câu khiến",
+              "title": "[Ôn tập theo mạch] Câu kể, câu hỏi, câu cảm, câu khiến",
               "objectives": [
                 "Nhận diện đúng 4 kiểu câu theo mục đích nói và dấu kết thúc câu.",
                 "Dùng đúng dấu chấm (.), dấu chấm hỏi (?), dấu chấm than (!)."
@@ -1358,17 +2280,21 @@ window.APP_PACK = {
                 ],
                 "answerIndex": 0,
                 "explain": "Câu nêu lời khuyên, đề nghị với từ 'nhé' và kết thúc bằng dấu chấm than là câu khiến."
+              },
+              "sgk": {
+                "onTapTheoMach": true
               }
             },
             {
               "id": "tv3-b5",
-              "title": "Bài 5: Bộ phận câu & Dấu câu (Hai chấm, Ngoặc kép, Gạch ngang)",
+              "title": "[Ôn tập theo mạch] Câu hỏi Khi nào?, Ở đâu?, Bằng gì?, Để làm gì? & Dấu câu",
               "objectives": [
                 "Xác định đúng bộ phận câu trả lời cho câu hỏi 'Ở đâu?', 'Khi nào?', 'Bằng gì?', 'Vì sao?'.",
                 "Sử dụng đúng dấu hai chấm (:), dấu ngoặc kép (\" \") và dấu gạch ngang (-)."
               ],
               "coreKnowledge": [
-                "<strong>Bộ phận câu:</strong> 'Khi nào?' chỉ thời gian (<em>Sáng nay, Mùa xuân</em>); 'Ở đâu?' chỉ địa điểm (<em>Trong vườn</em>); 'Bằng gì?' chỉ phương tiện (<em>bằng xe đạp</em>).",
+                "<strong>Đặt và trả lời câu hỏi:</strong> \"Khi nào?\" hỏi thời gian (<em>Sáng nay, Mùa xuân</em>); \"Ở đâu?\" hỏi địa điểm (<em>Trong vườn</em>); \"Bằng gì?\" hỏi phương tiện, cách thức (<em>bằng xe đạp</em>); \"Để làm gì?\" hỏi mục đích (<em>để học tốt hơn</em>).",
+                "<strong>Dấu chấm, dấu chấm hỏi, dấu chấm than:</strong> dấu chấm cuối câu kể; dấu chấm hỏi cuối câu hỏi; dấu chấm than cuối câu cảm, câu khiến.",
                 "<strong>Dấu hai chấm (:):</strong> Báo hiệu phần giải thích, liệt kê hoặc đứng trước lời nói trực tiếp của nhân vật.",
                 "<strong>Dấu ngoặc kép (\" \") & Gạch ngang (-):</strong> Dấu ngoặc kép đánh dấu lời dẫn trực tiếp; dấu gạch ngang đặt ở đầu dòng trước lời thoại nhân vật hoặc các ý liệt kê."
               ],
@@ -1385,20 +2311,121 @@ window.APP_PACK = {
                 ],
                 "answerIndex": 1,
                 "explain": "'Mùa thu' là cụm từ chỉ thời gian nên trả lời cho câu hỏi 'Khi nào?'."
+              },
+              "sgk": {
+                "onTapTheoMach": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "tv3-c1",
+          "week": "Ôn tập",
+          "title": "Ôn tập theo mạch: Từ ngữ & biện pháp so sánh",
+          "topicKey": "tu-loai-so-sanh",
+          "description": "Hệ thống lại từ chỉ sự vật, hoạt động, đặc điểm; so sánh; từ có nghĩa giống nhau, trái ngược.",
+          "lessons": [
+            {
+              "id": "tv3-b1",
+              "title": "[Ôn tập theo mạch] Từ chỉ sự vật, hoạt động, đặc điểm",
+              "objectives": [
+                "Phân biệt được 3 nhóm từ cơ bản: sự vật, hoạt động, đặc điểm.",
+                "Đặt được câu có sử dụng đúng các từ loại vừa học."
+              ],
+              "coreKnowledge": [
+                "<strong>Từ chỉ sự vật:</strong> Tên người, đồ vật, con vật, cây cối, hiện tượng tự nhiên (ví dụ: <em>cô giáo, quyển vở, chú mèo, cơn mưa</em>).",
+                "<strong>Từ chỉ hoạt động:</strong> Chỉ việc làm, vận động của người, vật (ví dụ: <em>chạy, đọc sách, bay lượn</em>).",
+                "<strong>Từ chỉ đặc điểm:</strong> Chỉ màu sắc, hình dáng, tính chất (ví dụ: <em>xanh biếc, cao vút, chăm chỉ</em>)."
+              ],
+              "realLife": "Khi tả một chú cún con, em dùng từ chỉ sự vật (cái đuôi), hoạt động (vẫy đuôi) và đặc điểm (mượt mà, tinh nghịch).",
+              "simpleExplain": "Sự vật là 'cái gì / ai', hoạt động là 'làm gì', còn đặc điểm là 'như thế nào'.",
+              "advancedAnalysis": "Một số từ vừa có thể chỉ hoạt động vừa chỉ trạng thái (như <em>suy nghĩ, lo lắng</em>) — cần đặt vào ngữ cảnh câu để xác định chính xác.",
+              "quickCheck": {
+                "question": "Dòng nào dưới đây gồm toàn các từ chỉ đặc điểm?",
+                "options": [
+                  "học bài, lắng nghe, chăm chú",
+                  "bàn học, chạy bộ, xanh tươi",
+                  "mặt trời, tỏa nắng, ấm áp",
+                  "hiền hậu, rực rỡ, thon thả"
+                ],
+                "answerIndex": 3,
+                "explain": "'hiền hậu, rực rỡ, thon thả' đều trả lời cho câu hỏi 'Như thế nào?', là từ chỉ đặc điểm."
+              },
+              "sgk": {
+                "onTapTheoMach": true
+              }
+            },
+            {
+              "id": "tv3-b2",
+              "title": "[Ôn tập theo mạch] Biện pháp so sánh",
+              "objectives": [
+                "Nhận biết được hai sự vật được so sánh với nhau và từ so sánh (như, là, tựa, giống).",
+                "Viết được câu văn có hình ảnh so sánh sinh động."
+              ],
+              "coreKnowledge": [
+                "<strong>Khái niệm:</strong> So sánh là đối chiếu hai sự vật có nét giống nhau để làm câu văn hay hơn.",
+                "<strong>Cấu trúc:</strong> Sự vật A — Từ so sánh (<em>như, là, tựa, giống như</em>) — Sự vật B.",
+                "<strong>Ví dụ:</strong> 'Trẻ em <strong>như</strong> búp trên cành'."
+              ],
+              "realLife": "Trong bài văn tả cảnh, câu 'Mặt hồ phẳng lặng như một chiếc gương lớn' giúp người đọc dễ hình dung mặt hồ.",
+              "simpleExplain": "So sánh là lấy cái này ví với cái kia có điểm giống nhau, thường có chữ 'như' hoặc 'là' ở giữa.",
+              "advancedAnalysis": "Ngoài so sánh ngang bằng ('như', 'là'), lớp 3 còn gặp so sánh hơn kém ('hơn', 'chẳng bằng').",
+              "quickCheck": {
+                "question": "Trong câu 'Những giọt sương mai long lanh như hạt ngọc', sự vật nào được so sánh với nhau?",
+                "options": [
+                  "Giọt sương với ánh nắng",
+                  "Buổi mai với hạt ngọc",
+                  "Giọt sương mai với hạt ngọc",
+                  "Hạt ngọc với chiếc lá"
+                ],
+                "answerIndex": 2,
+                "explain": "Từ so sánh 'như' nối hai sự vật giống nhau về độ long lanh là 'giọt sương mai' và 'hạt ngọc'."
+              },
+              "sgk": {
+                "onTapTheoMach": true
+              }
+            },
+            {
+              "id": "tv3-b4",
+              "title": "[Ôn tập theo mạch] Từ có nghĩa giống nhau, từ có nghĩa trái ngược nhau",
+              "objectives": [
+                "Tìm được cặp từ có nghĩa giống nhau và cặp từ có nghĩa trái ngược nhau.",
+                "Dùng từ có nghĩa giống nhau để tránh lặp từ khi viết."
+              ],
+              "coreKnowledge": [
+                "<strong>Từ có nghĩa giống nhau:</strong> Các từ khác nhau nhưng cùng chỉ một sự vật, hoạt động hoặc đặc điểm (ví dụ: <em>chăm chỉ – siêng năng; gan dạ – dũng cảm</em>).",
+                "<strong>Từ có nghĩa trái ngược nhau:</strong> Các từ có nghĩa đối lập nhau (ví dụ: <em>cao – thấp; nhanh – chậm; thật thà – dối trá</em>)."
+              ],
+              "realLife": "Khi viết đoạn văn kể về bạn, thay \"chăm chỉ\" bằng \"siêng năng\" ở câu sau để câu văn không bị lặp từ.",
+              "simpleExplain": "Từ có nghĩa giống nhau là các từ \"anh em\" cùng nghĩa; từ có nghĩa trái ngược là các từ \"đối nhau\" như cao – thấp.",
+              "advancedAnalysis": "Các từ có nghĩa giống nhau không phải lúc nào cũng thay thế được cho nhau; cần chọn từ phù hợp với câu (ví dụ \"ăn\" và \"xơi\" khác nhau về sắc thái lễ phép).",
+              "quickCheck": {
+                "question": "Cặp từ nào có nghĩa trái ngược nhau?",
+                "options": [
+                  "nhanh – chậm",
+                  "chăm chỉ – siêng năng",
+                  "to – lớn",
+                  "đẹp – xinh"
+                ],
+                "answerIndex": 0,
+                "explain": "\"Nhanh\" và \"chậm\" có nghĩa trái ngược nhau."
+              },
+              "sgk": {
+                "onTapTheoMach": true
               }
             }
           ]
         },
         {
           "id": "tv3-c3",
-          "week": "Tuần 29 – 35",
-          "title": "Chủ điểm 3: Đọc hiểu văn bản & Tập làm văn viết đoạn",
+          "week": "Ôn tập",
+          "title": "Ôn tập theo mạch: Đọc hiểu & viết đoạn văn",
           "topicKey": "tap-lam-van-3",
-          "description": "Đọc hiểu nội dung văn bản, cảm nhận nhân vật và viết đoạn văn tả đồ vật, kể sự việc, viết thư ngắn.",
+          "description": "Luyện đọc hiểu và viết đoạn văn, thư, tin nhắn, đơn, thông báo, bản tin.",
           "lessons": [
             {
               "id": "tv3-b6",
-              "title": "Bài 6: Đọc hiểu văn bản – Nắm ý chính & Cảm nhận chi tiết",
+              "title": "[Ôn tập theo mạch] Đọc hiểu văn bản – nắm ý chính & cảm nhận chi tiết",
               "objectives": [
                 "Đọc thầm, tìm đúng chi tiết quan trọng và rút ra thông điệp, bài học của câu chuyện hoặc bài thơ.",
                 "Hiểu được tính cách, tình cảm của nhân vật qua lời nói và hành động."
@@ -1420,18 +2447,21 @@ window.APP_PACK = {
                 ],
                 "answerIndex": 2,
                 "explain": "Lời nói, hành động và cách ứng xử của nhân vật thể hiện rõ nhất tính cách của nhân vật đó."
+              },
+              "sgk": {
+                "onTapTheoMach": true
               }
             },
             {
               "id": "tv3-b7",
-              "title": "Bài 7: Viết đoạn văn tả đồ vật, kể sự việc & Viết thư ngắn",
+              "title": "[Ôn tập theo mạch] Viết đoạn văn tả đồ vật, kể sự việc & viết thư ngắn",
               "objectives": [
                 "Viết được đoạn văn ngắn (5–7 câu) tả đồ vật học tập/yêu thích hoặc kể lại một việc làm tốt, trải nghiệm đáng nhớ.",
                 "Biết cấu trúc một bức thư hoặc bưu thiếp ngắn (ngày tháng, lời thưa gửi, nội dung thăm hỏi, lời chúc, chữ ký)."
               ],
               "coreKnowledge": [
                 "<strong>Cấu trúc đoạn văn 3 phần:</strong> Câu mở đoạn (giới thiệu đối tượng) → Các câu thân đoạn (tả bao quát, tả chi tiết hoặc kể diễn biến) → Câu kết đoạn (nêu cảm nghĩ, tình cảm).",
-                "<strong>Bí quyết viết hay:</strong> Kết hợp từ chỉ đặc điểm, từ chỉ hoạt động và ít nhất 1 câu có hình ảnh so sánh hoặc nhân hóa.",
+                "<strong>Bí quyết viết hay:</strong> Kết hợp từ chỉ đặc điểm, từ chỉ hoạt động và ít nhất 1 câu có hình ảnh so sánh.",
                 "<strong>Hình thức đoạn văn:</strong> Chữ đầu tiên lùi vào 1 ô, viết hoa; cuối đoạn có dấu chấm."
               ],
               "realLife": "Viết bưu thiếp chúc mừng sinh nhật ông bà hoặc viết đoạn văn giới thiệu chiếc cặp sách đồng hành cùng em đến trường.",
@@ -1447,6 +2477,9 @@ window.APP_PACK = {
                 ],
                 "answerIndex": 3,
                 "explain": "Câu kết đoạn khép lại đoạn văn bằng cảm xúc trân trọng và thói quen giữ gìn đồ vật của người viết."
+              },
+              "sgk": {
+                "onTapTheoMach": true
               }
             }
           ]
@@ -1501,7 +2534,7 @@ window.APP_PACK = {
           "id": "sim-tv3-tu-loai",
           "title": "Thẻ luyện Từ loại & Biện pháp Tu từ",
           "template": "flashcards",
-          "goal": "Lật thẻ để ghi nhớ cách phân biệt Từ loại (Sự vật, Hoạt động, Đặc điểm), So sánh và Nhân hóa.",
+          "goal": "Lật thẻ để ghi nhớ cách phân biệt Từ loại (Sự vật, Hoạt động, Đặc điểm), So sánh và từ có nghĩa giống nhau – trái ngược.",
           "data": {
             "cards": [
               {
@@ -1517,8 +2550,8 @@ window.APP_PACK = {
                 "back": "Đối chiếu 2 sự vật có nét tương đồng qua từ so sánh: 'như, là, tựa, giống như'."
               },
               {
-                "front": "Dấu hiệu nhận biết biện pháp Nhân hóa?",
-                "back": "Gọi hoặc tả vật bằng từ ngữ của con người (Ví dụ: 'Chị Gió thì thầm hát ru')."
+                "front": "Thế nào là từ có nghĩa trái ngược nhau? Cho ví dụ.",
+                "back": "Là các từ có nghĩa đối lập nhau. Ví dụ: cao – thấp, nhanh – chậm, thật thà – dối trá."
               }
             ]
           }
@@ -1577,7 +2610,7 @@ window.APP_PACK = {
           "type": "Trắc nghiệm",
           "question": "Câu thơ 'Ông trăng tròn như cái đĩa' sử dụng biện pháp nghệ thuật nào?",
           "options": [
-            "Nhân hóa",
+            "Từ chỉ hoạt động",
             "So sánh",
             "Điệp từ",
             "Nói quá"
@@ -1654,19 +2687,19 @@ window.APP_PACK = {
           "topicKey": "tu-loai-so-sanh",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
-          "question": "Câu thơ 'Chị Tre chải tóc bên ao / Nàng Mây áo trắng ghé vào soi gương' sử dụng biện pháp nghệ thuật nào?",
+          "question": "Từ nào có nghĩa giống với từ \"dũng cảm\"?",
           "options": [
-            "Nhân hóa",
-            "So sánh",
-            "Nói quá",
-            "Liệt kê"
+            "gan dạ",
+            "nhút nhát",
+            "hiền lành",
+            "chăm chỉ"
           ],
           "answer": 0,
           "hints": [
-            "Tre được gọi là 'Chị Tre' và biết 'chải tóc'; Mây được gọi là 'Nàng Mây' và biết 'soi gương'.",
-            "Gọi và tả sự vật bằng từ ngữ của người là nhân hóa."
+            "Dũng cảm là không sợ nguy hiểm, khó khăn.",
+            "Tìm từ có cùng nghĩa."
           ],
-          "solution": "Tác giả gọi và tả cây tre, đám mây bằng từ ngữ dành cho con người → biện pháp <strong>nhân hóa</strong>."
+          "solution": "\"Gan dạ\" có nghĩa giống \"dũng cảm\"."
         },
         {
           "id": "tv3-ex7",
@@ -1877,6 +2910,322 @@ window.APP_PACK = {
             "Câu 4: Cảm xúc của em và mọi người sau khi làm việc tốt."
           ],
           "solution": "<strong>Đoạn văn mẫu:</strong> Sáng thứ Hai vừa rồi, trên đường đi học em thấy bạn Lan cùng lớp bị rơi hết sách vở xuống sân trường vì vấp ngã. Em vội chạy tới đỡ bạn đứng dậy, hỏi thăm xem bạn có bị đau không rồi nhặt giúp bạn từng quyển vở. Sau đó, em cùng bạn phủi sạch bụi trên bìa sách và dắt bạn vào lớp học. Bạn Lan cười tươi cảm ơn làm em cảm thấy vô cùng vui vẻ suốt cả ngày hôm đó."
+        },
+        {
+          "id": "tv3-ex19",
+          "topicKey": "tv3-cd1",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "Từ nào là từ chỉ hoạt động?",
+          "options": [
+            "biển",
+            "bơi",
+            "xanh",
+            "cát"
+          ],
+          "answer": 1,
+          "hints": [
+            "Đọc kĩ yêu cầu.",
+            "Từ chỉ hoạt động trả lời câu hỏi \"làm gì?\".",
+            "Loại các từ chỉ sự vật, đặc điểm."
+          ],
+          "solution": "\"Bơi\" là từ chỉ hoạt động."
+        },
+        {
+          "id": "tv3-ex20",
+          "topicKey": "tv3-cd1",
+          "level": "Thông hiểu",
+          "type": "Điền đáp án",
+          "question": "Điền dấu câu thích hợp vào chỗ trống: \"Mẹ dặn em ___ nhớ đội mũ khi ra nắng.\" (gõ dấu)",
+          "accepts": [
+            ":"
+          ],
+          "hints": [
+            "Đọc kĩ yêu cầu.",
+            "Dấu câu đứng trước lời dặn được thuật lại.",
+            "Dấu hai chấm báo hiệu lời nói, lời dặn phía sau."
+          ],
+          "solution": "Dùng dấu hai chấm (:) trước lời dặn của mẹ."
+        },
+        {
+          "id": "tv3-ex21",
+          "topicKey": "tv3-cd2",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "Câu nào là câu cảm?",
+          "options": [
+            "Thư viện có nhiều sách.",
+            "Bạn đã mượn sách chưa?",
+            "Ôi, thư viện trường mình đẹp quá!",
+            "Hãy giữ trật tự trong thư viện."
+          ],
+          "answer": 2,
+          "hints": [
+            "Đọc kĩ yêu cầu.",
+            "Câu cảm bộc lộ cảm xúc.",
+            "Thường có từ \"ôi, chao ôi, quá\" và dấu chấm than."
+          ],
+          "solution": "Câu \"Ôi, thư viện trường mình đẹp quá!\" bộc lộ cảm xúc – câu cảm."
+        },
+        {
+          "id": "tv3-ex22",
+          "topicKey": "tv3-cd2",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Khi viết đơn xin vào câu lạc bộ, phần nào KHÔNG cần có?",
+          "options": [
+            "Tên đơn",
+            "Người nhận đơn",
+            "Chữ kí của người viết",
+            "Một bài thơ về trường"
+          ],
+          "answer": 3,
+          "hints": [
+            "Đọc kĩ yêu cầu.",
+            "Nhớ các phần của một lá đơn.",
+            "Đơn không chứa nội dung sáng tác văn chương."
+          ],
+          "solution": "Đơn gồm quốc hiệu, tên đơn, người nhận, nội dung, chữ kí; không cần bài thơ."
+        },
+        {
+          "id": "tv3-ex23",
+          "topicKey": "tv3-cd3",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "Câu nào là câu khiến?",
+          "options": [
+            "Con hãy lấy giúp mẹ chiếc khăn.",
+            "Mẹ đang nấu cơm.",
+            "Cơm mẹ nấu ngon quá!",
+            "Mẹ đi chợ về chưa?"
+          ],
+          "answer": 0,
+          "hints": [
+            "Đọc kĩ yêu cầu.",
+            "Câu khiến dùng để đề nghị, yêu cầu.",
+            "Thường có từ \"hãy, đừng, chớ, đi, nào\"."
+          ],
+          "solution": "Câu có từ \"hãy\" nêu yêu cầu – câu khiến."
+        },
+        {
+          "id": "tv3-ex24",
+          "topicKey": "tv3-cd3",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Trong câu \"Ông em hiền như bụt\", từ nào là từ so sánh?",
+          "options": [
+            "ông",
+            "như",
+            "hiền",
+            "bụt"
+          ],
+          "answer": 1,
+          "hints": [
+            "Đọc kĩ yêu cầu.",
+            "Từ so sánh nối hai sự vật được so sánh.",
+            "Thường là: như, giống như, tựa, là."
+          ],
+          "solution": "\"Như\" là từ so sánh."
+        },
+        {
+          "id": "tv3-ex25",
+          "topicKey": "tv3-cd4",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "Người làm nghề chữa bệnh cho mọi người gọi là gì?",
+          "options": [
+            "kĩ sư",
+            "nông dân",
+            "bác sĩ",
+            "thợ may"
+          ],
+          "answer": 2,
+          "hints": [
+            "Đọc kĩ yêu cầu.",
+            "Mở rộng vốn từ về nghề nghiệp.",
+            "Nghĩ xem ai làm việc ở bệnh viện."
+          ],
+          "solution": "Bác sĩ là người chữa bệnh."
+        },
+        {
+          "id": "tv3-ex26",
+          "topicKey": "tv3-cd4",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Khi viết thư cho bạn, phần mở đầu thư thường ghi gì?",
+          "options": [
+            "Chữ kí và họ tên",
+            "Lời chúc cuối thư",
+            "Tên bài đọc",
+            "Địa điểm, ngày tháng viết thư và lời xưng hô"
+          ],
+          "answer": 3,
+          "hints": [
+            "Đọc kĩ yêu cầu.",
+            "Nhớ bố cục bức thư.",
+            "Phần đầu, phần chính, phần cuối."
+          ],
+          "solution": "Phần đầu thư ghi địa điểm, thời gian và lời xưng hô (Ví dụ: Lan thân mến!)."
+        },
+        {
+          "id": "tv3-ex27",
+          "topicKey": "tv3-cd5",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Bộ phận nào trả lời câu hỏi \"Ở đâu?\" trong câu \"Bầy voi tắm mát dưới dòng suối\"?",
+          "options": [
+            "dưới dòng suối",
+            "Bầy voi",
+            "tắm mát",
+            "dòng"
+          ],
+          "answer": 0,
+          "hints": [
+            "Đọc kĩ yêu cầu.",
+            "\"Ở đâu?\" hỏi về địa điểm.",
+            "Tìm cụm từ chỉ nơi chốn."
+          ],
+          "solution": "\"Dưới dòng suối\" chỉ địa điểm."
+        },
+        {
+          "id": "tv3-ex28",
+          "topicKey": "tv3-cd5",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "Từ nào có nghĩa giống với từ \"to lớn\"?",
+          "options": [
+            "bé nhỏ",
+            "khổng lồ",
+            "xinh xắn",
+            "thấp bé"
+          ],
+          "answer": 1,
+          "hints": [
+            "Đọc kĩ yêu cầu.",
+            "Tìm từ có cùng nghĩa.",
+            "Loại các từ có nghĩa trái ngược."
+          ],
+          "solution": "\"Khổng lồ\" có nghĩa giống \"to lớn\"."
+        },
+        {
+          "id": "tv3-ex29",
+          "topicKey": "tv3-cd6",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Dấu gạch ngang trong đoạn hội thoại dùng để làm gì?",
+          "options": [
+            "Kết thúc câu kể",
+            "Bộc lộ cảm xúc",
+            "Đánh dấu lời nói của nhân vật",
+            "Ngăn cách các từ cùng nghĩa"
+          ],
+          "answer": 2,
+          "hints": [
+            "Đọc kĩ yêu cầu.",
+            "Nhớ công dụng của dấu gạch ngang.",
+            "Thường đặt ở đầu dòng."
+          ],
+          "solution": "Dấu gạch ngang đặt đầu dòng để đánh dấu lời nói của nhân vật."
+        },
+        {
+          "id": "tv3-ex30",
+          "topicKey": "tv3-cd6",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Khi gửi thư điện tử, mục \"Tiêu đề\" dùng để làm gì?",
+          "options": [
+            "Ghi địa chỉ nhà người nhận",
+            "Ghi chữ kí",
+            "Ghi số điện thoại",
+            "Cho biết ngắn gọn nội dung chính của thư"
+          ],
+          "answer": 3,
+          "hints": [
+            "Đọc kĩ yêu cầu.",
+            "Thư điện tử có địa chỉ người nhận, tiêu đề, nội dung.",
+            "Tiêu đề giúp người nhận biết thư nói về việc gì."
+          ],
+          "solution": "Tiêu đề cho biết nội dung chính của thư điện tử."
+        },
+        {
+          "id": "tv3-ex31",
+          "topicKey": "tv3-cd7",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "Câu nào là câu khiến?",
+          "options": [
+            "Các em hãy giữ gìn cảnh đẹp quê hương.",
+            "Sông Hương rất đẹp.",
+            "Đẹp quá, sông Hương ơi!",
+            "Bạn đã đến Huế chưa?"
+          ],
+          "answer": 0,
+          "hints": [
+            "Đọc kĩ yêu cầu.",
+            "Câu khiến nêu yêu cầu, đề nghị.",
+            "Chú ý từ \"hãy\"."
+          ],
+          "solution": "Câu có từ \"hãy\" là câu khiến."
+        },
+        {
+          "id": "tv3-ex32",
+          "topicKey": "tv3-cd7",
+          "level": "Vận dụng",
+          "type": "Tự luận",
+          "question": "Viết đoạn văn ngắn (4–5 câu) tả một cảnh đẹp ở quê hương em, có ít nhất một hình ảnh so sánh.",
+          "isOpenEnded": true,
+          "sampleKeywords": [
+            "cảnh",
+            "đẹp",
+            "như",
+            "quê"
+          ],
+          "hints": [
+            "Chọn cảnh: dòng sông, cánh đồng, ngọn núi, công viên…",
+            "Tả theo trình tự và dùng từ so sánh \"như\".",
+            "Kết thúc bằng tình cảm của em."
+          ],
+          "solution": "Bài mẫu: Quê em có dòng sông hiền hoà chảy qua cánh đồng lúa. Buổi sáng, mặt sông lấp lánh như dát bạc. Hai bên bờ, những hàng tre xanh rì soi bóng xuống nước. Chiều chiều, chúng em ra bờ sông thả diều. Em rất yêu dòng sông quê mình."
+        },
+        {
+          "id": "tv3-ex33",
+          "topicKey": "tv3-cd8",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Bộ phận nào trả lời câu hỏi \"Để làm gì?\" trong câu \"Rô-bốt được chế tạo để giúp con người làm việc nặng\"?",
+          "options": [
+            "Rô-bốt",
+            "để giúp con người làm việc nặng",
+            "được chế tạo",
+            "việc nặng"
+          ],
+          "answer": 1,
+          "hints": [
+            "Đọc kĩ yêu cầu.",
+            "\"Để làm gì?\" hỏi về mục đích.",
+            "Tìm cụm từ bắt đầu bằng \"để\"."
+          ],
+          "solution": "\"Để giúp con người làm việc nặng\" chỉ mục đích."
+        },
+        {
+          "id": "tv3-ex34",
+          "topicKey": "tv3-cd8",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Một bản tin ngắn cần trả lời những câu hỏi nào?",
+          "options": [
+            "Chỉ cần nêu cảm xúc",
+            "Chỉ cần kể một câu chuyện cổ tích",
+            "Việc gì? Khi nào? Ở đâu? Ai tham gia? Kết quả ra sao?",
+            "Chỉ cần vẽ tranh"
+          ],
+          "answer": 2,
+          "hints": [
+            "Đọc kĩ yêu cầu.",
+            "Bản tin đưa tin về một sự việc có thật.",
+            "Cần đủ thông tin chính."
+          ],
+          "solution": "Bản tin trả lời: việc gì, khi nào, ở đâu, ai tham gia, kết quả."
         }
       ],
       "exams": [
@@ -1927,18 +3276,18 @@ window.APP_PACK = {
               "topicKey": "tu-loai-so-sanh",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
-              "question": "Câu văn nào dưới đây có sử dụng biện pháp <strong>nhân hóa</strong>?",
+              "question": "Câu văn nào dưới đây có sử dụng biện pháp <strong>so sánh</strong>?",
               "options": [
                 "Cây bàng có tán lá rộng.",
-                "Bác đồng hồ tích tắc nhắc em thức dậy đúng giờ.",
+                "Mặt hồ phẳng lặng như tấm gương.",
                 "Quyển sách này rất dày.",
                 "Nước suối trong vắt."
               ],
               "answer": 1,
               "hints": [
-                "Tìm câu gọi hoặc tả đồ vật như con người."
+                "Tìm câu có từ so sánh \"như\"."
               ],
-              "solution": "Gọi đồng hồ là 'Bác' và tả biết 'nhắc em thức dậy' là biện pháp nhân hóa."
+              "solution": "\"Mặt hồ phẳng lặng như tấm gương\" so sánh mặt hồ với tấm gương qua từ \"như\"."
             },
             {
               "id": "tv3-15p-q4",
@@ -2099,18 +3448,18 @@ window.APP_PACK = {
               "topicKey": "tap-lam-van-3",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
-              "question": "Đọc đoạn thơ: 'Mặt trời xuống biển như hòn lửa / Sóng đã cài then, đêm sập cửa'. Tác giả đã sử dụng hai biện pháp nghệ thuật nào?",
+              "question": "Câu văn \"Những bông hoa sen trên mặt hồ trông như những ngọn đèn hồng\" sử dụng biện pháp nào?",
               "options": [
-                "So sánh ('như hòn lửa') và Nhân hóa ('cài then, sập cửa')",
-                "Chỉ có phép lặp từ",
-                "Chỉ có câu hỏi và câu cảm",
-                "Không có biện pháp tu từ nào"
+                "So sánh",
+                "Câu hỏi",
+                "Liệt kê dấu câu",
+                "Không có biện pháp nào"
               ],
               "answer": 0,
               "hints": [
-                "Câu 1 có từ 'như'; Câu 2 tả sóng và đêm làm hành động của người."
+                "Chú ý từ \"như\"."
               ],
-              "solution": "Câu 1 dùng phép <strong>so sánh</strong>, câu 2 dùng phép <strong>nhân hóa</strong>."
+              "solution": "Câu văn so sánh bông hoa sen với ngọn đèn hồng qua từ \"như\" – biện pháp <strong>so sánh</strong>."
             },
             {
               "id": "tv3-hk-q2",
@@ -2309,12 +3658,12 @@ window.APP_PACK = {
             "level": "Vận dụng cao",
             "type": "Tự luận",
             "isOpenEnded": true,
-            "question": "Sáng tạo câu văn: Hãy viết 2 câu văn tả cảnh buổi sáng trên sân trường, trong đó có sử dụng ít nhất 1 biện pháp <strong>nhân hóa</strong>.",
+            "question": "Sáng tạo câu văn: Hãy viết 2 câu văn tả cảnh buổi sáng trên sân trường, trong đó có ít nhất 1 hình ảnh <strong>so sánh</strong>.",
             "hints": [
-              "Chọn một sự vật: ông Mặt Trời, chị Gió, hàng phượng vĩ, bác trống trường...",
-              "Dùng từ ngữ chỉ hoạt động/tính cách con người để tả sự vật đó."
+              "Chọn một sự vật: hàng phượng vĩ, ánh nắng, sân trường…",
+              "Dùng từ so sánh \"như, giống như, tựa\" để đối chiếu với một sự vật khác."
             ],
-            "solution": "<strong>Gợi ý mẫu:</strong> Sáng sớm, ông Mặt Trời mỉm cười rạng rỡ rải những tia nắng ấm áp xuống sân trường. Hàng phượng vĩ đứng dọc lối đi khẽ vẫy những cành lá xanh rì như đang chào đón chúng em vào lớp."
+            "solution": "<strong>Gợi ý mẫu:</strong> Sáng sớm, nắng vàng trải khắp sân trường như một tấm thảm mềm. Hàng phượng vĩ đứng dọc lối đi, tán lá xanh mướt giống như những chiếc ô khổng lồ."
           }
         ]
       }
@@ -2328,372 +3677,792 @@ window.APP_PACK = {
       "lang": "en",
       "curriculum": [
         {
-          "id": "e3-c1",
-          "week": "Units 1 – 5",
-          "title": "Chương 1: Units 1–5 – Hello, Names, Friends & Hobbies",
-          "topicKey": "greetings-hobbies",
-          "description": "Chào hỏi, hỏi thăm sức khỏe, hỏi tên tuổi, số đếm 1–10, giới thiệu bạn bè, bộ phận cơ thể và sở thích.",
+          "id": "e3-c0",
+          "week": "Tập 1",
+          "title": "Starter: Numbers & The alphabet",
+          "topicKey": "starter",
+          "description": "Phần khởi động trước Unit 1 (SGK Tập 1, tr.7–9).",
           "lessons": [
             {
-              "id": "e3-b1",
-              "title": "Lesson 1: Hello & How Are You? (Unit 1)",
+              "id": "e3-starter",
+              "title": "Starter: Numbers & The alphabet",
+              "sgk": {
+                "starter": true
+              },
               "objectives": [
-                "Chào hỏi lịch sự khi gặp bạn bè hoặc thầy cô: Hello! / Hi!",
-                "Hỏi thăm sức khỏe và đáp lại tự nhiên: How are you? – Fine, thank you. / I'm fine, thanks.",
-                "Nói lời tạm biệt: Bye! / Goodbye!"
+                "Đếm và đọc các số từ 1 đến 10.",
+                "Đọc và viết bảng chữ cái tiếng Anh."
               ],
               "coreKnowledge": [
-                "<strong>Greeting:</strong> <em>Hello! Hi! I am Minh.</em>",
-                "<strong>Asking how someone is:</strong> <em>How are you? Fine, thank you. I am fine, thanks.</em>",
-                "<strong>Saying goodbye:</strong> <em>Bye, Mai! Goodbye, Miss Hien!</em>"
+                "<strong>A. Numbers:</strong> one, two, three, four, five, six, seven, eight, nine, ten.",
+                "<strong>B. The alphabet:</strong> 26 chữ cái từ A đến Z.",
+                "<strong>C. Fun time:</strong> hát và chơi trò chơi với số, chữ cái."
               ],
-              "realLife": "Gặp bạn mới hoặc thầy cô ở cổng trường buổi sáng: \"Hello, Miss Hien. How are you?\" – \"I'm fine, thank you.\"",
-              "simpleExplain": "Khi chào thân mật với bạn, dùng \"Hi!\" hoặc \"Hello!\". Khi hỏi \"How are you?\" (Bạn có khỏe không?), ta đáp \"Fine, thank you.\" hoặc \"I'm fine, thanks.\" rồi chào tạm biệt bằng \"Bye!\" hoặc \"Goodbye!\".",
-              "advancedAnalysis": "\"I'm\" là dạng viết tắt của \"I am\". Với thầy cô giáo, ta lịch sự gọi kèm danh xưng như Miss (cô), Mr (thầy): \"Hello, Miss Hoa.\"",
+              "realLife": "Đếm số bạn trong tổ bằng tiếng Anh; đánh vần tên của mình: N-A-M.",
+              "simpleExplain": "Starter là phần khởi động: làm quen với số đếm và chữ cái trước khi vào Unit 1.",
+              "advancedAnalysis": "Một số chữ cái dễ nhầm khi đọc: G – J, E – I, B – V; luyện nghe và đọc nhiều lần.",
               "quickCheck": {
-                "question": "Choose the best response: 'Hello, Ben. How are you?' – '________.'",
+                "question": "Which number is \"seven\"?",
                 "options": [
-                  "Fine, thank you.",
-                  "My name is Ben.",
-                  "I am eight years old.",
-                  "Nice to meet you, Ben."
+                  "7",
+                  "6",
+                  "8",
+                  "9"
                 ],
                 "answerIndex": 0,
-                "explain": "'How are you?' là câu hỏi thăm sức khỏe nên đáp lại bằng 'Fine, thank you.'."
+                "explain": "\"Seven\" là số 7."
               }
-            },
+            }
+          ]
+        },
+        {
+          "id": "e3-c1",
+          "week": "Tập 1",
+          "title": "Units 1–5 & Review 1: Hello, Our names, Our friends, Our bodies, My hobbies",
+          "topicKey": "greetings-hobbies",
+          "description": "Global Success 3 Tập 1.",
+          "lessons": [
             {
-              "id": "e3-b2",
-              "title": "Lesson 2: Names, Ages & Numbers 1–10 (Unit 2)",
+              "id": "e3-u01",
+              "title": "Unit 1: Hello",
+              "sgk": {
+                "unit": 1
+              },
               "objectives": [
-                "Hỏi và trả lời về tên: What's your name? – My name's ...",
-                "Hỏi và trả lời về tuổi: How old are you? – I'm ... years old.",
-                "Nhận biết và đếm các số từ 1 đến 10 (one, two, ..., ten)."
+                "Nhận biết và dùng từ vựng chủ đề \"Hello\".",
+                "Hỏi và trả lời theo mẫu câu của Unit 1."
               ],
               "coreKnowledge": [
-                "<strong>Asking for a name:</strong> <em>What is your name? My name is Linh.</em>",
-                "<strong>Asking for age:</strong> <em>How old are you? I am eight years old.</em>",
-                "<strong>Numbers from 1 to 10:</strong> <em>One, two, three, four, five, six, seven, eight, nine, ten.</em>"
+                "<strong>Từ vựng:</strong> hello, hi, goodbye, bye, fine, thank you.",
+                "<strong>Mẫu câu:</strong> \"Hello, I'm Mai.\" – \"Hi, Mai. I'm Nam.\"; \"How are you?\" – \"Fine, thank you.\".",
+                "<strong>Cấu trúc bài:</strong> 3 Lesson – nghe và nhắc lại, nghe và khoanh, hát/chant, đọc, viết, Project."
               ],
-              "realLife": "Làm quen với bạn mới ở câu lạc bộ Tiếng Anh: hỏi tên rồi hỏi tuổi để biết bạn có học cùng lớp 3 với mình không.",
-              "simpleExplain": "Nhớ cặp câu hỏi: \"What's your name?\" (Tên bạn là gì?) → \"My name's ...\". Còn \"How old are you?\" (Bạn bao nhiêu tuổi?) → \"I'm ... years old.\" (từ 2 tuổi trở lên nhớ có \"s\" ở \"years\").",
-              "advancedAnalysis": "\"What's\" = \"What is\" và \"My name's\" = \"My name is\". Khi trả lời tuổi 1 tuổi dùng \"one year old\", từ 2 tuổi trở lên dùng \"years old\" (ví dụ: eight years old).",
+              "realLife": "Chào thầy cô và bạn bè khi đến lớp.",
+              "simpleExplain": "Unit 1 giúp em nói về \"Hello\" bằng những câu ngắn, dễ nhớ.",
+              "advancedAnalysis": "Luyện nói theo cặp: một bạn hỏi, một bạn trả lời, rồi đổi vai.",
               "quickCheck": {
-                "question": "Complete the dialogue: 'What's your name?' – '________ Nam.'",
+                "question": "\"How are you?\" – \"________\"",
                 "options": [
-                  "How old are you",
-                  "My name's",
-                  "I am eight",
-                  "Fine, thanks"
+                  "I'm eight.",
+                  "Fine, thank you.",
+                  "It's a pen.",
+                  "Goodbye."
                 ],
                 "answerIndex": 1,
-                "explain": "Trả lời câu hỏi tên 'What's your name?' bằng 'My name's Nam.'."
+                "explain": "Trả lời câu hỏi thăm sức khoẻ: Fine, thank you."
               }
             },
             {
-              "id": "e3-b3",
-              "title": "Lesson 3: Friends, Body Parts & Hobbies (Units 3–5)",
+              "id": "e3-u02",
+              "title": "Unit 2: Our names",
+              "sgk": {
+                "unit": 2
+              },
               "objectives": [
-                "Giới thiệu bạn ở gần và ở xa: This is ... / That is ... và hỏi xác nhận Is this/that ...?",
-                "Gọi tên các bộ phận cơ thể và làm theo hiệu lệnh: face, eye, ear, nose, mouth, hand; Touch your ...!",
-                "Hỏi và nói về sở thích: What's your hobby? – I like singing / swimming / painting / running."
+                "Nhận biết và dùng từ vựng chủ đề \"Our names\".",
+                "Hỏi và trả lời theo mẫu câu của Unit 2."
               ],
               "coreKnowledge": [
-                "<strong>Introducing friends:</strong> <em>This is Mai. That is Bill. Is that Lucy? Yes, it is. No, it is not.</em>",
-                "<strong>Body parts and commands:</strong> <em>Touch your nose! Open your mouth! Wash your hands!</em>",
-                "<strong>Talking about hobbies:</strong> <em>What is your hobby? It is singing. I like painting and swimming.</em>"
+                "<strong>Từ vựng:</strong> name, years old, how, what.",
+                "<strong>Mẫu câu:</strong> \"What's your name?\" – \"My name's Linh.\"; \"How old are you?\" – \"I'm eight years old.\".",
+                "<strong>Cấu trúc bài:</strong> 3 Lesson – nghe và nhắc lại, nghe và khoanh, hát/chant, đọc, viết, Project."
               ],
-              "realLife": "Chơi trò \"Simon says\": Touch your ear! / Open your eyes! và kể với bạn về sở thích của mình như vẽ tranh, bơi lội, ca hát.",
-              "simpleExplain": "\"This is...\" dùng để chỉ người/vật ở gần, \"That is...\" dùng để chỉ người/vật ở xa. Sau \"I like ...\" (Tôi thích ...), động từ chỉ hoạt động luôn thêm đuôi \"-ing\" (singing, dancing, cooking).",
-              "advancedAnalysis": "Khi nói \"I like + V-ing\", chú ý biến đổi chính tả: \"dance → dancing\" (bỏ e), \"swim → swimming\" (gấp đôi m), \"run → running\" (gấp đôi n). Danh từ số nhiều bộ phận cơ thể thường có \"s\": two eyes, two ears, two hands.",
+              "realLife": "Giới thiệu tên và tuổi với bạn mới.",
+              "simpleExplain": "Unit 2 giúp em nói về \"Our names\" bằng những câu ngắn, dễ nhớ.",
+              "advancedAnalysis": "Luyện nói theo cặp: một bạn hỏi, một bạn trả lời, rồi đổi vai.",
               "quickCheck": {
-                "question": "Choose the correct sentence to talk about a hobby:",
+                "question": "\"How old are you?\" – \"________\"",
                 "options": [
-                  "I like draw.",
-                  "I like to draws.",
-                  "I like drawing.",
-                  "My hobby drawing."
+                  "My name's Linh.",
+                  "Fine, thanks.",
+                  "I'm eight years old.",
+                  "It's blue."
                 ],
                 "answerIndex": 2,
-                "explain": "Cấu trúc nói sở thích là 'I like + V-ing' → 'I like drawing.'."
+                "explain": "Hỏi tuổi: How old are you? → I'm … years old."
+              }
+            },
+            {
+              "id": "e3-u03",
+              "title": "Unit 3: Our friends",
+              "sgk": {
+                "unit": 3
+              },
+              "objectives": [
+                "Nhận biết và dùng từ vựng chủ đề \"Our friends\".",
+                "Hỏi và trả lời theo mẫu câu của Unit 3."
+              ],
+              "coreKnowledge": [
+                "<strong>Từ vựng:</strong> friend, this, that, yes, no.",
+                "<strong>Mẫu câu:</strong> \"This is Mary.\"; \"Is that Ben?\" – \"Yes, it is.\" / \"No, it isn't.\".",
+                "<strong>Cấu trúc bài:</strong> 3 Lesson – nghe và nhắc lại, nghe và khoanh, hát/chant, đọc, viết, Project."
+              ],
+              "realLife": "Giới thiệu bạn của em với bố mẹ.",
+              "simpleExplain": "Unit 3 giúp em nói về \"Our friends\" bằng những câu ngắn, dễ nhớ.",
+              "advancedAnalysis": "Luyện nói theo cặp: một bạn hỏi, một bạn trả lời, rồi đổi vai.",
+              "quickCheck": {
+                "question": "\"Is that Ben?\" – \"No, ________.\"",
+                "options": [
+                  "it is",
+                  "I am",
+                  "he is",
+                  "it isn't"
+                ],
+                "answerIndex": 3,
+                "explain": "Trả lời phủ định: No, it isn't."
+              }
+            },
+            {
+              "id": "e3-u04",
+              "title": "Unit 4: Our bodies",
+              "sgk": {
+                "unit": 4
+              },
+              "objectives": [
+                "Nhận biết và dùng từ vựng chủ đề \"Our bodies\".",
+                "Hỏi và trả lời theo mẫu câu của Unit 4."
+              ],
+              "coreKnowledge": [
+                "<strong>Từ vựng:</strong> face, eye, ear, nose, mouth, hand.",
+                "<strong>Mẫu câu:</strong> \"What's this?\" – \"It's an eye.\"; \"Touch your nose!\"; \"Open your mouth!\".",
+                "<strong>Cấu trúc bài:</strong> 3 Lesson – nghe và nhắc lại, nghe và khoanh, hát/chant, đọc, viết, Project."
+              ],
+              "realLife": "Chơi trò \"Simon says\" chỉ các bộ phận cơ thể.",
+              "simpleExplain": "Unit 4 giúp em nói về \"Our bodies\" bằng những câu ngắn, dễ nhớ.",
+              "advancedAnalysis": "Luyện nói theo cặp: một bạn hỏi, một bạn trả lời, rồi đổi vai.",
+              "quickCheck": {
+                "question": "\"________ your mouth!\" (Hãy há miệng ra!)",
+                "options": [
+                  "Open",
+                  "Close",
+                  "Touch",
+                  "Sit"
+                ],
+                "answerIndex": 0,
+                "explain": "\"Open your mouth!\" nghĩa là hãy há miệng ra."
+              }
+            },
+            {
+              "id": "e3-u05",
+              "title": "Unit 5: My hobbies",
+              "sgk": {
+                "unit": 5
+              },
+              "objectives": [
+                "Nhận biết và dùng từ vựng chủ đề \"My hobbies\".",
+                "Hỏi và trả lời theo mẫu câu của Unit 5."
+              ],
+              "coreKnowledge": [
+                "<strong>Từ vựng:</strong> singing, dancing, drawing, painting, swimming, running, cooking.",
+                "<strong>Mẫu câu:</strong> \"What's your hobby?\" – \"It's singing.\" / \"I like dancing.\".",
+                "<strong>Cấu trúc bài:</strong> 3 Lesson – nghe và nhắc lại, nghe và khoanh, hát/chant, đọc, viết, Project."
+              ],
+              "realLife": "Kể về sở thích của em với bạn.",
+              "simpleExplain": "Unit 5 giúp em nói về \"My hobbies\" bằng những câu ngắn, dễ nhớ.",
+              "advancedAnalysis": "Luyện nói theo cặp: một bạn hỏi, một bạn trả lời, rồi đổi vai.",
+              "quickCheck": {
+                "question": "\"What's your hobby?\" – \"It's ________.\"",
+                "options": [
+                  "swim",
+                  "swimming",
+                  "swims",
+                  "to swim"
+                ],
+                "answerIndex": 1,
+                "explain": "Sau \"It's\" dùng danh từ chỉ sở thích dạng -ing: swimming."
+              }
+            },
+            {
+              "id": "e3-review1",
+              "title": "Review 1 & Fun time (Units 1–5)",
+              "sgk": {
+                "review": 1
+              },
+              "objectives": [
+                "Ôn tập từ vựng và mẫu câu của Units 1–5.",
+                "Tự đánh giá kĩ năng nghe, nói, đọc, viết."
+              ],
+              "coreKnowledge": [
+                "<strong>Ôn tập:</strong> chào hỏi; hỏi tên, tuổi; giới thiệu bạn; bộ phận cơ thể; sở thích.",
+                "<strong>Fun time:</strong> trò chơi, bài hát ôn lại kiến thức."
+              ],
+              "realLife": "Làm bài Review như một bài kiểm tra nhỏ, ghi lại từ còn quên để học lại.",
+              "simpleExplain": "Review 1 gom lại những gì đã học ở Units 1–5.",
+              "advancedAnalysis": "Ôn tập theo từng mẫu câu: hỏi – đáp, rồi mở rộng bằng từ vựng mới.",
+              "quickCheck": {
+                "question": "\"What's your hobby?\" – \"I like ________.\"",
+                "options": [
+                  "draw",
+                  "drawing",
+                  "draws",
+                  "drew"
+                ],
+                "answerIndex": 1,
+                "explain": "I like + V-ing."
               }
             }
           ]
         },
         {
           "id": "e3-c2",
-          "week": "Units 6 – 10",
-          "title": "Chương 2: Units 6–10 – School, Instructions, Things & Break Time",
+          "week": "Tập 1",
+          "title": "Units 6–10 & Review 2: Our school, Classroom instructions, My school things, Colours, Break time activities",
           "topicKey": "school-colours",
-          "description": "Các phòng học trong trường, khẩu lệnh lớp học, đồ dùng học tập, màu sắc và hoạt động giờ ra chơi.",
+          "description": "Global Success 3 Tập 1.",
           "lessons": [
             {
-              "id": "e3-b4",
-              "title": "Lesson 4: Our School & Classroom Instructions (Units 6–7)",
+              "id": "e3-u06",
+              "title": "Unit 6: Our school",
+              "sgk": {
+                "unit": 6
+              },
               "objectives": [
-                "Nhận biết các phòng và khu vực ở trường: school, classroom, library, playground, gym, art room, music room, computer room.",
-                "Hỏi đường và mời đi đến địa điểm ở trường: Let's go to the library!",
-                "Hiểu và xin phép bằng khẩu lệnh lớp học: Stand up! Sit down! May I come in? – Yes, you can. / No, you can't."
+                "Nhận biết và dùng từ vựng chủ đề \"Our school\".",
+                "Hỏi và trả lời theo mẫu câu của Unit 6."
               ],
               "coreKnowledge": [
-                "<strong>Places at school:</strong> <em>Is this our school? Yes, it is. Let us go to the computer room.</em>",
-                "<strong>Classroom instructions:</strong> <em>Stand up, please! Sit down, please! Open your book! Close your book!</em>",
-                "<strong>Asking permission:</strong> <em>May I come in? Yes, you can. May I go out? No, you cannot.</em>"
+                "<strong>Từ vựng:</strong> school, classroom, library, music room, art room, gym, computer room, playground.",
+                "<strong>Mẫu câu:</strong> \"Is this our classroom?\" – \"Yes, it is.\"; \"Let's go to the library!\".",
+                "<strong>Cấu trúc bài:</strong> 3 Lesson – nghe và nhắc lại, nghe và khoanh, hát/chant, đọc, viết, Project."
               ],
-              "realLife": "Xin phép cô giáo vào lớp bằng Tiếng Anh: \"May I come in, Miss?\" hoặc rủ bạn ra thư viện giờ đọc sách: \"Let's go to the library!\"",
-              "simpleExplain": "\"Let's go to the + tên phòng\" dùng để rủ bạn cùng đi đâu đó. Khi muốn xin phép cô giáo vào lớp, ra ngoài hoặc mở sách, ta dùng mẫu câu lịch sự \"May I ...?\".",
-              "advancedAnalysis": "\"Let's\" là viết tắt của \"Let us\". Trả lời đồng ý cho câu \"May I ...?\" dùng \"Yes, you can.\" và từ chối lịch sự dùng \"No, you can't.\" (\"can't\" = \"cannot\").",
+              "realLife": "Dẫn bạn mới đi thăm các phòng trong trường.",
+              "simpleExplain": "Unit 6 giúp em nói về \"Our school\" bằng những câu ngắn, dễ nhớ.",
+              "advancedAnalysis": "Luyện nói theo cặp: một bạn hỏi, một bạn trả lời, rồi đổi vai.",
               "quickCheck": {
-                "question": "Complete the polite request: '________ I come in, teacher?' – 'Yes, you can.'",
+                "question": "\"We read books in the ________.\"",
                 "options": [
-                  "Do",
-                  "Is",
-                  "Are",
-                  "May"
+                  "gym",
+                  "music room",
+                  "library",
+                  "playground"
+                ],
+                "answerIndex": 2,
+                "explain": "Đọc sách ở thư viện: library."
+              }
+            },
+            {
+              "id": "e3-u07",
+              "title": "Unit 7: Classroom instructions",
+              "sgk": {
+                "unit": 7
+              },
+              "objectives": [
+                "Nhận biết và dùng từ vựng chủ đề \"Classroom instructions\".",
+                "Hỏi và trả lời theo mẫu câu của Unit 7."
+              ],
+              "coreKnowledge": [
+                "<strong>Từ vựng:</strong> stand up, sit down, open, close, come here, go out.",
+                "<strong>Mẫu câu:</strong> \"Stand up, please!\"; \"May I go out?\" – \"Yes, you can.\" / \"No, you can't.\".",
+                "<strong>Cấu trúc bài:</strong> 3 Lesson – nghe và nhắc lại, nghe và khoanh, hát/chant, đọc, viết, Project."
+              ],
+              "realLife": "Xin phép cô giáo khi muốn ra ngoài.",
+              "simpleExplain": "Unit 7 giúp em nói về \"Classroom instructions\" bằng những câu ngắn, dễ nhớ.",
+              "advancedAnalysis": "Luyện nói theo cặp: một bạn hỏi, một bạn trả lời, rồi đổi vai.",
+              "quickCheck": {
+                "question": "\"May I come in?\" – \"Yes, ________.\"",
+                "options": [
+                  "I can",
+                  "it is",
+                  "I do",
+                  "you can"
                 ],
                 "answerIndex": 3,
-                "explain": "Xin phép làm gì trong lớp học dùng 'May I + động từ...?'."
+                "explain": "Đồng ý lời xin phép: Yes, you can."
               }
             },
             {
-              "id": "e3-b5",
-              "title": "Lesson 5: School Things & Colours (Units 8–9)",
+              "id": "e3-u08",
+              "title": "Unit 8: My school things",
+              "sgk": {
+                "unit": 8
+              },
               "objectives": [
-                "Gọi tên đồ dùng học tập: pen, pencil, ruler, eraser, book, notebook, pencil case, school bag.",
-                "Hỏi về sở hữu đồ vật: Do you have a/an ...? – Yes, I do. / No, I don't.",
-                "Phân biệt số ít và số nhiều khi hỏi màu sắc: What colour is it? / What colour are they?"
+                "Nhận biết và dùng từ vựng chủ đề \"My school things\".",
+                "Hỏi và trả lời theo mẫu câu của Unit 8."
               ],
               "coreKnowledge": [
-                "<strong>Possession:</strong> <em>Do you have a ruler? Yes, I do. Do you have an eraser? No, I do not.</em>",
-                "<strong>Singular colour:</strong> <em>What colour is it? It is blue.</em>",
-                "<strong>Plural colours:</strong> <em>What colour are they? They are green and yellow.</em>"
+                "<strong>Từ vựng:</strong> book, pen, pencil, ruler, eraser, school bag, pencil case.",
+                "<strong>Mẫu câu:</strong> \"Do you have a ruler?\" – \"Yes, I do.\" / \"No, I don't.\"; \"This is my pen.\".",
+                "<strong>Cấu trúc bài:</strong> 3 Lesson – nghe và nhắc lại, nghe và khoanh, hát/chant, đọc, viết, Project."
               ],
-              "realLife": "Hỏi mượn cục tẩy hoặc tả màu chiếc hộp bút mới của mình với bạn cùng bàn.",
-              "simpleExplain": "1 đồ vật (số ít) dùng \"is it\" → \"It's...\". Từ 2 đồ vật trở lên (số nhiều, thường thêm \"s\" như pens, books, rulers) dùng \"are they\" → \"They're...\".",
-              "advancedAnalysis": "Trước danh từ số ít bắt đầu bằng phụ âm dùng mạo từ \"a\" (a book, a ruler); trước danh từ số ít bắt đầu bằng nguyên âm u, e, o, a, i dùng \"an\" (an eraser, an orange pen).",
+              "realLife": "Kiểm tra đồ dùng học tập trong cặp trước khi đi học.",
+              "simpleExplain": "Unit 8 giúp em nói về \"My school things\" bằng những câu ngắn, dễ nhớ.",
+              "advancedAnalysis": "Luyện nói theo cặp: một bạn hỏi, một bạn trả lời, rồi đổi vai.",
               "quickCheck": {
-                "question": "Choose the correct question: 'What colour ________ the notebooks?' – 'They're red.'",
+                "question": "\"Do you have ________ eraser?\"",
                 "options": [
-                  "are",
-                  "is",
-                  "am",
-                  "do"
+                  "an",
+                  "a",
+                  "any",
+                  "the"
                 ],
                 "answerIndex": 0,
-                "explain": "'the notebooks' là danh từ số nhiều nên đi với động từ 'are'."
+                "explain": "\"Eraser\" bắt đầu bằng nguyên âm nên dùng \"an\"."
               }
             },
             {
-              "id": "e3-b6",
-              "title": "Lesson 6: Break Time Activities (Unit 10)",
+              "id": "e3-u09",
+              "title": "Unit 9: Colours",
+              "sgk": {
+                "unit": 9
+              },
               "objectives": [
-                "Nói được tên các trò chơi và môn thể thao giờ ra chơi: play badminton, play basketball, play football, play chess, play word puzzles, chat with friends.",
-                "Hỏi và trả lời bạn làm gì vào giờ ra chơi: What do you do at break time? – I play ..."
+                "Nhận biết và dùng từ vựng chủ đề \"Colours\".",
+                "Hỏi và trả lời theo mẫu câu của Unit 9."
               ],
               "coreKnowledge": [
-                "<strong>Asking about break time:</strong> <em>What do you do at break time? I play football with my friends.</em>",
-                "<strong>Sports and games:</strong> <em>I play badminton. I play basketball. I play chess. I do word puzzles.</em>",
-                "<strong>Chatting at break time:</strong> <em>We chat with our friends in the playground.</em>"
+                "<strong>Từ vựng:</strong> red, blue, green, yellow, white, black, orange, pink.",
+                "<strong>Mẫu câu:</strong> \"What colour is it?\" – \"It's red.\"; \"What colour are they?\" – \"They're blue.\".",
+                "<strong>Cấu trúc bài:</strong> 3 Lesson – nghe và nhắc lại, nghe và khoanh, hát/chant, đọc, viết, Project."
               ],
-              "realLife": "Trò chuyện với bạn về những trò chơi yêu thích ở sân trường trong giờ ra chơi 15 phút.",
-              "simpleExplain": "Với các môn thể thao có bóng hoặc cờ như football, badminton, basketball, table tennis, chess, ta dùng động từ \"play\" (play football, play chess). Giới từ đi với \"break time\" là \"at\" (at break time).",
-              "advancedAnalysis": "Phân biệt cụm từ hay dùng: \"play badminton/football/chess\" (chơi thể thao/cờ), \"do word puzzles\" (giải ô chữ), và \"chat with friends\" (trò chuyện với bạn bè).",
+              "realLife": "Nói màu sắc đồ dùng học tập của em.",
+              "simpleExplain": "Unit 9 giúp em nói về \"Colours\" bằng những câu ngắn, dễ nhớ.",
+              "advancedAnalysis": "Luyện nói theo cặp: một bạn hỏi, một bạn trả lời, rồi đổi vai.",
               "quickCheck": {
-                "question": "Complete: 'What do you do ________ break time?' – 'I play badminton.'",
+                "question": "\"What colour are your pens?\" – \"________ green.\"",
                 "options": [
-                  "on",
-                  "at",
-                  "under",
-                  "between"
+                  "It's",
+                  "They're",
+                  "I'm",
+                  "This is"
                 ],
                 "answerIndex": 1,
-                "explain": "Cụm từ đúng là 'at break time' (vào giờ ra chơi)."
+                "explain": "Hỏi về nhiều vật (are … pens) → They're."
+              }
+            },
+            {
+              "id": "e3-u10",
+              "title": "Unit 10: Break time activities",
+              "sgk": {
+                "unit": 10
+              },
+              "objectives": [
+                "Nhận biết và dùng từ vựng chủ đề \"Break time activities\".",
+                "Hỏi và trả lời theo mẫu câu của Unit 10."
+              ],
+              "coreKnowledge": [
+                "<strong>Từ vựng:</strong> football, basketball, badminton, chess, chat, skip, play.",
+                "<strong>Mẫu câu:</strong> \"What do you do at break time?\" – \"I play football.\".",
+                "<strong>Cấu trúc bài:</strong> 3 Lesson – nghe và nhắc lại, nghe và khoanh, hát/chant, đọc, viết, Project."
+              ],
+              "realLife": "Kể các trò chơi giờ ra chơi.",
+              "simpleExplain": "Unit 10 giúp em nói về \"Break time activities\" bằng những câu ngắn, dễ nhớ.",
+              "advancedAnalysis": "Luyện nói theo cặp: một bạn hỏi, một bạn trả lời, rồi đổi vai.",
+              "quickCheck": {
+                "question": "\"What do you do at break time?\" – \"I ________ badminton.\"",
+                "options": [
+                  "plays",
+                  "playing",
+                  "play",
+                  "am play"
+                ],
+                "answerIndex": 2,
+                "explain": "Chủ ngữ \"I\" + play."
+              }
+            },
+            {
+              "id": "e3-review2",
+              "title": "Review 2 & Fun time (Units 6–10)",
+              "sgk": {
+                "review": 2
+              },
+              "objectives": [
+                "Ôn tập từ vựng và mẫu câu của Units 6–10.",
+                "Tự đánh giá kĩ năng nghe, nói, đọc, viết."
+              ],
+              "coreKnowledge": [
+                "<strong>Ôn tập:</strong> phòng học trong trường; câu mệnh lệnh và xin phép; đồ dùng học tập; màu sắc; hoạt động giờ ra chơi.",
+                "<strong>Fun time:</strong> trò chơi, bài hát ôn lại kiến thức."
+              ],
+              "realLife": "Làm bài Review như một bài kiểm tra nhỏ, ghi lại từ còn quên để học lại.",
+              "simpleExplain": "Review 2 gom lại những gì đã học ở Units 6–10.",
+              "advancedAnalysis": "Ôn tập theo từng mẫu câu: hỏi – đáp, rồi mở rộng bằng từ vựng mới.",
+              "quickCheck": {
+                "question": "\"May I go out?\" – \"No, ________.\"",
+                "options": [
+                  "I can't",
+                  "it isn't",
+                  "you can't",
+                  "I don't"
+                ],
+                "answerIndex": 2,
+                "explain": "Từ chối lời xin phép: No, you can't."
               }
             }
           ]
         },
         {
           "id": "e3-c3",
-          "week": "Units 11 – 15",
-          "title": "Chương 3: Units 11–15 – Family, Jobs, House, Rooms & Food",
+          "week": "Tập 2",
+          "title": "Units 11–15 & Review 3: My family, Jobs, My house, My bedroom, At the dining table",
           "topicKey": "family-home-food",
-          "description": "Thành viên gia đình, số đếm 11–20, nghề nghiệp, các phòng trong nhà, đồ vật trong phòng và đồ ăn thức uống.",
+          "description": "Global Success 3 Tập 2.",
           "lessons": [
             {
-              "id": "e3-b7",
-              "title": "Lesson 7: My Family & Numbers 11–20 (Unit 11)",
+              "id": "e3-u11",
+              "title": "Unit 11: My family",
+              "sgk": {
+                "unit": 11
+              },
               "objectives": [
-                "Gọi tên các thành viên gia đình: father, mother, brother, sister.",
-                "Hỏi đây/kia là ai và hỏi tuổi của người thân: Who's this/that? How old is your brother/sister?",
-                "Đếm và viết đúng các số từ 11 đến 20 (eleven đến twenty)."
+                "Nhận biết và dùng từ vựng chủ đề \"My family\".",
+                "Hỏi và trả lời theo mẫu câu của Unit 11."
               ],
               "coreKnowledge": [
-                "<strong>Asking who someone is:</strong> <em>Who is this? It is my mother. Who is that? It is my brother.</em>",
-                "<strong>Asking family age:</strong> <em>How old is your sister? She is twelve years old. How old is your brother? He is fifteen.</em>",
-                "<strong>Numbers from 11 to 20:</strong> <em>Eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty.</em>"
+                "<strong>Từ vựng:</strong> father, mother, brother, sister, grandfather, grandmother.",
+                "<strong>Mẫu câu:</strong> \"Who's this?\" – \"It's my father.\"; \"How old is he?\" – \"He's forty.\".",
+                "<strong>Cấu trúc bài:</strong> 3 Lesson – nghe và nhắc lại, nghe và khoanh, hát/chant, đọc, viết, Project."
               ],
-              "realLife": "Cầm bức ảnh gia đình giới thiệu cho bạn nước ngoài biết tên và tuổi của bố mẹ, anh chị em.",
-              "simpleExplain": "Hỏi người dùng \"Who's this?\" (Đây là ai?). Với nam (father, brother) trả lời bằng \"He's ...\", với nữ (mother, sister) trả lời bằng \"She's ...\".",
-              "advancedAnalysis": "Chú ý chính tả các số dễ nhầm: \"twelve\" (12), \"thirteen\" (13, không phải threeteen), \"fifteen\" (15, không phải fiveteen), và \"twenty\" (20).",
+              "realLife": "Giới thiệu ảnh gia đình với bạn.",
+              "simpleExplain": "Unit 11 giúp em nói về \"My family\" bằng những câu ngắn, dễ nhớ.",
+              "advancedAnalysis": "Luyện nói theo cặp: một bạn hỏi, một bạn trả lời, rồi đổi vai.",
               "quickCheck": {
-                "question": "Choose the correct pronoun: 'How old is your brother?' – '________ is fourteen years old.'",
+                "question": "\"________ is that?\" – \"It's my grandmother.\"",
                 "options": [
-                  "She",
-                  "It",
-                  "He",
-                  "They"
-                ],
-                "answerIndex": 2,
-                "explain": "'brother' (anh/em trai) là nam số ít nên dùng đại từ 'He'."
-              }
-            },
-            {
-              "id": "e3-b8",
-              "title": "Lesson 8: Jobs & My House (Units 12–13)",
-              "objectives": [
-                "Nói được tên các nghề nghiệp quen thuộc: teacher, doctor, nurse, driver, worker, cook, farmer, singer.",
-                "Hỏi nghề nghiệp của người thân: What's his/her job? – He's/She's a ...",
-                "Hỏi vị trí các phòng trong nhà: living room, bedroom, kitchen, bathroom; Where's the ...? – It's here/there."
-              ],
-              "coreKnowledge": [
-                "<strong>Talking about jobs:</strong> <em>What is his job? He is a driver. What is her job? She is a nurse.</em>",
-                "<strong>Negating a job:</strong> <em>Is she a doctor? Yes, she is. No, she is not. She is a teacher.</em>",
-                "<strong>Rooms in a house:</strong> <em>Where is the kitchen? It is here. Where is the bathroom? It is over there.</em>"
-              ],
-              "realLife": "Kể về nghề nghiệp của bố mẹ ở lớp và giới thiệu ngôi nhà của mình khi có bạn đến chơi.",
-              "simpleExplain": "Hỏi nghề nghiệp của nam dùng \"What's his job?\" → \"He's a ...\", của nữ dùng \"What's her job?\" → \"She's a ...\". Luôn nhớ đặt \"a/an\" trước tên nghề nghiệp số ít (a teacher, an actor).",
-              "advancedAnalysis": "Hỏi vị trí 1 phòng/đồ vật dùng \"Where's the ...? – It's here / It's there.\" Khi hỏi vị trí nhiều đồ vật dùng \"Where are the ...? – They're on/in/near ...\".",
-              "quickCheck": {
-                "question": "Choose the best answer: 'What's your father's job?' – '________.'",
-                "options": [
-                  "She is a nurse.",
-                  "It is in the kitchen.",
-                  "He is forty years old.",
-                  "He is a worker."
+                  "What",
+                  "How",
+                  "Where",
+                  "Who"
                 ],
                 "answerIndex": 3,
-                "explain": "Hỏi nghề nghiệp của bố ('father' → nam → 'He') nên đáp án đúng là 'He is a worker.'."
+                "explain": "Hỏi về người: Who."
               }
             },
             {
-              "id": "e3-b9",
-              "title": "Lesson 9: Bedroom Things & Food & Drinks (Units 14–15)",
+              "id": "e3-u12",
+              "title": "Unit 12: Jobs",
+              "sgk": {
+                "unit": 12
+              },
               "objectives": [
-                "Miêu tả đồ vật và tính chất trong phòng ngủ: bed, desk, chair, door, window, lamp; big, small, new, old.",
-                "Hỏi và trả lời đồ ăn thức uống yêu thích: bread, chicken, fish, rice, meat, beans, eggs, milk, juice, water.",
-                "Mời và gọi món lịch sự: Would you like some ...? – Yes, please. / No, thanks. What would you like to eat/drink?"
+                "Nhận biết và dùng từ vựng chủ đề \"Jobs\".",
+                "Hỏi và trả lời theo mẫu câu của Unit 12."
               ],
               "coreKnowledge": [
-                "<strong>Describing a room:</strong> <em>There is a bed in the room. There are two chairs. The desk is new and big.</em>",
-                "<strong>Offering food and drinks:</strong> <em>Would you like some milk? Yes, please. No, thanks.</em>",
-                "<strong>Ordering food:</strong> <em>What would you like to eat? I would like some bread and eggs, please.</em>"
+                "<strong>Từ vựng:</strong> doctor, teacher, farmer, worker, nurse, driver, cook, singer.",
+                "<strong>Mẫu câu:</strong> \"What's his job?\" – \"He's a doctor.\"; \"What's her job?\" – \"She's a nurse.\".",
+                "<strong>Cấu trúc bài:</strong> 3 Lesson – nghe và nhắc lại, nghe và khoanh, hát/chant, đọc, viết, Project."
               ],
-              "realLife": "Mời bạn đến nhà uống nước cam (\"Would you like some orange juice?\") và gọi món ăn trưa cùng gia đình.",
-              "simpleExplain": "Dùng \"There is a ...\" cho 1 đồ vật và \"There are ...\" cho từ 2 đồ vật trở lên. Khi muốn mời ai ăn/uống lịch sự, dùng \"Would you like some ...?\". Đáp lại đồng ý là \"Yes, please.\", từ chối là \"No, thanks.\".",
-              "advancedAnalysis": "\"I'd like\" là viết tắt của \"I would like\". Với đồ ăn/thức uống không đếm được (bread, milk, water, rice, juice), ta dùng \"some\" thay cho \"a/an\": \"some milk\", \"some rice\".",
+              "realLife": "Kể nghề nghiệp của bố mẹ.",
+              "simpleExplain": "Unit 12 giúp em nói về \"Jobs\" bằng những câu ngắn, dễ nhớ.",
+              "advancedAnalysis": "Luyện nói theo cặp: một bạn hỏi, một bạn trả lời, rồi đổi vai.",
               "quickCheck": {
-                "question": "Complete the polite offer: 'Would you like some apple juice?' – '________, please.'",
+                "question": "\"What's her job?\" – \"________ a teacher.\"",
                 "options": [
-                  "Yes",
-                  "No",
-                  "Sorry",
-                  "Fine"
+                  "She's",
+                  "He's",
+                  "It's",
+                  "I'm"
                 ],
                 "answerIndex": 0,
-                "explain": "Đồng ý lời mời 'Would you like...?' dùng 'Yes, please.'."
+                "explain": "Hỏi về \"her\" (cô ấy) → She's."
+              }
+            },
+            {
+              "id": "e3-u13",
+              "title": "Unit 13: My house",
+              "sgk": {
+                "unit": 13
+              },
+              "objectives": [
+                "Nhận biết và dùng từ vựng chủ đề \"My house\".",
+                "Hỏi và trả lời theo mẫu câu của Unit 13."
+              ],
+              "coreKnowledge": [
+                "<strong>Từ vựng:</strong> house, living room, kitchen, bedroom, bathroom, garden.",
+                "<strong>Mẫu câu:</strong> \"Where's the ball?\" – \"It's in the garden.\"; \"Where are the books?\" – \"They're in the bedroom.\".",
+                "<strong>Cấu trúc bài:</strong> 3 Lesson – nghe và nhắc lại, nghe và khoanh, hát/chant, đọc, viết, Project."
+              ],
+              "realLife": "Tìm đồ vật trong nhà theo lời bố mẹ.",
+              "simpleExplain": "Unit 13 giúp em nói về \"My house\" bằng những câu ngắn, dễ nhớ.",
+              "advancedAnalysis": "Luyện nói theo cặp: một bạn hỏi, một bạn trả lời, rồi đổi vai.",
+              "quickCheck": {
+                "question": "\"Where ________ the chairs?\" – \"They're in the kitchen.\"",
+                "options": [
+                  "is",
+                  "are",
+                  "am",
+                  "be"
+                ],
+                "answerIndex": 1,
+                "explain": "\"Chairs\" số nhiều → are."
+              }
+            },
+            {
+              "id": "e3-u14",
+              "title": "Unit 14: My bedroom",
+              "sgk": {
+                "unit": 14
+              },
+              "objectives": [
+                "Nhận biết và dùng từ vựng chủ đề \"My bedroom\".",
+                "Hỏi và trả lời theo mẫu câu của Unit 14."
+              ],
+              "coreKnowledge": [
+                "<strong>Từ vựng:</strong> bed, desk, chair, lamp, door, window, big, small.",
+                "<strong>Mẫu câu:</strong> \"There's a lamp.\"; \"There are two windows.\"; \"The bed is big.\".",
+                "<strong>Cấu trúc bài:</strong> 3 Lesson – nghe và nhắc lại, nghe và khoanh, hát/chant, đọc, viết, Project."
+              ],
+              "realLife": "Tả phòng ngủ của em.",
+              "simpleExplain": "Unit 14 giúp em nói về \"My bedroom\" bằng những câu ngắn, dễ nhớ.",
+              "advancedAnalysis": "Luyện nói theo cặp: một bạn hỏi, một bạn trả lời, rồi đổi vai.",
+              "quickCheck": {
+                "question": "\"There ________ two windows in my bedroom.\"",
+                "options": [
+                  "is",
+                  "am",
+                  "are",
+                  "be"
+                ],
+                "answerIndex": 2,
+                "explain": "Hai cửa sổ (số nhiều) → There are."
+              }
+            },
+            {
+              "id": "e3-u15",
+              "title": "Unit 15: At the dining table",
+              "sgk": {
+                "unit": 15
+              },
+              "objectives": [
+                "Nhận biết và dùng từ vựng chủ đề \"At the dining table\".",
+                "Hỏi và trả lời theo mẫu câu của Unit 15."
+              ],
+              "coreKnowledge": [
+                "<strong>Từ vựng:</strong> rice, bread, meat, fish, chicken, milk, water, juice.",
+                "<strong>Mẫu câu:</strong> \"Would you like some milk?\" – \"Yes, please.\" / \"No, thanks.\".",
+                "<strong>Cấu trúc bài:</strong> 3 Lesson – nghe và nhắc lại, nghe và khoanh, hát/chant, đọc, viết, Project."
+              ],
+              "realLife": "Mời bạn ăn uống lịch sự trong bữa cơm.",
+              "simpleExplain": "Unit 15 giúp em nói về \"At the dining table\" bằng những câu ngắn, dễ nhớ.",
+              "advancedAnalysis": "Luyện nói theo cặp: một bạn hỏi, một bạn trả lời, rồi đổi vai.",
+              "quickCheck": {
+                "question": "\"Would you like some juice?\" – \"No, ________.\"",
+                "options": [
+                  "please",
+                  "I do",
+                  "it is",
+                  "thanks"
+                ],
+                "answerIndex": 3,
+                "explain": "Từ chối lịch sự: No, thanks."
+              }
+            },
+            {
+              "id": "e3-review3",
+              "title": "Review 3 & Fun time (Units 11–15)",
+              "sgk": {
+                "review": 3
+              },
+              "objectives": [
+                "Ôn tập từ vựng và mẫu câu của Units 11–15.",
+                "Tự đánh giá kĩ năng nghe, nói, đọc, viết."
+              ],
+              "coreKnowledge": [
+                "<strong>Ôn tập:</strong> gia đình; nghề nghiệp; các phòng trong nhà; đồ vật phòng ngủ; đồ ăn thức uống.",
+                "<strong>Fun time:</strong> trò chơi, bài hát ôn lại kiến thức."
+              ],
+              "realLife": "Làm bài Review như một bài kiểm tra nhỏ, ghi lại từ còn quên để học lại.",
+              "simpleExplain": "Review 3 gom lại những gì đã học ở Units 11–15.",
+              "advancedAnalysis": "Ôn tập theo từng mẫu câu: hỏi – đáp, rồi mở rộng bằng từ vựng mới.",
+              "quickCheck": {
+                "question": "\"Where's the cat?\" – \"It's ________ the kitchen.\"",
+                "options": [
+                  "on the",
+                  "at a",
+                  "to",
+                  "in"
+                ],
+                "answerIndex": 3,
+                "explain": "Ở trong bếp: in the kitchen."
               }
             }
           ]
         },
         {
           "id": "e3-c4",
-          "week": "Units 16 – 20",
-          "title": "Chương 4: Units 16–20 – Pets, Toys, Activities & The Zoo",
+          "week": "Tập 2",
+          "title": "Units 16–20 & Review 4: My pets, Our toys, Playing and doing, Outdoor activities, At the zoo",
           "topicKey": "pets-toys-activities",
-          "description": "Thú cưng, đồ chơi, các hoạt động trong nhà và ngoài trời với thì hiện tại tiếp diễn, và các con vật ở sở thú.",
+          "description": "Global Success 3 Tập 2.",
           "lessons": [
             {
-              "id": "e3-b10",
-              "title": "Lesson 10: My Pets & Our Toys (Units 16–17)",
+              "id": "e3-u16",
+              "title": "Unit 16: My pets",
+              "sgk": {
+                "unit": 16
+              },
               "objectives": [
-                "Gọi tên thú cưng và đồ chơi: cat, dog, bird, rabbit, parrot, goldfish; car, plane, train, bus, truck, teddy bear, kite.",
-                "Hỏi số lượng thú cưng và đồ chơi: How many ... do you have? – I have ...",
-                "Phân biệt have (I/you/they) và has (he/she) khi nói về sở hữu đồ chơi."
+                "Nhận biết và dùng từ vựng chủ đề \"My pets\".",
+                "Hỏi và trả lời theo mẫu câu của Unit 16."
               ],
               "coreKnowledge": [
-                "<strong>Asking about pets:</strong> <em>Do you have any pets? Yes, I do. How many parrots do you have? I have two parrots.</em>",
-                "<strong>Toys with have and has:</strong> <em>I have a red car. She has two teddy bears. He has three planes.</em>",
-                "<strong>Plural goldfish:</strong> <em>I have one goldfish. My sister has four goldfish.</em>"
+                "<strong>Từ vựng:</strong> dog, cat, rabbit, parrot, goldfish, mouse.",
+                "<strong>Mẫu câu:</strong> \"Do you have any parrots?\" – \"Yes, I do.\"; \"How many dogs do you have?\" – \"I have two.\".",
+                "<strong>Cấu trúc bài:</strong> 3 Lesson – nghe và nhắc lại, nghe và khoanh, hát/chant, đọc, viết, Project."
               ],
-              "realLife": "Kể cho bạn nghe về thú cưng mình nuôi ở nhà hoặc bộ sưu tập ô tô, máy bay đồ chơi của anh/chị.",
-              "simpleExplain": "Trong câu hỏi số lượng, sau \"How many\" danh từ luôn ở dạng số nhiều (How many dogs/planes...?). Nhớ: \"I/You/We/They + have\", còn \"He/She/It + has\".",
-              "advancedAnalysis": "Danh từ \"goldfish\" (cá vàng) có dạng số ít và số nhiều giống hệt nhau: \"one goldfish\", \"three goldfish\" (không thêm \"-es\"). Với câu hỏi có từ 2 con/món trở lên dùng \"any\": \"Do you have any cats?\".",
+              "realLife": "Kể về thú cưng nhà em.",
+              "simpleExplain": "Unit 16 giúp em nói về \"My pets\" bằng những câu ngắn, dễ nhớ.",
+              "advancedAnalysis": "Luyện nói theo cặp: một bạn hỏi, một bạn trả lời, rồi đổi vai.",
               "quickCheck": {
-                "question": "Choose the correct verb: 'My brother ________ two new toy cars.'",
+                "question": "\"Do you have ________ cats?\" – \"Yes, I do.\"",
+                "options": [
+                  "any",
+                  "a",
+                  "an",
+                  "much"
+                ],
+                "answerIndex": 0,
+                "explain": "Câu hỏi với danh từ số nhiều dùng \"any\"."
+              }
+            },
+            {
+              "id": "e3-u17",
+              "title": "Unit 17: Our toys",
+              "sgk": {
+                "unit": 17
+              },
+              "objectives": [
+                "Nhận biết và dùng từ vựng chủ đề \"Our toys\".",
+                "Hỏi và trả lời theo mẫu câu của Unit 17."
+              ],
+              "coreKnowledge": [
+                "<strong>Từ vựng:</strong> doll, kite, ball, car, robot, teddy bear, train.",
+                "<strong>Mẫu câu:</strong> \"He has a robot.\"; \"She has two dolls.\"; \"They have three balls.\".",
+                "<strong>Cấu trúc bài:</strong> 3 Lesson – nghe và nhắc lại, nghe và khoanh, hát/chant, đọc, viết, Project."
+              ],
+              "realLife": "Kể đồ chơi của các bạn trong lớp.",
+              "simpleExplain": "Unit 17 giúp em nói về \"Our toys\" bằng những câu ngắn, dễ nhớ.",
+              "advancedAnalysis": "Luyện nói theo cặp: một bạn hỏi, một bạn trả lời, rồi đổi vai.",
+              "quickCheck": {
+                "question": "\"Lucy ________ a yellow kite.\"",
                 "options": [
                   "have",
                   "has",
-                  "are",
+                  "having",
                   "is"
                 ],
                 "answerIndex": 1,
-                "explain": "'My brother' (ngôi thứ ba số ít = He) đi với động từ 'has'."
+                "explain": "Chủ ngữ ngôi thứ ba số ít → has."
               }
             },
             {
-              "id": "e3-b11",
-              "title": "Lesson 11: Playing & Outdoor Activities (Units 18–19)",
+              "id": "e3-u18",
+              "title": "Unit 18: Playing and doing",
+              "sgk": {
+                "unit": 18
+              },
               "objectives": [
-                "Nói được hoạt động đang diễn ra trong nhà: reading, writing, watching TV, listening to music, drawing a picture, cooking.",
-                "Nói được hoạt động ngoài trời: skipping, skating, cycling, flying a kite, painting.",
-                "Đặt và trả lời câu hỏi thì hiện tại tiếp diễn: What are you doing? / What's he/she doing?"
+                "Nhận biết và dùng từ vựng chủ đề \"Playing and doing\".",
+                "Hỏi và trả lời theo mẫu câu của Unit 18."
               ],
               "coreKnowledge": [
-                "<strong>Asking what you are doing:</strong> <em>What are you doing? I am reading a book. I am drawing a picture.</em>",
-                "<strong>Asking what he or she is doing:</strong> <em>What is he doing? He is flying a kite. What is she doing? She is skipping.</em>",
-                "<strong>Outdoor activities:</strong> <em>Nam is cycling in the park. Mai and Lucy are skating.</em>"
+                "<strong>Từ vựng:</strong> reading, writing, drawing, singing, dancing, listening to music.",
+                "<strong>Mẫu câu:</strong> \"What are you doing?\" – \"I'm drawing.\".",
+                "<strong>Cấu trúc bài:</strong> 3 Lesson – nghe và nhắc lại, nghe và khoanh, hát/chant, đọc, viết, Project."
               ],
-              "realLife": "Gọi điện hỏi bạn đang làm gì vào cuối tuần hoặc tả cảnh các bạn đang thả diều, đạp xe ngoài công viên.",
-              "simpleExplain": "Khi hỏi ai đó \"đang làm gì\" ngay lúc nói, ta dùng công thức: am / is / are + động từ thêm \"-ing\" (I'm reading, He's cycling, They're skating).",
-              "advancedAnalysis": "Quy tắc thêm \"-ing\": (1) Bỏ \"e\" câm ở cuối trước khi thêm \"-ing\": write → writing, cycle → cycling, skate → skating; (2) Gấp đôi phụ âm cuối với từ 1 âm tiết tận cùng 1 nguyên âm + 1 phụ âm: skip → skipping, run → running, swim → swimming.",
+              "realLife": "Nói việc em đang làm khi bạn gọi điện.",
+              "simpleExplain": "Unit 18 giúp em nói về \"Playing and doing\" bằng những câu ngắn, dễ nhớ.",
+              "advancedAnalysis": "Luyện nói theo cặp: một bạn hỏi, một bạn trả lời, rồi đổi vai.",
               "quickCheck": {
-                "question": "Choose the correct sentence:",
+                "question": "\"What are you doing?\" – \"I'm ________ a book.\"",
                 "options": [
-                  "She is cycle in the park.",
-                  "She cycling in the park.",
-                  "She is cycling in the park.",
-                  "She are cycling in the park."
+                  "read",
+                  "reads",
+                  "reading",
+                  "to read"
                 ],
                 "answerIndex": 2,
-                "explain": "'She' đi với 'is' và động từ 'cycle' bỏ 'e' thêm '-ing' thành 'cycling'."
+                "explain": "Thì hiện tại tiếp diễn: am + V-ing."
               }
             },
             {
-              "id": "e3-b12",
-              "title": "Lesson 12: At the Zoo (Unit 20)",
+              "id": "e3-u19",
+              "title": "Unit 19: Outdoor activities",
+              "sgk": {
+                "unit": 19
+              },
               "objectives": [
-                "Gọi tên các con vật ở sở thú: tiger, elephant, monkey, peacock, horse, lion.",
-                "Hỏi và trả lời bạn nhìn thấy con vật gì: What can you see? – I can see a/an ...",
-                "Hỏi và tả con vật đang làm gì: What's the monkey doing? – It's swinging / climbing / dancing / counting."
+                "Nhận biết và dùng từ vựng chủ đề \"Outdoor activities\".",
+                "Hỏi và trả lời theo mẫu câu của Unit 19."
               ],
               "coreKnowledge": [
-                "<strong>What can you see:</strong> <em>What can you see at the zoo? I can see a tiger and an elephant.</em>",
-                "<strong>What animals are doing:</strong> <em>What is the monkey doing? It is swinging. What is the peacock doing? It is dancing.</em>",
-                "<strong>Describing zoo animals:</strong> <em>The elephant is dancing. The tiger is running.</em>"
+                "<strong>Từ vựng:</strong> flying a kite, cycling, skating, skipping, playing football.",
+                "<strong>Mẫu câu:</strong> \"What's he doing?\" – \"He's cycling.\"; \"What are they doing?\" – \"They're skipping.\".",
+                "<strong>Cấu trúc bài:</strong> 3 Lesson – nghe và nhắc lại, nghe và khoanh, hát/chant, đọc, viết, Project."
               ],
-              "realLife": "Đi tham quan vườn thú cuối tuần cùng gia đình, gọi tên con vật và nói xem chúng đang leo trèo, nhảy múa hay đu cây.",
-              "simpleExplain": "Hỏi \"Bạn nhìn thấy gì?\" dùng \"What can you see?\" → \"I can see a/an ...\". Hỏi 1 con vật đang làm gì dùng \"What's the + tên con vật + doing?\" → \"It's + V-ing\".",
-              "advancedAnalysis": "Nhớ dùng \"an elephant\" vì \"elephant\" bắt đầu bằng nguyên âm \"e\", còn \"a tiger\", \"a monkey\", \"a peacock\" dùng mạo từ \"a\".",
+              "realLife": "Kể các bạn đang làm gì ở công viên.",
+              "simpleExplain": "Unit 19 giúp em nói về \"Outdoor activities\" bằng những câu ngắn, dễ nhớ.",
+              "advancedAnalysis": "Luyện nói theo cặp: một bạn hỏi, một bạn trả lời, rồi đổi vai.",
               "quickCheck": {
-                "question": "Choose the best answer: 'What can you see?' – 'I can see ________.'",
+                "question": "\"What is Nam doing?\" – \"He is ________ a kite.\"",
                 "options": [
-                  "a elephant",
-                  "an monkey",
-                  "a peacock",
-                  "two tiger"
+                  "fly",
+                  "flies",
+                  "flew",
+                  "flying"
                 ],
-                "answerIndex": 2,
-                "explain": "'peacock' bắt đầu bằng phụ âm 'p' nên dùng 'a peacock'; 'elephant' phải dùng 'an', còn 'two' phải đi với 'tigers'."
+                "answerIndex": 3,
+                "explain": "He is + V-ing: flying."
+              }
+            },
+            {
+              "id": "e3-u20",
+              "title": "Unit 20: At the zoo",
+              "sgk": {
+                "unit": 20
+              },
+              "objectives": [
+                "Nhận biết và dùng từ vựng chủ đề \"At the zoo\".",
+                "Hỏi và trả lời theo mẫu câu của Unit 20."
+              ],
+              "coreKnowledge": [
+                "<strong>Từ vựng:</strong> elephant, monkey, tiger, peacock, giraffe, bear.",
+                "<strong>Mẫu câu:</strong> \"What can you see?\" – \"I can see a monkey.\"; \"What's the monkey doing?\" – \"It's climbing.\".",
+                "<strong>Cấu trúc bài:</strong> 3 Lesson – nghe và nhắc lại, nghe và khoanh, hát/chant, đọc, viết, Project."
+              ],
+              "realLife": "Kể chuyến đi thăm vườn thú.",
+              "simpleExplain": "Unit 20 giúp em nói về \"At the zoo\" bằng những câu ngắn, dễ nhớ.",
+              "advancedAnalysis": "Luyện nói theo cặp: một bạn hỏi, một bạn trả lời, rồi đổi vai.",
+              "quickCheck": {
+                "question": "\"What can you see?\" – \"I can see ________ elephant.\"",
+                "options": [
+                  "an",
+                  "a",
+                  "any",
+                  "two"
+                ],
+                "answerIndex": 0,
+                "explain": "\"Elephant\" bắt đầu bằng nguyên âm → an."
+              }
+            },
+            {
+              "id": "e3-review4",
+              "title": "Review 4 & Fun time (Units 16–20)",
+              "sgk": {
+                "review": 4
+              },
+              "objectives": [
+                "Ôn tập từ vựng và mẫu câu của Units 16–20.",
+                "Tự đánh giá kĩ năng nghe, nói, đọc, viết."
+              ],
+              "coreKnowledge": [
+                "<strong>Ôn tập:</strong> thú cưng; đồ chơi; hoạt động đang diễn ra; hoạt động ngoài trời; con vật ở vườn thú.",
+                "<strong>Fun time:</strong> trò chơi, bài hát ôn lại kiến thức."
+              ],
+              "realLife": "Làm bài Review như một bài kiểm tra nhỏ, ghi lại từ còn quên để học lại.",
+              "simpleExplain": "Review 4 gom lại những gì đã học ở Units 16–20.",
+              "advancedAnalysis": "Ôn tập theo từng mẫu câu: hỏi – đáp, rồi mở rộng bằng từ vựng mới.",
+              "quickCheck": {
+                "question": "\"What are they doing?\" – \"They're ________.\"",
+                "options": [
+                  "skating",
+                  "skate",
+                  "skates",
+                  "to skate"
+                ],
+                "answerIndex": 0,
+                "explain": "They're + V-ing."
               }
             }
           ]
@@ -3566,6 +5335,60 @@ window.APP_PACK = {
             "Tổng số thú cưng của Minh là 2 + 1 = 3."
           ],
           "solution": "Minh có 2 cats + 1 dog = 3 thú cưng ('three pets in total')."
+        },
+        {
+          "id": "e3-ex41",
+          "topicKey": "starter",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "Which number is \"nine\"?",
+          "options": [
+            "5",
+            "9",
+            "19",
+            "6"
+          ],
+          "answer": 1,
+          "hints": [
+            "Đọc lại các số từ one đến ten.",
+            "\"nine\" là số đứng sau \"eight\"."
+          ],
+          "solution": "\"Nine\" là số 9."
+        },
+        {
+          "id": "e3-ex42",
+          "topicKey": "starter",
+          "level": "Nhận biết",
+          "type": "Điền đáp án",
+          "question": "Write the letter that comes after \"M\" in the alphabet:",
+          "accepts": [
+            "n",
+            "N"
+          ],
+          "hints": [
+            "Đọc thầm bảng chữ cái: … K, L, M, …",
+            "Chữ cái tiếp theo là?"
+          ],
+          "solution": "Sau M là N."
+        },
+        {
+          "id": "e3-ex43",
+          "topicKey": "starter",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Five + three = ________",
+          "options": [
+            "seven",
+            "nine",
+            "eight",
+            "six"
+          ],
+          "answer": 2,
+          "hints": [
+            "5 + 3 = ?",
+            "Đọc kết quả bằng tiếng Anh."
+          ],
+          "solution": "5 + 3 = 8 → eight."
         }
       ],
       "exams": [
@@ -4663,15 +6486,15 @@ window.APP_PACK = {
       "lang": "vi",
       "curriculum": [
         {
-          "id": "tn3-c1",
-          "week": "Tuần 1 – 9",
-          "title": "Chương 1: Gia đình & Cộng đồng địa phương",
-          "topicKey": "gia-dinh-cong-dong",
-          "description": "Họ hàng nội ngoại, ngày kỉ niệm gia đình, phòng tránh hỏa hoạn ở nhà và hoạt động sản xuất, tiêu dùng tiết kiệm.",
+          "id": "tn3-cd1",
+          "week": "Học kì I",
+          "title": "Chủ đề 1: Gia đình",
+          "topicKey": "tn3-gia-dinh",
+          "description": "SGK Bài 1–4.",
           "lessons": [
             {
               "id": "tn3-b1",
-              "title": "Bài 1: Họ hàng & Ngày kỉ niệm của gia đình",
+              "title": "Bài 1: Họ hàng và những ngày kỉ niệm của gia đình",
               "objectives": [
                 "Nêu được mối quan hệ giữa các thành viên trong gia đình và họ hàng bên nội, bên ngoại.",
                 "Kể được tên một số ngày kỉ niệm hoặc sự kiện quan trọng của gia đình và bày tỏ tình cảm yêu thương."
@@ -4694,11 +6517,16 @@ window.APP_PACK = {
                 ],
                 "answerIndex": 1,
                 "explain": "Anh hoặc em trai của mẹ thuộc họ ngoại và được gọi là cậu."
+              },
+              "sgk": {
+                "bai": [
+                  1
+                ]
               }
             },
             {
               "id": "tn3-b2",
-              "title": "Bài 2: Phòng tránh hỏa hoạn khi ở nhà",
+              "title": "Bài 2: Phòng tránh hoả hoạn khi ở nhà",
               "objectives": [
                 "Nhận biết được những vật dụng, hành vi dễ gây cháy ở gia đình (bếp ga, nến, diêm, ổ điện quá tải).",
                 "Biết cách phòng tránh cháy và xử lí an toàn khi phát hiện hỏa hoạn."
@@ -4720,46 +6548,88 @@ window.APP_PACK = {
                 ],
                 "answerIndex": 2,
                 "explain": "114 là số gọi cứu hỏa và cứu nạn cứu hộ; 113 là công an, 115 là cấp cứu y tế, 111 là tổng đài bảo vệ trẻ em."
+              },
+              "sgk": {
+                "bai": [
+                  2
+                ]
               }
             },
             {
-              "id": "tn3-b3",
-              "title": "Bài 3: Hoạt động sản xuất & Tiêu dùng tiết kiệm",
+              "id": "tn3-l3",
+              "title": "Bài 3: Vệ sinh xung quanh nhà",
+              "sgk": {
+                "bai": [
+                  3
+                ]
+              },
               "objectives": [
-                "Kể được tên một số hoạt động sản xuất nông nghiệp, công nghiệp, thủ công ở địa phương.",
-                "Biết sử dụng tiết kiệm thức ăn, quần áo, đồ dùng và bảo vệ di tích lịch sử – văn hóa."
+                "Nêu được sự cần thiết phải giữ vệ sinh xung quanh nhà.",
+                "Làm được một số việc phù hợp để giữ vệ sinh xung quanh nhà."
               ],
               "coreKnowledge": [
-                "<strong>Hoạt động sản xuất:</strong> Nông nghiệp (trồng lúa, rau, chăn nuôi), thủ công – công nghiệp (dệt, gốm, làm đồ gỗ, chế biến thực phẩm) tạo ra sản phẩm phục vụ đời sống.",
-                "<strong>Tiêu dùng tiết kiệm:</strong> Lấy thức ăn vừa đủ ăn, giữ gìn sách vở quần áo bền đẹp, không vứt rác hay viết vẽ bậy ở di tích lịch sử, danh lam thắng cảnh."
+                "<strong>Vì sao cần giữ vệ sinh:</strong> môi trường sạch giúp phòng tránh bệnh tật (muỗi, ruồi, chuột), không khí trong lành.",
+                "<strong>Việc em làm được:</strong> quét dọn sân, ngõ; bỏ rác đúng nơi quy định, phân loại rác; không để nước đọng; cùng gia đình phát quang bụi rậm."
               ],
-              "realLife": "Đi tham quan bảo tàng hay đình chùa địa phương, em đi nhẹ, nói khẽ và giữ gìn hiện vật sạch đẹp.",
-              "simpleExplain": "Mọi sản phẩm ta dùng hằng ngày đều là mồ hôi công sức của người lao động, nên cần trân trọng và tránh lãng phí.",
-              "advancedAnalysis": "Tiêu dùng hợp lí vừa giúp gia đình tiết kiệm chi tiêu vừa giảm lượng rác thải ra môi trường.",
+              "realLife": "Cuối tuần em cùng bố mẹ quét sân, dọn rác và úp các vật chứa nước để không có chỗ cho muỗi đẻ trứng.",
+              "simpleExplain": "Nhà sạch, ngõ sạch thì cả nhà khoẻ mạnh.",
+              "advancedAnalysis": "Nước đọng là nơi muỗi đẻ trứng; muỗi có thể truyền bệnh sốt xuất huyết.",
               "quickCheck": {
-                "question": "Hoạt động nào sau đây thuộc sản xuất nông nghiệp?",
+                "question": "Việc nào giúp giữ vệ sinh xung quanh nhà?",
                 "options": [
-                  "Trồng lúa và nuôi cá",
-                  "Sản xuất xe đạp",
-                  "Đóng bàn ghế gỗ",
-                  "Sửa chữa ti vi"
+                  "Bỏ rác vào thùng và không để nước đọng",
+                  "Vứt rác ra ngõ",
+                  "Để chai lọ chứa nước mưa ngoài sân",
+                  "Đổ nước thải ra đường"
                 ],
                 "answerIndex": 0,
-                "explain": "Trồng trọt và chăn nuôi thủy sản là hoạt động sản xuất nông nghiệp."
+                "explain": "Bỏ rác đúng nơi quy định và không để nước đọng giúp môi trường sạch, phòng bệnh."
+              }
+            },
+            {
+              "id": "tn3-ot1",
+              "title": "Bài 4: Ôn tập chủ đề Gia đình",
+              "sgk": {
+                "bai": [
+                  4
+                ]
+              },
+              "objectives": [
+                "Hệ thống lại kiến thức của chủ đề.",
+                "Vận dụng vào tình huống thực tế."
+              ],
+              "coreKnowledge": [
+                "<strong>Ôn:</strong> họ nội, họ ngoại và ngày kỉ niệm của gia đình",
+                "<strong>Ôn:</strong> phòng tránh hoả hoạn, gọi 114 khi có cháy",
+                "<strong>Ôn:</strong> giữ vệ sinh xung quanh nhà"
+              ],
+              "realLife": "Làm phiếu ôn tập, chia sẻ với bạn điều em đã học.",
+              "simpleExplain": "Bài ôn tập giúp em nhớ lại các bài trong chủ đề.",
+              "advancedAnalysis": "Tự hỏi: em đã làm được gì ở nhà, ở trường để áp dụng điều đã học?",
+              "quickCheck": {
+                "question": "Khi có cháy, em gọi số điện thoại nào?",
+                "options": [
+                  "113",
+                  "115",
+                  "114",
+                  "111"
+                ],
+                "answerIndex": 2,
+                "explain": "114 là số cứu hoả."
               }
             }
           ]
         },
         {
-          "id": "tn3-c2",
-          "week": "Tuần 10 – 16",
-          "title": "Chương 2: Trường học & Giữ vệ sinh an toàn",
-          "topicKey": "truong-hoc-an-toan",
-          "description": "Các hoạt động kết nối cộng đồng của trường học, giữ vệ sinh khuôn viên và phòng tránh rủi ro ở trường.",
+          "id": "tn3-cd2",
+          "week": "Học kì I",
+          "title": "Chủ đề 2: Trường học",
+          "topicKey": "tn3-truong-hoc",
+          "description": "SGK Bài 5–8.",
           "lessons": [
             {
               "id": "tn3-b4",
-              "title": "Bài 4: Truyền thống & Hoạt động kết nối cộng đồng ở trường",
+              "title": "Bài 5–6: Hoạt động kết nối với cộng đồng; Truyền thống trường em",
               "objectives": [
                 "Nêu được một số hoạt động chung của nhà trường như khai giảng, ngày Nhà giáo Việt Nam, quyên góp giúp bạn vùng khó khăn.",
                 "Tích cực tham gia giữ gìn vệ sinh và an toàn khi vui chơi ở sân trường."
@@ -4781,11 +6651,17 @@ window.APP_PACK = {
                 ],
                 "answerIndex": 3,
                 "explain": "Báo ngay cho người lớn có trách nhiệm giúp phòng tránh tai nạn cho cả trường."
+              },
+              "sgk": {
+                "bai": [
+                  5,
+                  6
+                ]
               }
             },
             {
               "id": "tn3-b5",
-              "title": "Bài 5: Giữ gìn vệ sinh trường lớp & Khu vực xung quanh",
+              "title": "Bài 7: Giữ an toàn và vệ sinh ở trường",
               "objectives": [
                 "Thực hiện được việc quét dọn, phân loại rác và chăm sóc bồn hoa cây cảnh ở lớp, ở trường.",
                 "Nhắc nhở bạn bè cùng giữ sạch nhà vệ sinh và nguồn nước uống."
@@ -4807,20 +6683,162 @@ window.APP_PACK = {
                 ],
                 "answerIndex": 1,
                 "explain": "Giấy sạch, vỏ lon và chai nhựa có thể thu gom tái chế."
+              },
+              "sgk": {
+                "bai": [
+                  7
+                ]
+              }
+            },
+            {
+              "id": "tn3-ot2",
+              "title": "Bài 8: Ôn tập chủ đề Trường học",
+              "sgk": {
+                "bai": [
+                  8
+                ]
+              },
+              "objectives": [
+                "Hệ thống lại kiến thức của chủ đề.",
+                "Vận dụng vào tình huống thực tế."
+              ],
+              "coreKnowledge": [
+                "<strong>Ôn:</strong> hoạt động kết nối với cộng đồng",
+                "<strong>Ôn:</strong> truyền thống nhà trường",
+                "<strong>Ôn:</strong> giữ an toàn và vệ sinh ở trường"
+              ],
+              "realLife": "Làm phiếu ôn tập, chia sẻ với bạn điều em đã học.",
+              "simpleExplain": "Bài ôn tập giúp em nhớ lại các bài trong chủ đề.",
+              "advancedAnalysis": "Tự hỏi: em đã làm được gì ở nhà, ở trường để áp dụng điều đã học?",
+              "quickCheck": {
+                "question": "Hoạt động nào là kết nối nhà trường với cộng đồng?",
+                "options": [
+                  "Chạy nhảy trên cầu thang",
+                  "Vẽ lên bàn học",
+                  "Bỏ rác ngoài sân",
+                  "Quyên góp sách vở tặng bạn vùng khó khăn"
+                ],
+                "answerIndex": 3,
+                "explain": "Quyên góp sách vở là hoạt động kết nối, chia sẻ với cộng đồng."
               }
             }
           ]
         },
         {
-          "id": "tn3-c3",
-          "week": "Tuần 17 – 25",
-          "title": "Chương 3: Thực vật, Động vật & Bảo vệ đa dạng sinh học",
+          "id": "tn3-cd3",
+          "week": "Học kì I",
+          "title": "Chủ đề 3: Cộng đồng địa phương",
+          "topicKey": "tn3-cong-dong",
+          "description": "SGK Bài 9–12.",
+          "lessons": [
+            {
+              "id": "tn3-b3",
+              "title": "Bài 9–10: Hoạt động sản xuất nông nghiệp; Hoạt động sản xuất thủ công và công nghiệp",
+              "objectives": [
+                "Kể được tên và sản phẩm của một số hoạt động sản xuất nông nghiệp ở địa phương.",
+                "Kể được tên và sản phẩm của một số hoạt động sản xuất thủ công, công nghiệp; biết trân trọng sản phẩm và người lao động."
+              ],
+              "coreKnowledge": [
+                "<strong>Hoạt động sản xuất:</strong> Nông nghiệp (trồng lúa, rau, chăn nuôi), thủ công – công nghiệp (dệt, gốm, làm đồ gỗ, chế biến thực phẩm) tạo ra sản phẩm phục vụ đời sống.",
+                "<strong>Lợi ích:</strong> các hoạt động sản xuất cung cấp lương thực, thực phẩm, đồ dùng cho con người và tạo việc làm.",
+                "<strong>Ứng xử:</strong> trân trọng người lao động và sản phẩm do họ làm ra."
+              ],
+              "realLife": "Kể tên làng nghề ở địa phương em (gốm, mây tre đan, dệt…) và sản phẩm của làng nghề đó.",
+              "simpleExplain": "Mọi sản phẩm ta dùng hằng ngày đều là mồ hôi công sức của người lao động, nên cần trân trọng và tránh lãng phí.",
+              "advancedAnalysis": "Nông nghiệp gồm trồng trọt, chăn nuôi, nuôi trồng thuỷ sản; thủ công làm bằng tay với dụng cụ đơn giản, công nghiệp dùng máy móc sản xuất hàng loạt.",
+              "quickCheck": {
+                "question": "Hoạt động nào sau đây thuộc sản xuất nông nghiệp?",
+                "options": [
+                  "Trồng lúa và nuôi cá",
+                  "Sản xuất xe đạp",
+                  "Đóng bàn ghế gỗ",
+                  "Sửa chữa ti vi"
+                ],
+                "answerIndex": 0,
+                "explain": "Trồng trọt và chăn nuôi thủy sản là hoạt động sản xuất nông nghiệp."
+              },
+              "sgk": {
+                "bai": [
+                  9,
+                  10
+                ]
+              }
+            },
+            {
+              "id": "tn3-l11",
+              "title": "Bài 11: Di tích lịch sử – văn hoá và cảnh quan thiên nhiên",
+              "sgk": {
+                "bai": [
+                  11
+                ]
+              },
+              "objectives": [
+                "Kể được tên và nêu được đặc điểm của một di tích lịch sử – văn hoá hoặc cảnh quan thiên nhiên ở địa phương.",
+                "Có ý thức giữ gìn, bảo vệ di tích và cảnh quan."
+              ],
+              "coreKnowledge": [
+                "<strong>Di tích lịch sử – văn hoá:</strong> đình, chùa, đền, bảo tàng, nơi ghi dấu sự kiện lịch sử.",
+                "<strong>Cảnh quan thiên nhiên:</strong> núi, sông, hồ, biển, hang động có cảnh đẹp.",
+                "<strong>Giữ gìn:</strong> không viết, vẽ bậy; không xả rác; đi nhẹ, nói khẽ; không bẻ cây, hái hoa."
+              ],
+              "realLife": "Khi tham quan đền, chùa hay bảo tàng ở địa phương, em đi nhẹ, nói khẽ và giữ gìn hiện vật.",
+              "simpleExplain": "Di tích và cảnh đẹp là tài sản chung, ai cũng cần giữ gìn.",
+              "advancedAnalysis": "Giới thiệu di tích quê em cho bạn bè là một cách giữ gìn và quảng bá giá trị văn hoá.",
+              "quickCheck": {
+                "question": "Hành động nào góp phần bảo vệ di tích lịch sử?",
+                "options": [
+                  "Khắc tên lên cột đình",
+                  "Không viết, vẽ lên tường di tích",
+                  "Vứt rác trong sân chùa",
+                  "Leo trèo lên tượng"
+                ],
+                "answerIndex": 1,
+                "explain": "Không viết, vẽ bậy giúp giữ gìn di tích."
+              }
+            },
+            {
+              "id": "tn3-ot3",
+              "title": "Bài 12: Ôn tập chủ đề Cộng đồng địa phương",
+              "sgk": {
+                "bai": [
+                  12
+                ]
+              },
+              "objectives": [
+                "Hệ thống lại kiến thức của chủ đề.",
+                "Vận dụng vào tình huống thực tế."
+              ],
+              "coreKnowledge": [
+                "<strong>Ôn:</strong> sản xuất nông nghiệp; thủ công và công nghiệp",
+                "<strong>Ôn:</strong> di tích lịch sử – văn hoá, cảnh quan thiên nhiên"
+              ],
+              "realLife": "Làm phiếu ôn tập, chia sẻ với bạn điều em đã học.",
+              "simpleExplain": "Bài ôn tập giúp em nhớ lại các bài trong chủ đề.",
+              "advancedAnalysis": "Tự hỏi: em đã làm được gì ở nhà, ở trường để áp dụng điều đã học?",
+              "quickCheck": {
+                "question": "Trồng lúa, chăn nuôi gà thuộc hoạt động sản xuất nào?",
+                "options": [
+                  "Nông nghiệp",
+                  "Công nghiệp",
+                  "Thủ công",
+                  "Dịch vụ du lịch"
+                ],
+                "answerIndex": 0,
+                "explain": "Trồng trọt, chăn nuôi là sản xuất nông nghiệp."
+              }
+            }
+          ]
+        },
+        {
+          "id": "tn3-cd4",
+          "week": "Học kì I–II",
+          "title": "Chủ đề 4: Thực vật và động vật",
           "topicKey": "thuc-vat-dong-vat",
-          "description": "Các bộ phận và chức năng của cây xanh, đặc điểm bên ngoài của động vật và cách sử dụng hợp lí thực vật, động vật.",
+          "description": "SGK Bài 13–17.",
           "lessons": [
             {
               "id": "tn3-b6",
-              "title": "Bài 6: Các bộ phận của cây xanh và chức năng",
+              "title": "Bài 13–14: Một số bộ phận của thực vật; Chức năng một số bộ phận của thực vật",
               "objectives": [
                 "Kể tên được các bộ phận chính của thực vật: rễ, thân, lá, hoa, quả.",
                 "Phân biệt rễ cọc và rễ chùm, thân đứng, thân leo và thân bò."
@@ -4843,11 +6861,17 @@ window.APP_PACK = {
                 ],
                 "answerIndex": 2,
                 "explain": "Lá cây chứa chất diệp lục giúp quang hợp dưới ánh sáng mặt trời."
+              },
+              "sgk": {
+                "bai": [
+                  13,
+                  14
+                ]
               }
             },
             {
               "id": "tn3-b7",
-              "title": "Bài 7: Các bộ phận của động vật & Sử dụng hợp lí tài nguyên",
+              "title": "Bài 15–16: Một số bộ phận của động vật và chức năng của chúng; Sử dụng hợp lí thực vật và động vật",
               "objectives": [
                 "Nêu được các bộ phận chính bên ngoài của động vật: đầu, mình, cơ quan di chuyển (chân, cánh, vây).",
                 "Biết phân biệt lớp bao phủ (lông mao, lông vũ, vảy, da trơn) và biết cách bảo vệ động thực vật."
@@ -4870,20 +6894,58 @@ window.APP_PACK = {
                 ],
                 "answerIndex": 1,
                 "explain": "Các loài chim như gà, vịt, chim bồ câu có lớp lông vũ bao phủ cơ thể."
+              },
+              "sgk": {
+                "bai": [
+                  15,
+                  16
+                ]
+              }
+            },
+            {
+              "id": "tn3-ot4",
+              "title": "Bài 17: Ôn tập chủ đề Thực vật và động vật",
+              "sgk": {
+                "bai": [
+                  17
+                ]
+              },
+              "objectives": [
+                "Hệ thống lại kiến thức của chủ đề.",
+                "Vận dụng vào tình huống thực tế."
+              ],
+              "coreKnowledge": [
+                "<strong>Ôn:</strong> bộ phận và chức năng của rễ, thân, lá, hoa, quả",
+                "<strong>Ôn:</strong> bộ phận của động vật và chức năng",
+                "<strong>Ôn:</strong> sử dụng hợp lí thực vật, động vật"
+              ],
+              "realLife": "Làm phiếu ôn tập, chia sẻ với bạn điều em đã học.",
+              "simpleExplain": "Bài ôn tập giúp em nhớ lại các bài trong chủ đề.",
+              "advancedAnalysis": "Tự hỏi: em đã làm được gì ở nhà, ở trường để áp dụng điều đã học?",
+              "quickCheck": {
+                "question": "Bộ phận nào của cây hút nước và muối khoáng?",
+                "options": [
+                  "Lá",
+                  "Rễ",
+                  "Hoa",
+                  "Quả"
+                ],
+                "answerIndex": 1,
+                "explain": "Rễ hút nước và muối khoáng từ đất."
               }
             }
           ]
         },
         {
-          "id": "tn3-c4",
-          "week": "Tuần 26 – 35",
-          "title": "Chương 4: Cơ thể người, Sức khỏe & Trái Đất – Bầu trời",
-          "topicKey": "co-the-trai-dat",
-          "description": "Cơ quan tiêu hóa, tuần hoàn, thần kinh; chăm sóc bảo vệ cơ quan; phương hướng, Trái Đất, Mặt Trời, Mặt Trăng và các đới khí hậu.",
+          "id": "tn3-cd5",
+          "week": "Học kì II",
+          "title": "Chủ đề 5: Con người và sức khoẻ",
+          "topicKey": "tn3-con-nguoi",
+          "description": "SGK Bài 18–25.",
           "lessons": [
             {
               "id": "tn3-b8",
-              "title": "Bài 8: Cơ quan Tiêu hóa, Tuần hoàn và Thần kinh",
+              "title": "Bài 18–23: Cơ quan tiêu hoá, tuần hoàn, thần kinh và cách chăm sóc, bảo vệ",
               "objectives": [
                 "Kể tên được các bộ phận chính và chức năng của cơ quan tiêu hóa, tuần hoàn, thần kinh.",
                 "Thực hành thói quen ăn uống vệ sinh, vận động và nghỉ ngơi hợp lí để bảo vệ sức khỏe."
@@ -4906,33 +6968,210 @@ window.APP_PACK = {
                 ],
                 "answerIndex": 0,
                 "explain": "Tim thuộc cơ quan tuần hoàn, làm nhiệm vụ bơm máu đi nuôi cơ thể."
+              },
+              "sgk": {
+                "bai": [
+                  18,
+                  23
+                ]
               }
             },
             {
-              "id": "tn3-b9",
-              "title": "Bài 9: Phương hướng, Trái Đất, Mặt Trời và Mặt Trăng",
+              "id": "tn3-l24",
+              "title": "Bài 24: Thu thập thông tin về các chất và hoạt động có hại cho sức khoẻ",
+              "sgk": {
+                "bai": [
+                  24
+                ]
+              },
+              "objectives": [
+                "Thu thập được thông tin về một số chất và hoạt động có hại cho cơ quan tiêu hoá, tuần hoàn, thần kinh.",
+                "Biết tránh xa các chất, hoạt động có hại."
+              ],
+              "coreKnowledge": [
+                "<strong>Chất có hại:</strong> rượu, bia, thuốc lá, ma tuý; thức ăn ôi thiu, không rõ nguồn gốc; đồ uống có nhiều đường, có ga.",
+                "<strong>Hoạt động có hại:</strong> thức khuya, xem điện thoại, ti vi quá lâu; ăn uống không đúng giờ; làm việc quá sức.",
+                "<strong>Thu thập thông tin:</strong> hỏi người lớn, đọc sách báo, xem tranh ảnh, áp phích; ghi lại và chia sẻ với các bạn."
+              ],
+              "realLife": "Em làm áp phích \"Nói không với thuốc lá\" để dán ở góc học tập của lớp.",
+              "simpleExplain": "Có những thứ làm hại cơ thể; biết chúng để tránh xa.",
+              "advancedAnalysis": "Khói thuốc lá có hại cả cho người hút và người hít phải khói xung quanh.",
+              "quickCheck": {
+                "question": "Hoạt động nào có hại cho cơ quan thần kinh?",
+                "options": [
+                  "Ngủ đủ giấc",
+                  "Đọc sách nơi đủ ánh sáng",
+                  "Thức khuya chơi điện tử",
+                  "Tập thể dục vừa sức"
+                ],
+                "answerIndex": 2,
+                "explain": "Thức khuya chơi điện tử làm cơ quan thần kinh mệt mỏi."
+              }
+            },
+            {
+              "id": "tn3-ot5",
+              "title": "Bài 25: Ôn tập chủ đề Con người và sức khoẻ",
+              "sgk": {
+                "bai": [
+                  25
+                ]
+              },
+              "objectives": [
+                "Hệ thống lại kiến thức của chủ đề.",
+                "Vận dụng vào tình huống thực tế."
+              ],
+              "coreKnowledge": [
+                "<strong>Ôn:</strong> cơ quan tiêu hoá, tuần hoàn, thần kinh",
+                "<strong>Ôn:</strong> chăm sóc, bảo vệ các cơ quan",
+                "<strong>Ôn:</strong> tránh xa chất và hoạt động có hại"
+              ],
+              "realLife": "Làm phiếu ôn tập, chia sẻ với bạn điều em đã học.",
+              "simpleExplain": "Bài ôn tập giúp em nhớ lại các bài trong chủ đề.",
+              "advancedAnalysis": "Tự hỏi: em đã làm được gì ở nhà, ở trường để áp dụng điều đã học?",
+              "quickCheck": {
+                "question": "Cơ quan nào bơm máu đi khắp cơ thể?",
+                "options": [
+                  "Dạ dày",
+                  "Não",
+                  "Tim (cơ quan tuần hoàn)",
+                  "Phổi"
+                ],
+                "answerIndex": 2,
+                "explain": "Tim co bóp đẩy máu đi khắp cơ thể."
+              }
+            }
+          ]
+        },
+        {
+          "id": "tn3-cd6",
+          "week": "Học kì II",
+          "title": "Chủ đề 6: Trái Đất và bầu trời",
+          "topicKey": "tn3-trai-dat",
+          "description": "SGK Bài 26–30.",
+          "lessons": [
+            {
+              "id": "tn3-l26",
+              "title": "Bài 26: Xác định các phương trong không gian",
+              "sgk": {
+                "bai": [
+                  26
+                ]
+              },
               "objectives": [
                 "Xác định được bốn phương chính Đông, Tây, Nam, Bắc dựa vào hướng Mặt Trời mọc và lặn.",
+                "Sử dụng được hướng Mặt Trời mọc, lặn để xác định phương."
+              ],
+              "coreKnowledge": [
+                "<strong>Phương hướng:</strong> Mặt Trời mọc ở hướng Đông, lặn ở hướng Tây. Khi mặt quay về hướng Đông thì sau lưng là Tây, bên phải là Nam, bên trái là Bắc."
+              ],
+              "realLife": "Buổi sáng đứng quay mặt về phía Mặt Trời mọc để xác định hướng nhà em.",
+              "simpleExplain": "Mặt Trời mọc ở phía Đông, lặn ở phía Tây.",
+              "advancedAnalysis": "Biết một phương sẽ suy ra ba phương còn lại.",
+              "quickCheck": {
+                "question": "Buổi sáng, em đứng quay mặt về phía Mặt Trời mọc thì sau lưng em là hướng nào?",
+                "options": [
+                  "Đông",
+                  "Nam",
+                  "Bắc",
+                  "Tây"
+                ],
+                "answerIndex": 3,
+                "explain": "Trước mặt là Đông thì sau lưng là Tây."
+              }
+            },
+            {
+              "id": "tn3-l27",
+              "title": "Bài 27–28: Trái Đất và các đới khí hậu; Bề mặt Trái Đất",
+              "sgk": {
+                "bai": [
+                  27,
+                  28
+                ]
+              },
+              "objectives": [
+                "Chỉ được trên quả địa cầu các đới khí hậu: đới nóng, đới ôn hoà, đới lạnh.",
+                "Nêu được bề mặt Trái Đất có lục địa và đại dương; có núi, đồi, đồng bằng, sông, hồ, biển."
+              ],
+              "coreKnowledge": [
+                "<strong>Quả địa cầu:</strong> mô hình thu nhỏ của Trái Đất; có đường xích đạo, cực Bắc, cực Nam.",
+                "<strong>Các đới khí hậu:</strong> đới nóng (quanh xích đạo), hai đới ôn hoà, hai đới lạnh (gần hai cực).",
+                "<strong>Bề mặt Trái Đất:</strong> phần lớn là nước (đại dương); phần còn lại là lục địa với núi, đồi, cao nguyên, đồng bằng, sông, hồ."
+              ],
+              "realLife": "Quan sát quả địa cầu, tìm vị trí Việt Nam và cho biết nước ta nằm ở đới khí hậu nào.",
+              "simpleExplain": "Trái Đất có chỗ nóng, chỗ lạnh; có đất liền và rất nhiều nước.",
+              "advancedAnalysis": "Càng gần xích đạo càng nóng, càng gần hai cực càng lạnh.",
+              "quickCheck": {
+                "question": "Trên bề mặt Trái Đất, phần nào chiếm diện tích lớn hơn?",
+                "options": [
+                  "Nước (đại dương)",
+                  "Lục địa",
+                  "Núi",
+                  "Sa mạc"
+                ],
+                "answerIndex": 0,
+                "explain": "Phần lớn bề mặt Trái Đất được bao phủ bởi nước."
+              }
+            },
+            {
+              "id": "tn3-l29",
+              "title": "Bài 29: Mặt Trời, Trái Đất, Mặt Trăng",
+              "sgk": {
+                "bai": [
+                  29
+                ]
+              },
+              "objectives": [
                 "Giải thích được chuyển động của Trái Đất quanh mình nó (ngày – đêm), quanh Mặt Trời (năm) và Mặt Trăng quay quanh Trái Đất."
               ],
               "coreKnowledge": [
-                "<strong>Phương hướng:</strong> Mặt Trời mọc ở hướng Đông, lặn ở hướng Tây. Khi mặt quay về hướng Đông thì sau lưng là Tây, bên phải là Nam, bên trái là Bắc.",
-                "<strong>Trái Đất và Mặt Trời:</strong> Trái Đất tự quay quanh trục từ Tây sang Đông tạo ra ngày và đêm; đồng thời quay quanh Mặt Trời tạo nên một năm và các đới khí hậu (đới nóng, ôn hòa, lạnh).",
+                "<strong>Trái Đất và Mặt Trời:</strong> Trái Đất tự quay quanh trục từ Tây sang Đông tạo ra ngày và đêm; đồng thời quay quanh Mặt Trời tạo nên một năm.",
                 "<strong>Mặt Trăng:</strong> Là vệ tinh tự nhiên quay quanh Trái Đất, phản chiếu ánh sáng Mặt Trời."
               ],
               "realLife": "Khi ở Việt Nam là ban ngày thì nửa bên kia của Trái Đất đang là ban đêm.",
-              "simpleExplain": "Mặt Trời đứng chiếu sáng ở trung tâm, Trái Đất quay quanh Mặt Trời và tự xoay tròn, còn Mặt Trăng quay quanh Trái Đất.",
-              "advancedAnalysis": "Trên Trái Đất có 3 đới khí hậu chính gồm đới nóng gần xích đạo, đới ôn hòa ở hai bên và đới lạnh gần hai cực Bắc – Nam.",
+              "simpleExplain": "Trái Đất quay quanh mình nó và quay quanh Mặt Trời; Mặt Trăng quay quanh Trái Đất.",
+              "advancedAnalysis": "Trái Đất tự quay nên có ngày và đêm; nửa được Mặt Trời chiếu sáng là ban ngày.",
               "quickCheck": {
-                "question": "Hiện tượng ngày và đêm trên Trái Đất xảy ra do đâu?",
+                "question": "Hiện tượng ngày và đêm trên Trái Đất là do:",
                 "options": [
-                  "Do Mặt Trời quay quanh Trái Đất",
-                  "Do Mặt Trăng che khuất Mặt Trời",
-                  "Do Trái Đất tự quay quanh trục của nó",
-                  "Do các đám mây che ánh nắng"
+                  "Mặt Trăng quay quanh Trái Đất",
+                  "Trái Đất tự quay quanh mình nó",
+                  "Mặt Trời quay quanh Mặt Trăng",
+                  "Mây che Mặt Trời"
                 ],
-                "answerIndex": 2,
-                "explain": "Phần Trái Đất hướng về Mặt Trời là ban ngày, phần khuất ánh sáng là ban đêm."
+                "answerIndex": 1,
+                "explain": "Trái Đất tự quay nên lần lượt các nơi được chiếu sáng (ngày) và không được chiếu sáng (đêm)."
+              }
+            },
+            {
+              "id": "tn3-ot6",
+              "title": "Bài 30: Ôn tập chủ đề Trái Đất và bầu trời",
+              "sgk": {
+                "bai": [
+                  30
+                ]
+              },
+              "objectives": [
+                "Hệ thống lại kiến thức của chủ đề.",
+                "Vận dụng vào tình huống thực tế."
+              ],
+              "coreKnowledge": [
+                "<strong>Ôn:</strong> xác định phương hướng",
+                "<strong>Ôn:</strong> đới khí hậu và bề mặt Trái Đất",
+                "<strong>Ôn:</strong> Mặt Trời, Trái Đất, Mặt Trăng"
+              ],
+              "realLife": "Làm phiếu ôn tập, chia sẻ với bạn điều em đã học.",
+              "simpleExplain": "Bài ôn tập giúp em nhớ lại các bài trong chủ đề.",
+              "advancedAnalysis": "Tự hỏi: em đã làm được gì ở nhà, ở trường để áp dụng điều đã học?",
+              "quickCheck": {
+                "question": "Mặt Trăng là vệ tinh của:",
+                "options": [
+                  "Mặt Trời",
+                  "Sao Hoả",
+                  "Sao Kim",
+                  "Trái Đất"
+                ],
+                "answerIndex": 3,
+                "explain": "Mặt Trăng quay quanh Trái Đất."
               }
             }
           ]
@@ -5030,7 +7269,7 @@ window.APP_PACK = {
       "exercises": [
         {
           "id": "tn3-ex1",
-          "topicKey": "gia-dinh-cong-dong",
+          "topicKey": "tn3-gia-dinh",
           "level": "Nhận biết",
           "type": "Trắc nghiệm",
           "question": "Những người nào dưới đây thuộc họ hàng bên nội của em?",
@@ -5049,7 +7288,7 @@ window.APP_PACK = {
         },
         {
           "id": "tn3-ex2",
-          "topicKey": "gia-dinh-cong-dong",
+          "topicKey": "tn3-gia-dinh",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Khi phát hiện căn phòng có nhiều khói do hỏa hoạn, cách thoát hiểm đúng nhất là gì?",
@@ -5068,26 +7307,26 @@ window.APP_PACK = {
         },
         {
           "id": "tn3-ex3",
-          "topicKey": "gia-dinh-cong-dong",
+          "topicKey": "tn3-gia-dinh",
           "level": "Nhận biết",
           "type": "Trắc nghiệm",
-          "question": "Việc làm nào sau đây thể hiện tiêu dùng tiết kiệm trong gia đình?",
+          "question": "Việc làm nào giúp giữ vệ sinh xung quanh nhà?",
           "options": [
-            "Lấy thật nhiều thức ăn rồi bỏ thừa",
-            "Lấy thức ăn vừa đủ dùng, giữ gìn sách vở quần áo cẩn thận",
-            "Bật tất cả đèn và quạt khi không có ai ở nhà",
-            "Đòi mua đồ chơi mới mỗi ngày dù đồ cũ còn tốt"
+            "Đổ rác xuống ao",
+            "Để vỏ lốp xe chứa nước mưa ngoài sân",
+            "Thu gom rác vào thùng và phát quang bụi rậm",
+            "Vứt rác ra đầu ngõ"
           ],
-          "answer": 1,
+          "answer": 2,
           "hints": [
-            "Tiết kiệm là dùng vừa đủ, tránh lãng phí.",
-            "Chọn hành vi tích cực."
+            "Môi trường sạch giúp phòng bệnh.",
+            "Chọn việc làm giữ cho xung quanh nhà sạch sẽ."
           ],
-          "solution": "Lấy thức ăn vừa đủ và giữ gìn đồ dùng bền đẹp là thói quen tiêu dùng tiết kiệm."
+          "solution": "Thu gom rác và phát quang bụi rậm giúp xung quanh nhà sạch, hạn chế muỗi, ruồi."
         },
         {
           "id": "tn3-ex4",
-          "topicKey": "gia-dinh-cong-dong",
+          "topicKey": "tn3-cong-dong",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Sản phẩm nào dưới đây là kết quả của hoạt động sản xuất thủ công hoặc công nghiệp?",
@@ -5106,7 +7345,7 @@ window.APP_PACK = {
         },
         {
           "id": "tn3-ex5",
-          "topicKey": "gia-dinh-cong-dong",
+          "topicKey": "tn3-gia-dinh",
           "level": "Vận dụng",
           "type": "Điền đáp án",
           "question": "Điền số gồm 3 chữ số: Khi xảy ra cháy nhà, em cần gọi lực lượng cứu hỏa qua số điện thoại khẩn cấp ________.",
@@ -5120,7 +7359,7 @@ window.APP_PACK = {
         },
         {
           "id": "tn3-ex6",
-          "topicKey": "gia-dinh-cong-dong",
+          "topicKey": "tn3-gia-dinh",
           "level": "Vận dụng",
           "type": "Tự luận",
           "isOpenEnded": true,
@@ -5132,7 +7371,7 @@ window.APP_PACK = {
         },
         {
           "id": "tn3-ex7",
-          "topicKey": "truong-hoc-an-toan",
+          "topicKey": "tn3-truong-hoc",
           "level": "Nhận biết",
           "type": "Trắc nghiệm",
           "question": "Hành động nào gây mất an toàn khi vui chơi ở trường?",
@@ -5151,7 +7390,7 @@ window.APP_PACK = {
         },
         {
           "id": "tn3-ex8",
-          "topicKey": "truong-hoc-an-toan",
+          "topicKey": "tn3-truong-hoc",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Mục đích chính của hoạt động \"Quyên góp sách vở tặng bạn vùng khó khăn\" ở trường là gì?",
@@ -5170,7 +7409,7 @@ window.APP_PACK = {
         },
         {
           "id": "tn3-ex9",
-          "topicKey": "truong-hoc-an-toan",
+          "topicKey": "tn3-truong-hoc",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Để giữ nhà vệ sinh trường học luôn sạch sẽ, không bị tắc nghẽn, học sinh nên làm gì?",
@@ -5189,7 +7428,7 @@ window.APP_PACK = {
         },
         {
           "id": "tn3-ex10",
-          "topicKey": "truong-hoc-an-toan",
+          "topicKey": "tn3-truong-hoc",
           "level": "Nhận biết",
           "type": "Trắc nghiệm",
           "question": "Nhóm rác nào cần bỏ riêng vào túi/thùng thu gom tái chế ở trường?",
@@ -5207,7 +7446,7 @@ window.APP_PACK = {
         },
         {
           "id": "tn3-ex11",
-          "topicKey": "truong-hoc-an-toan",
+          "topicKey": "tn3-truong-hoc",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Khi đang ở sân trường và thấy một bạn bị ngã chảy máu đầu gối, em nên làm gì trước tiên?",
@@ -5225,7 +7464,7 @@ window.APP_PACK = {
         },
         {
           "id": "tn3-ex12",
-          "topicKey": "truong-hoc-an-toan",
+          "topicKey": "tn3-truong-hoc",
           "level": "Vận dụng",
           "type": "Điền đáp án",
           "question": "Điền 1 từ gồm 4 chữ cái: Ngày Nhà giáo Việt Nam là ngày 20 tháng ________ hằng năm.",
@@ -5345,7 +7584,7 @@ window.APP_PACK = {
         },
         {
           "id": "tn3-ex19",
-          "topicKey": "co-the-trai-dat",
+          "topicKey": "tn3-con-nguoi",
           "level": "Nhận biết",
           "type": "Trắc nghiệm",
           "question": "Cơ quan nào biến đổi thức ăn thành chất dinh dưỡng đi nuôi cơ thể?",
@@ -5363,7 +7602,7 @@ window.APP_PACK = {
         },
         {
           "id": "tn3-ex20",
-          "topicKey": "co-the-trai-dat",
+          "topicKey": "tn3-con-nguoi",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Việc làm nào giúp bảo vệ cơ quan thần kinh?",
@@ -5381,7 +7620,7 @@ window.APP_PACK = {
         },
         {
           "id": "tn3-ex21",
-          "topicKey": "co-the-trai-dat",
+          "topicKey": "tn3-trai-dat",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Buổi sáng đứng quay mặt về phía Mặt Trời mọc thì trước mặt em là hướng nào?",
@@ -5399,7 +7638,7 @@ window.APP_PACK = {
         },
         {
           "id": "tn3-ex22",
-          "topicKey": "co-the-trai-dat",
+          "topicKey": "tn3-con-nguoi",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Mặt Trăng chuyển động quay quanh thiên thể nào?",
@@ -5417,7 +7656,7 @@ window.APP_PACK = {
         },
         {
           "id": "tn3-ex23",
-          "topicKey": "co-the-trai-dat",
+          "topicKey": "tn3-trai-dat",
           "level": "Vận dụng",
           "type": "Điền đáp án",
           "question": "Điền 1 tiếng: Khi em quay mặt về hướng Đông thì phía tay phải của em chỉ hướng ________.",
@@ -5432,7 +7671,7 @@ window.APP_PACK = {
         },
         {
           "id": "tn3-ex24",
-          "topicKey": "co-the-trai-dat",
+          "topicKey": "tn3-trai-dat",
           "level": "Vận dụng",
           "type": "Tự luận",
           "isOpenEnded": true,
@@ -5441,6 +7680,63 @@ window.APP_PACK = {
             "Trái Đất có dạng hình cầu và tự quay quanh trục của nó; Mặt Trời chỉ chiếu sáng được một nửa Trái Đất tại một thời điểm."
           ],
           "solution": "Bài mẫu: Vì Trái Đất có hình cầu và tự quay quanh trục, nên cùng một lúc Mặt Trời chỉ chiếu sáng được một nửa bề mặt Trái Đất. Khi Việt Nam nằm ở nửa được chiếu sáng (ban ngày) thì nửa đối diện bị khuất ánh nắng nên là ban đêm."
+        },
+        {
+          "id": "tn3-ex25",
+          "topicKey": "tn3-cong-dong",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "Địa điểm nào dưới đây là di tích lịch sử – văn hoá?",
+          "options": [
+            "Đền thờ các vua Hùng",
+            "Siêu thị",
+            "Bến xe",
+            "Nhà máy nước"
+          ],
+          "answer": 0,
+          "hints": [
+            "Di tích ghi dấu lịch sử, văn hoá.",
+            "Chọn nơi thờ cúng, ghi dấu sự kiện."
+          ],
+          "solution": "Đền thờ các vua Hùng là di tích lịch sử – văn hoá."
+        },
+        {
+          "id": "tn3-ex26",
+          "topicKey": "tn3-con-nguoi",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Chất nào có hại cho cơ quan tuần hoàn và cần tránh xa?",
+          "options": [
+            "Nước lọc",
+            "Khói thuốc lá",
+            "Rau xanh",
+            "Hoa quả tươi"
+          ],
+          "answer": 1,
+          "hints": [
+            "Nhớ các chất có hại cho sức khoẻ.",
+            "Khói thuốc có hại cho tim, phổi."
+          ],
+          "solution": "Khói thuốc lá có hại cho tim mạch và cả cơ thể."
+        },
+        {
+          "id": "tn3-ex27",
+          "topicKey": "tn3-trai-dat",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "Việt Nam nằm ở đới khí hậu nào?",
+          "options": [
+            "Đới lạnh",
+            "Đới ôn hoà",
+            "Đới nóng",
+            "Không thuộc đới nào"
+          ],
+          "answer": 2,
+          "hints": [
+            "Quan sát quả địa cầu.",
+            "Việt Nam nằm gần xích đạo."
+          ],
+          "solution": "Việt Nam nằm trong đới nóng."
         }
       ],
       "exams": [
@@ -5452,7 +7748,7 @@ window.APP_PACK = {
           "questions": [
             {
               "id": "tn3-q15p-1",
-              "topicKey": "gia-dinh-cong-dong",
+              "topicKey": "tn3-gia-dinh",
               "level": "Nhận biết",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -5471,7 +7767,7 @@ window.APP_PACK = {
             },
             {
               "id": "tn3-q15p-2",
-              "topicKey": "gia-dinh-cong-dong",
+              "topicKey": "tn3-gia-dinh",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -5490,7 +7786,7 @@ window.APP_PACK = {
             },
             {
               "id": "tn3-q15p-3",
-              "topicKey": "truong-hoc-an-toan",
+              "topicKey": "tn3-truong-hoc",
               "level": "Nhận biết",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -5547,7 +7843,7 @@ window.APP_PACK = {
             },
             {
               "id": "tn3-q15p-6",
-              "topicKey": "co-the-trai-dat",
+              "topicKey": "tn3-con-nguoi",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -5566,7 +7862,7 @@ window.APP_PACK = {
             },
             {
               "id": "tn3-q15p-7",
-              "topicKey": "co-the-trai-dat",
+              "topicKey": "tn3-con-nguoi",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -5585,7 +7881,7 @@ window.APP_PACK = {
             },
             {
               "id": "tn3-q15p-8",
-              "topicKey": "truong-hoc-an-toan",
+              "topicKey": "tn3-truong-hoc",
               "level": "Vận dụng",
               "type": "Điền đáp án",
               "points": 1,
@@ -5608,7 +7904,7 @@ window.APP_PACK = {
           "questions": [
             {
               "id": "tn3-qck-1",
-              "topicKey": "gia-dinh-cong-dong",
+              "topicKey": "tn3-gia-dinh",
               "level": "Nhận biết",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -5627,7 +7923,7 @@ window.APP_PACK = {
             },
             {
               "id": "tn3-qck-2",
-              "topicKey": "gia-dinh-cong-dong",
+              "topicKey": "tn3-cong-dong",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -5646,7 +7942,7 @@ window.APP_PACK = {
             },
             {
               "id": "tn3-qck-3",
-              "topicKey": "truong-hoc-an-toan",
+              "topicKey": "tn3-truong-hoc",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -5722,7 +8018,7 @@ window.APP_PACK = {
             },
             {
               "id": "tn3-qck-7",
-              "topicKey": "co-the-trai-dat",
+              "topicKey": "tn3-con-nguoi",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -5741,7 +8037,7 @@ window.APP_PACK = {
             },
             {
               "id": "tn3-qck-8",
-              "topicKey": "co-the-trai-dat",
+              "topicKey": "tn3-con-nguoi",
               "level": "Nhận biết",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -5760,7 +8056,7 @@ window.APP_PACK = {
             },
             {
               "id": "tn3-qck-9",
-              "topicKey": "co-the-trai-dat",
+              "topicKey": "tn3-trai-dat",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -5779,7 +8075,7 @@ window.APP_PACK = {
             },
             {
               "id": "tn3-qck-10",
-              "topicKey": "co-the-trai-dat",
+              "topicKey": "tn3-con-nguoi",
               "level": "Nhận biết",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -5798,7 +8094,7 @@ window.APP_PACK = {
             },
             {
               "id": "tn3-qck-11",
-              "topicKey": "gia-dinh-cong-dong",
+              "topicKey": "tn3-gia-dinh",
               "level": "Vận dụng",
               "type": "Điền đáp án",
               "points": 1,
@@ -5813,7 +8109,7 @@ window.APP_PACK = {
             },
             {
               "id": "tn3-qck-12",
-              "topicKey": "co-the-trai-dat",
+              "topicKey": "tn3-trai-dat",
               "level": "Vận dụng",
               "type": "Điền đáp án",
               "points": 1,
@@ -5848,7 +8144,7 @@ window.APP_PACK = {
         "exercises": [
           {
             "id": "tn3-adv1",
-            "topicKey": "gia-dinh-cong-dong",
+            "topicKey": "tn3-gia-dinh",
             "level": "Vận dụng cao",
             "type": "Trắc nghiệm",
             "question": "Bạn An cắm đồng thời bàn là, ấm siêu tốc, nồi cơm điện và máy sấy tóc vào một ổ cắm điện cũ. Nguy cơ lớn nhất là gì?",
@@ -5867,7 +8163,7 @@ window.APP_PACK = {
           },
           {
             "id": "tn3-adv2",
-            "topicKey": "truong-hoc-an-toan",
+            "topicKey": "tn3-truong-hoc",
             "level": "Vận dụng cao",
             "type": "Trắc nghiệm",
             "question": "Nếu nhà trường đặt thùng rác chung không phân loại, điều gì bất lợi nhất cho việc tái chế?",
@@ -5903,7 +8199,7 @@ window.APP_PACK = {
           },
           {
             "id": "tn3-adv4",
-            "topicKey": "co-the-trai-dat",
+            "topicKey": "tn3-trai-dat",
             "level": "Vận dụng cao",
             "type": "Trắc nghiệm",
             "question": "Buổi chiều muộn (khoảng 5 giờ chiều), em đứng quay lưng lại phía Mặt Trời lặn. Khi đó trước mặt em là hướng nào?",
@@ -5922,7 +8218,7 @@ window.APP_PACK = {
           },
           {
             "id": "tn3-adv5",
-            "topicKey": "co-the-trai-dat",
+            "topicKey": "tn3-con-nguoi",
             "level": "Vận dụng cao",
             "type": "Điền đáp án",
             "question": "Bộ phận nào trong cơ quan tiêu hóa làm nhiệm vụ hấp thụ phần lớn chất dinh dưỡng vào máu? (2 tiếng)",
@@ -5954,7 +8250,7 @@ window.APP_PACK = {
           },
           {
             "id": "tn3-adv7",
-            "topicKey": "co-the-trai-dat",
+            "topicKey": "tn3-con-nguoi",
             "level": "Vận dụng cao",
             "type": "Tự luận",
             "isOpenEnded": true,
@@ -5976,41 +8272,139 @@ window.APP_PACK = {
       "lang": "vi",
       "curriculum": [
         {
-          "id": "dd3-c1",
-          "week": "Tuần 1 – 12",
-          "title": "Chương 1: Tự hào Tổ quốc, Hàng xóm & Giữ lời hứa",
-          "topicKey": "to-quoc-hang-xom",
-          "description": "Lòng biết ơn, lễ phép khi chào cờ, quan tâm hàng xóm láng giềng và giữ trọn lời hứa.",
+          "id": "dd3-cd1",
+          "week": "Học kì I",
+          "title": "Chủ đề 1: Em yêu Tổ quốc Việt Nam",
+          "topicKey": "dd3-cd1",
+          "description": "SGK Đạo đức 3 KNTT.",
           "lessons": [
             {
-              "id": "dd3-b1",
-              "title": "Bài 1: Chào cờ, Tự hào Tổ quốc & Quan tâm hàng xóm",
+              "id": "dd3-l1",
+              "title": "Bài 1–2: Chào cờ và hát Quốc ca; Tự hào Tổ quốc Việt Nam",
+              "sgk": {
+                "bai": [
+                  1,
+                  2
+                ]
+              },
               "objectives": [
-                "Thực hiện nghiêm trang tư thế chào cờ và hát Quốc ca Việt Nam.",
-                "Biết quan tâm, lễ phép chào hỏi và giúp đỡ hàng xóm láng giềng bằng những việc vừa sức."
+                "Thực hiện nghiêm trang nghi lễ chào cờ và hát Quốc ca.",
+                "Nêu được một số nét về đất nước, con người Việt Nam và bày tỏ niềm tự hào."
               ],
               "coreKnowledge": [
                 "<strong>Chào cờ và hát Quốc ca:</strong> Đứng nghiêm, mắt hướng về lá cờ Tổ quốc, hát Quốc ca rõ lời, không nói chuyện hay cười đùa.",
+                "<strong>Tự hào Tổ quốc:</strong> Việt Nam có cảnh đẹp, truyền thống lịch sử, văn hoá; em thể hiện tự hào bằng việc chăm học, giới thiệu quê hương với bạn bè."
+              ],
+              "realLife": "Thứ Hai đầu tuần em đứng nghiêm, hát vang Quốc ca trong lễ chào cờ.",
+              "simpleExplain": "Chào cờ nghiêm trang là cách thể hiện tình yêu Tổ quốc.",
+              "advancedAnalysis": "Lá cờ đỏ sao vàng và Quốc ca là biểu tượng thiêng liêng của đất nước.",
+              "quickCheck": {
+                "question": "Khi chào cờ, em cần:",
+                "options": [
+                  "Nói chuyện với bạn",
+                  "Cúi xuống nhặt đồ",
+                  "Chạy ra chỗ khác",
+                  "Đứng nghiêm, mắt hướng về lá cờ"
+                ],
+                "answerIndex": 3,
+                "explain": "Đứng nghiêm, hướng về lá cờ thể hiện sự tôn nghiêm."
+              }
+            }
+          ]
+        },
+        {
+          "id": "dd3-cd2",
+          "week": "Học kì I",
+          "title": "Chủ đề 2: Quan tâm hàng xóm láng giềng",
+          "topicKey": "dd3-cd2",
+          "description": "SGK Đạo đức 3 KNTT.",
+          "lessons": [
+            {
+              "id": "dd3-l3",
+              "title": "Bài 3: Quan tâm hàng xóm láng giềng",
+              "sgk": {
+                "bai": [
+                  3
+                ]
+              },
+              "objectives": [
+                "Nêu được vì sao cần quan tâm hàng xóm láng giềng.",
+                "Thực hiện được những việc làm thể hiện sự quan tâm hàng xóm."
+              ],
+              "coreKnowledge": [
                 "<strong>Quan tâm hàng xóm:</strong> Lễ phép chào hỏi người lớn tuổi, giữ yên tĩnh giờ nghỉ trưa buổi tối, sẵn sàng chia sẻ giúp đỡ khi hàng xóm gặp khó khăn."
               ],
-              "realLife": "Thứ Hai đầu tuần em đứng nghiêm hát vang Quốc ca; chiều về gặp bác hàng xóm xách đồ nặng thì chạy lại mở cửa giúp bác.",
-              "simpleExplain": "Yêu Tổ quốc bắt đầu từ thái độ trang nghiêm khi chào cờ và sống hòa thuận, thân ái với xóm giềng quanh mình.",
-              "advancedAnalysis": "Khi hàng xóm có người ốm hoặc người già đang nghỉ ngơi, cần đi nhẹ, vặn nhỏ tiếng ti vi để tôn trọng không gian chung.",
+              "realLife": "Gặp bác hàng xóm xách đồ nặng, em chạy lại mở cửa giúp bác.",
+              "simpleExplain": "Hàng xóm là những người sống gần nhà, cần quan tâm, giúp đỡ nhau.",
+              "advancedAnalysis": "Tình làng nghĩa xóm giúp mọi người gắn bó, hỗ trợ nhau khi khó khăn.",
               "quickCheck": {
-                "question": "Hành động nào thể hiện sự tôn nghiêm trong giờ chào cờ đầu tuần?",
+                "question": "Khi nhà hàng xóm có người ốm, em nên:",
                 "options": [
-                  "Đứng thẳng nghiêm trang, hướng về cờ Tổ quốc và hát Quốc ca",
-                  "Quay sang nói chuyện nhỏ với bạn bên cạnh",
-                  "Ngồi nghỉ dưới ghế vì nắng",
-                  "Ăn vặt trong hàng"
+                  "Cùng bố mẹ sang hỏi thăm",
+                  "Mở nhạc thật to",
+                  "Không quan tâm",
+                  "Chạy nhảy ầm ĩ"
                 ],
                 "answerIndex": 0,
-                "explain": "Đứng nghiêm và hát Quốc ca rõ ràng thể hiện lòng tự hào và tôn kính Tổ quốc."
+                "explain": "Hỏi thăm khi hàng xóm ốm là biểu hiện của sự quan tâm."
               }
-            },
+            }
+          ]
+        },
+        {
+          "id": "dd3-cd3",
+          "week": "Học kì I",
+          "title": "Chủ đề 3: Ham học hỏi",
+          "topicKey": "dd3-cd3",
+          "description": "SGK Đạo đức 3 KNTT.",
+          "lessons": [
             {
-              "id": "dd3-b2",
-              "title": "Bài 2: Giữ lời hứa với bạn bè và người thân",
+              "id": "dd3-l4",
+              "title": "Bài 4: Ham học hỏi",
+              "sgk": {
+                "bai": [
+                  4
+                ]
+              },
+              "objectives": [
+                "Nêu được biểu hiện và ý nghĩa của việc ham học hỏi.",
+                "Rèn luyện thói quen ham học hỏi."
+              ],
+              "coreKnowledge": [
+                "<strong>Ham học hỏi:</strong> Chăm đọc sách, chú ý lắng nghe, chủ động đặt câu hỏi khi chưa hiểu và học hỏi điều hay từ thầy cô, bạn bè."
+              ],
+              "realLife": "Gặp bài Toán khó, em đọc lại ví dụ trong sách và nhờ cô giáo giảng lại thay vì chép bài của bạn.",
+              "simpleExplain": "Ham học hỏi là luôn muốn biết thêm điều mới.",
+              "advancedAnalysis": "Đặt câu hỏi khi chưa hiểu là cách học hiệu quả, không có gì đáng xấu hổ.",
+              "quickCheck": {
+                "question": "Biểu hiện nào thể hiện tính ham học hỏi?",
+                "options": [
+                  "Chép bài của bạn",
+                  "Chủ động hỏi cô khi chưa hiểu bài",
+                  "Ngủ gật trong giờ học",
+                  "Bỏ qua bài khó"
+                ],
+                "answerIndex": 1,
+                "explain": "Chủ động hỏi khi chưa hiểu là ham học hỏi."
+              }
+            }
+          ]
+        },
+        {
+          "id": "dd3-cd4",
+          "week": "Học kì I",
+          "title": "Chủ đề 4: Giữ lời hứa",
+          "topicKey": "dd3-cd4",
+          "description": "SGK Đạo đức 3 KNTT.",
+          "lessons": [
+            {
+              "id": "dd3-l5",
+              "title": "Bài 5: Giữ lời hứa",
+              "sgk": {
+                "bai": [
+                  5
+                ]
+              },
               "objectives": [
                 "Hiểu được ý nghĩa của việc giữ lời hứa: tạo dựng niềm tin với mọi người.",
                 "Biết xử lí có trách nhiệm khi vì lí do khách quan không thực hiện được lời hứa."
@@ -6023,90 +8417,219 @@ window.APP_PACK = {
               "simpleExplain": "Giữ lời hứa giúp bạn bè và bố mẹ luôn tin tưởng em. Trước khi hứa, hãy suy nghĩ xem mình có làm được không.",
               "advancedAnalysis": "Không hứa bừa để làm hài lòng người khác rồi lại quên hoặc tìm cách trốn tránh.",
               "quickCheck": {
-                "question": "Khi lỡ không thể thực hiện đúng lời hứa giúp bạn trực nhật vì sáng đó bị ốm, em nên làm gì?",
+                "question": "Vì sao cần giữ lời hứa?",
                 "options": [
-                  "Tránh mặt bạn ở buổi học sau",
-                  "Coi như không có chuyện gì xảy ra",
-                  "Nhờ bố mẹ nhắn báo sớm cho bạn biết lí do, xin lỗi và hẹn bù hôm sau",
-                  "Đổ lỗi tại bạn không nhắc lại"
+                  "Để được khen thưởng",
+                  "Vì sợ bị phạt",
+                  "Để mọi người tin tưởng mình",
+                  "Không cần giữ lời hứa"
                 ],
                 "answerIndex": 2,
-                "explain": "Báo sớm lí do chính đáng, xin lỗi và khắc phục là hành vi có trách nhiệm."
+                "explain": "Giữ lời hứa giúp tạo dựng niềm tin với mọi người."
               }
             }
           ]
         },
         {
-          "id": "dd3-c2",
-          "week": "Tuần 13 – 24",
-          "title": "Chương 2: Ham học hỏi, Tích cực & Khám phá bản thân",
-          "topicKey": "hoc-hoi-ban-than",
-          "description": "Tinh thần ham học hỏi, hoàn thành nhiệm vụ được giao và nhận biết điểm mạnh, điểm yếu của bản thân.",
+          "id": "dd3-cd5",
+          "week": "Học kì II",
+          "title": "Chủ đề 5: Tích cực hoàn thành nhiệm vụ",
+          "topicKey": "dd3-cd5",
+          "description": "SGK Đạo đức 3 KNTT.",
           "lessons": [
             {
-              "id": "dd3-b3",
-              "title": "Bài 3: Ham học hỏi & Tích cực hoàn thành nhiệm vụ",
+              "id": "dd3-l6",
+              "title": "Bài 6: Tích cực hoàn thành nhiệm vụ",
+              "sgk": {
+                "bai": [
+                  6
+                ]
+              },
               "objectives": [
-                "Nhận biết biểu hiện của tính ham học hỏi và tinh thần trách nhiệm với nhiệm vụ học tập, trực nhật.",
-                "Kiên trì hoàn thành phần việc được phân công mà không ỷ lại."
+                "Nêu được biểu hiện của việc tích cực hoàn thành nhiệm vụ.",
+                "Tích cực hoàn thành nhiệm vụ ở nhà, ở trường."
               ],
               "coreKnowledge": [
-                "<strong>Ham học hỏi:</strong> Chăm đọc sách, chú ý lắng nghe, chủ động đặt câu hỏi khi chưa hiểu và học hỏi điều hay từ thầy cô, bạn bè.",
                 "<strong>Hoàn thành nhiệm vụ:</strong> Tự giác làm xong bài tập, trực nhật lớp hoặc việc nhà trước khi đi chơi, không bỏ dở giữa chừng."
               ],
-              "realLife": "Gặp bài Toán khó, em đọc lại ví dụ trong sách và nhờ cô giáo giảng lại thay vì chép bài của bạn.",
-              "simpleExplain": "Ham học giúp em mở mang hiểu biết, còn làm hết việc được giao giúp em trở thành người đáng tin cậy.",
-              "advancedAnalysis": "Khi làm việc nhóm, mỗi thành viên làm tốt phần việc của mình mới tạo nên thành công chung.",
+              "realLife": "Được phân công trực nhật, em đến sớm quét lớp sạch sẽ.",
+              "simpleExplain": "Tích cực hoàn thành nhiệm vụ là làm xong việc được giao, làm tốt và đúng giờ.",
+              "advancedAnalysis": "Lập kế hoạch giúp em hoàn thành nhiệm vụ đúng hạn.",
               "quickCheck": {
-                "question": "Biểu hiện nào thể hiện tính ham học hỏi?",
+                "question": "Khi được giao trực nhật, bạn tích cực sẽ:",
                 "options": [
-                  "Giấu dốt, không dám hỏi thầy cô khi chưa hiểu",
-                  "Đọc thêm sách ở thư viện và mạnh dạn hỏi khi có điều thắc mắc",
-                  "Chép nhanh bài của bạn cho xong việc",
-                  "Chỉ học qua loa để đủ điểm"
+                  "Nhờ bạn làm hộ",
+                  "Bỏ về sớm",
+                  "Làm qua loa",
+                  "Hoàn thành sạch sẽ, đúng giờ"
                 ],
-                "answerIndex": 1,
-                "explain": "Chủ động đọc sách và đặt câu hỏi là biểu hiện tích cực của tinh thần ham học hỏi."
+                "answerIndex": 3,
+                "explain": "Hoàn thành sạch sẽ, đúng giờ thể hiện tinh thần tích cực."
               }
-            },
+            }
+          ]
+        },
+        {
+          "id": "dd3-cd6",
+          "week": "Học kì II",
+          "title": "Chủ đề 6: Khám phá bản thân",
+          "topicKey": "dd3-cd6",
+          "description": "SGK Đạo đức 3 KNTT.",
+          "lessons": [
             {
-              "id": "dd3-b4",
-              "title": "Bài 4: Khám phá bản thân & Xử lí bất hòa với bạn bè",
+              "id": "dd3-l7",
+              "title": "Bài 7: Khám phá bản thân",
+              "sgk": {
+                "bai": [
+                  7
+                ]
+              },
               "objectives": [
-                "Nhận ra điểm mạnh cần phát huy và điểm hạn chế cần rèn luyện của bản thân.",
-                "Biết kiềm chế cảm xúc, lắng nghe và hòa giải khi có bất đồng với bạn bè."
+                "Nhận ra điểm mạnh, điểm hạn chế của bản thân.",
+                "Biết rèn luyện để phát huy điểm mạnh, khắc phục hạn chế."
               ],
               "coreKnowledge": [
-                "<strong>Khám phá bản thân:</strong> Ai cũng có ưu điểm (hát hay, vẽ đẹp, tính nhanh) và hạn chế (nóng vội, viết chậm); cần tự tin phát huy điểm mạnh và kiên trì sửa điểm chưa tốt.",
+                "<strong>Khám phá bản thân:</strong> Ai cũng có ưu điểm (hát hay, vẽ đẹp, tính nhanh) và hạn chế (nóng vội, viết chậm); cần tự tin phát huy điểm mạnh và kiên trì sửa điểm chưa tốt."
+              ],
+              "realLife": "Em viết ra hai điểm mạnh và một điều muốn sửa của mình rồi lập kế hoạch rèn luyện.",
+              "simpleExplain": "Ai cũng có điểm mạnh và điểm cần cố gắng.",
+              "advancedAnalysis": "Hiểu bản thân giúp em tự tin và biết mình cần rèn luyện điều gì.",
+              "quickCheck": {
+                "question": "Khi nhận ra mình viết chữ còn ẩu, em nên:",
+                "options": [
+                  "Kiên trì luyện viết mỗi ngày",
+                  "Bỏ không viết nữa",
+                  "Đổ lỗi cho bút",
+                  "Nhờ bạn viết hộ"
+                ],
+                "answerIndex": 0,
+                "explain": "Kiên trì luyện tập giúp khắc phục hạn chế."
+              }
+            }
+          ]
+        },
+        {
+          "id": "dd3-cd7",
+          "week": "Học kì II",
+          "title": "Chủ đề 7: Xử lí bất hoà với bạn bè",
+          "topicKey": "dd3-cd7",
+          "description": "SGK Đạo đức 3 KNTT.",
+          "lessons": [
+            {
+              "id": "dd3-l8",
+              "title": "Bài 8: Xử lí bất hoà với bạn bè",
+              "sgk": {
+                "bai": [
+                  8
+                ]
+              },
+              "objectives": [
+                "Nhận biết được bất hoà với bạn bè và nguyên nhân.",
+                "Biết cách xử lí bất hoà bằng lắng nghe, chia sẻ, xin lỗi."
+              ],
+              "coreKnowledge": [
                 "<strong>Xử lí bất hòa:</strong> Bình tĩnh dừng tranh cãi, lắng nghe bạn nói, nhận lỗi nếu mình sai và nói lời xin lỗi, tha thứ."
               ],
               "realLife": "Khi lỡ cãi nhau với bạn vì tranh giành đồ chơi, em hít thở sâu, đề nghị hai bạn cùng chơi chung hoặc lần lượt.",
-              "simpleExplain": "Biết rõ mình giỏi gì để tự tin và chịu khó sửa khuyết điểm; khi giận bạn thì bình tĩnh nói chuyện thay vì xô xát.",
-              "advancedAnalysis": "Lời xin lỗi đúng lúc không làm mình yếu đi mà chứng tỏ mình là người dũng cảm và biết tôn trọng tình bạn.",
+              "simpleExplain": "Khi giận nhau, hãy bình tĩnh nói chuyện để làm lành.",
+              "advancedAnalysis": "Nói lời xin lỗi và tha thứ giúp tình bạn bền chặt.",
               "quickCheck": {
-                "question": "Khi hai bạn trong nhóm bất đồng ý kiến làm báo tường, cách giải quyết nào tốt nhất?",
+                "question": "Khi lỡ cãi nhau với bạn, cách làm tốt nhất là:",
                 "options": [
-                  "Nói to át tiếng bạn để giành phần thắng",
-                  "Bỏ nhóm không làm nữa",
-                  "Xé tờ giấy bạn vừa vẽ",
-                  "Bình tĩnh lắng nghe ý kiến của nhau và chọn phương án hợp lí nhất"
+                  "Không chơi với bạn nữa",
+                  "Bình tĩnh nói chuyện và xin lỗi nếu mình sai",
+                  "Nói xấu bạn",
+                  "Đánh nhau"
                 ],
-                "answerIndex": 3,
-                "explain": "Lắng nghe tôn trọng và bàn bạc chung giúp giải quyết bất hòa hiệu quả."
+                "answerIndex": 1,
+                "explain": "Bình tĩnh trò chuyện, xin lỗi giúp hai bạn hoà thuận."
               }
             }
           ]
         },
         {
-          "id": "dd3-c3",
-          "week": "Tuần 25 – 35",
-          "title": "Chương 3: Tiết kiệm, Bảo vệ môi trường & An toàn giao thông",
-          "topicKey": "tiet-kiem-giao-thong",
-          "description": "Tiết kiệm điện nước, giữ gìn vệ sinh môi trường xanh sạch đẹp và tuân thủ quy tắc an toàn giao thông.",
+          "id": "dd3-cd8",
+          "week": "Học kì II",
+          "title": "Chủ đề 8: Tuân thủ quy tắc an toàn giao thông",
+          "topicKey": "dd3-cd8",
+          "description": "SGK Đạo đức 3 KNTT.",
+          "lessons": [
+            {
+              "id": "dd3-l9",
+              "title": "Bài 9: Đi bộ an toàn",
+              "sgk": {
+                "bai": [
+                  9
+                ]
+              },
+              "objectives": [
+                "Nêu được quy tắc an toàn khi đi bộ.",
+                "Đi bộ đúng quy định, nhắc nhở bạn bè cùng thực hiện."
+              ],
+              "coreKnowledge": [
+                "<strong>Đi bộ an toàn:</strong> đi trên vỉa hè hoặc sát lề đường bên phải; sang đường ở nơi có vạch kẻ cho người đi bộ, khi đèn dành cho người đi bộ màu xanh; quan sát kĩ trước khi sang đường.",
+                "<strong>Đèn tín hiệu:</strong> Đỏ dừng lại trước vạch; Vàng giảm tốc độ chuẩn bị dừng; Xanh được phép đi."
+              ],
+              "realLife": "Đi học về, em nắm tay mẹ, đi trên vỉa hè và sang đường ở vạch kẻ khi đèn xanh.",
+              "simpleExplain": "Đi bộ an toàn: đi trên vỉa hè, sang đường đúng nơi, đúng lúc.",
+              "advancedAnalysis": "Không chơi đùa, chạy nhảy dưới lòng đường.",
+              "quickCheck": {
+                "question": "Khi đi bộ trên đường phố, em nên đi ở đâu?",
+                "options": [
+                  "Giữa lòng đường",
+                  "Trên làn xe ô tô",
+                  "Trên vỉa hè",
+                  "Dưới gầm cầu"
+                ],
+                "answerIndex": 2,
+                "explain": "Người đi bộ đi trên vỉa hè."
+              }
+            },
+            {
+              "id": "dd3-l10",
+              "title": "Bài 10: An toàn khi tham gia các phương tiện giao thông",
+              "sgk": {
+                "bai": [
+                  10
+                ]
+              },
+              "objectives": [
+                "Nêu được quy tắc an toàn khi đi xe đạp, ngồi sau xe máy, đi ô tô, tàu thuyền.",
+                "Thực hiện và nhắc nhở người khác thực hiện quy tắc an toàn."
+              ],
+              "coreKnowledge": [
+                "<strong>Ngồi sau xe máy:</strong> đội mũ bảo hiểm, cài quai; ngồi ngay ngắn, bám chắc.",
+                "<strong>Đi ô tô, xe buýt:</strong> thắt dây an toàn, không thò tay, đầu ra ngoài cửa sổ.",
+                "<strong>Đi tàu, thuyền:</strong> mặc áo phao, ngồi đúng chỗ.",
+                "<strong>Biển báo cơ bản:</strong> Biển tròn viền đỏ nền trắng là biển báo cấm; biển tam giác viền đỏ nền vàng là biển cảnh báo nguy hiểm."
+              ],
+              "realLife": "Luôn đội mũ bảo hiểm cài quai chắc chắn mỗi khi bố mẹ chở đi học bằng xe máy, dù chỉ đi quãng đường ngắn.",
+              "simpleExplain": "Ngồi xe phải đội mũ bảo hiểm, thắt dây an toàn và không thò tay ra ngoài.",
+              "advancedAnalysis": "Biển báo cấm hình tròn viền đỏ; biển báo nguy hiểm hình tam giác viền đỏ nền vàng.",
+              "quickCheck": {
+                "question": "Khi ngồi sau xe máy, em phải:",
+                "options": [
+                  "Đứng lên yên xe",
+                  "Buông tay vẫy bạn",
+                  "Không cần đội mũ",
+                  "Đội mũ bảo hiểm và cài quai"
+                ],
+                "answerIndex": 3,
+                "explain": "Đội mũ bảo hiểm cài quai là bắt buộc khi ngồi sau xe máy."
+              }
+            }
+          ]
+        },
+        {
+          "id": "dd3-mr",
+          "week": "Tự chọn",
+          "title": "Mở rộng – ngoài SGK: Tiết kiệm & bảo vệ môi trường",
+          "topicKey": "dd3-mo-rong",
+          "description": "Không có trong 10 bài Đạo đức 3 KNTT; dùng để mở rộng.",
           "lessons": [
             {
               "id": "dd3-b5",
-              "title": "Bài 5: Tiết kiệm điện, nước & Bảo vệ môi trường",
+              "title": "[Mở rộng – ngoài SGK Đạo đức 3 KNTT] Tiết kiệm điện, nước & bảo vệ môi trường",
               "objectives": [
                 "Hiểu được vì sao cần tiết kiệm điện, nước sạch và bảo vệ cảnh quan môi trường.",
                 "Thực hành tắt thiết bị điện không dùng, khóa chặt vòi nước và bỏ rác đúng nơi quy định."
@@ -6128,33 +8651,9 @@ window.APP_PACK = {
                 ],
                 "answerIndex": 0,
                 "explain": "Tiết kiệm điện nước giúp bảo vệ tài nguyên thiên nhiên và tránh lãng phí."
-              }
-            },
-            {
-              "id": "dd3-b6",
-              "title": "Bài 6: Tuân thủ quy tắc An toàn giao thông",
-              "objectives": [
-                "Nêu được quy tắc an toàn khi đi bộ, đi xe đạp và ngồi sau xe máy, ô tô.",
-                "Phân biệt và chấp hành đèn tín hiệu giao thông cùng một số biển báo quen thuộc."
-              ],
-              "coreKnowledge": [
-                "<strong>Đi bộ và ngồi xe an toàn:</strong> Đi bộ trên vỉa hè, sang đường đúng vạch kẻ khi đèn xanh bật; đội mũ bảo hiểm cài quai vừa vặn khi đi xe máy; không thò tay đầu ra ngoài cửa sổ ô tô.",
-                "<strong>Đèn tín hiệu:</strong> Đỏ dừng lại trước vạch; Vàng giảm tốc độ chuẩn bị dừng; Xanh được phép đi.",
-                "<strong>Biển báo cơ bản:</strong> Biển tròn viền đỏ nền trắng là biển báo cấm; biển tam giác viền đỏ nền vàng là biển cảnh báo nguy hiểm."
-              ],
-              "realLife": "Luôn đội mũ bảo hiểm cài quai chắc chắn mỗi khi bố mẹ chở đi học bằng xe máy, dù chỉ đi quãng đường ngắn.",
-              "simpleExplain": "Chấp hành đèn đỏ, vạch kẻ đường và biển báo giao thông giúp bảo vệ tính mạng cho bản thân và mọi người.",
-              "advancedAnalysis": "Khi đi xe đạp qua đường hoặc chỗ khuất tầm nhìn, cần giảm tốc độ, quan sát hai bên và đi sát lề đường bên phải.",
-              "quickCheck": {
-                "question": "Hành động nào sau đây ĐÚNG khi đi bộ qua đường ở ngã tư có đèn tín hiệu?",
-                "options": [
-                  "Chạy nhanh qua đường khi đèn đỏ còn 2 giây",
-                  "Chờ đèn xanh dành cho người đi bộ và đi trên vạch kẻ đường",
-                  "Vừa sang đường vừa nô đùa với bạn",
-                  "Trèo qua dải phân cách"
-                ],
-                "answerIndex": 1,
-                "explain": "Chờ đèn xanh cho người đi bộ và đi đúng vạch kẻ đường là quy tắc an toàn bắt buộc."
+              },
+              "sgk": {
+                "ngoaiSGK": true
               }
             }
           ]
@@ -6190,7 +8689,7 @@ window.APP_PACK = {
               },
               {
                 "icon": "💧",
-                "title": "Tiết kiệm điện nước",
+                "title": "Tiết kiệm điện nước (mở rộng)",
                 "detail": "Ra khỏi lớp tắt đèn tắt quạt; rửa tay xong khóa chặt vòi nước để không rò rỉ."
               },
               {
@@ -6245,7 +8744,7 @@ window.APP_PACK = {
       "exercises": [
         {
           "id": "dd3-ex1",
-          "topicKey": "to-quoc-hang-xom",
+          "topicKey": "dd3-cd1",
           "level": "Nhận biết",
           "type": "Trắc nghiệm",
           "question": "Trong buổi lễ chào cờ đầu tuần, học sinh cần thể hiện thái độ như thế nào?",
@@ -6263,7 +8762,7 @@ window.APP_PACK = {
         },
         {
           "id": "dd3-ex2",
-          "topicKey": "to-quoc-hang-xom",
+          "topicKey": "dd3-cd2",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Khi gặp bác hàng xóm lớn tuổi ở cầu thang hoặc cổng ngõ, em nên làm gì?",
@@ -6281,7 +8780,7 @@ window.APP_PACK = {
         },
         {
           "id": "dd3-ex3",
-          "topicKey": "to-quoc-hang-xom",
+          "topicKey": "dd3-cd2",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Nhà hàng xóm có em bé nhỏ đang ngủ trưa, em và các bạn nên làm gì khi chơi gần đó?",
@@ -6299,7 +8798,7 @@ window.APP_PACK = {
         },
         {
           "id": "dd3-ex4",
-          "topicKey": "to-quoc-hang-xom",
+          "topicKey": "dd3-cd4",
           "level": "Nhận biết",
           "type": "Trắc nghiệm",
           "question": "Vì sao chúng ta cần giữ lời hứa với mọi người?",
@@ -6317,7 +8816,7 @@ window.APP_PACK = {
         },
         {
           "id": "dd3-ex5",
-          "topicKey": "to-quoc-hang-xom",
+          "topicKey": "dd3-cd4",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Nếu biết bản thân sẽ không thể làm được việc gì đó, em nên ứng xử thế nào khi bạn nhờ?",
@@ -6335,7 +8834,7 @@ window.APP_PACK = {
         },
         {
           "id": "dd3-ex6",
-          "topicKey": "to-quoc-hang-xom",
+          "topicKey": "dd3-cd1",
           "level": "Vận dụng",
           "type": "Điền đáp án",
           "question": "Điền 2 tiếng: Khi hát bài hát ________ trong lễ chào cờ, chúng ta cần đứng nghiêm trang.",
@@ -6350,7 +8849,7 @@ window.APP_PACK = {
         },
         {
           "id": "dd3-ex7",
-          "topicKey": "to-quoc-hang-xom",
+          "topicKey": "dd3-cd2",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Hành động nào thể hiện sự chia sẻ với hàng xóm khi họ gặp chuyện không may (ốm đau, thiên tai)?",
@@ -6368,7 +8867,7 @@ window.APP_PACK = {
         },
         {
           "id": "dd3-ex8",
-          "topicKey": "to-quoc-hang-xom",
+          "topicKey": "dd3-cd4",
           "level": "Vận dụng",
           "type": "Tự luận",
           "isOpenEnded": true,
@@ -6380,7 +8879,7 @@ window.APP_PACK = {
         },
         {
           "id": "dd3-ex9",
-          "topicKey": "hoc-hoi-ban-than",
+          "topicKey": "dd3-cd3",
           "level": "Nhận biết",
           "type": "Trắc nghiệm",
           "question": "Hành động nào sau đây thể hiện đức tính ham học hỏi?",
@@ -6398,7 +8897,7 @@ window.APP_PACK = {
         },
         {
           "id": "dd3-ex10",
-          "topicKey": "hoc-hoi-ban-than",
+          "topicKey": "dd3-cd5",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Khi được phân công nhiệm vụ quét lớp vào giờ ra về, học sinh tích cực sẽ làm gì?",
@@ -6416,7 +8915,7 @@ window.APP_PACK = {
         },
         {
           "id": "dd3-ex11",
-          "topicKey": "hoc-hoi-ban-than",
+          "topicKey": "dd3-cd6",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Khi tự nhận ra mình còn viết chữ hơi ẩu (điểm hạn chế), em nên làm gì?",
@@ -6434,7 +8933,7 @@ window.APP_PACK = {
         },
         {
           "id": "dd3-ex12",
-          "topicKey": "hoc-hoi-ban-than",
+          "topicKey": "dd3-cd7",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Lúc lỡ xảy ra bất hòa với bạn thân, cách làm nào giúp hai bạn sớm hòa thuận trở lại?",
@@ -6452,7 +8951,7 @@ window.APP_PACK = {
         },
         {
           "id": "dd3-ex13",
-          "topicKey": "hoc-hoi-ban-than",
+          "topicKey": "dd3-cd6",
           "level": "Nhận biết",
           "type": "Trắc nghiệm",
           "question": "Điểm mạnh của mỗi người cần được ứng xử như thế nào?",
@@ -6470,7 +8969,7 @@ window.APP_PACK = {
         },
         {
           "id": "dd3-ex14",
-          "topicKey": "hoc-hoi-ban-than",
+          "topicKey": "dd3-cd5",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Mỗi tối, trước khi ngồi vào xem phim hoạt hình, em nên làm việc gì trước?",
@@ -6488,7 +8987,7 @@ window.APP_PACK = {
         },
         {
           "id": "dd3-ex15",
-          "topicKey": "hoc-hoi-ban-than",
+          "topicKey": "dd3-cd7",
           "level": "Vận dụng",
           "type": "Điền đáp án",
           "question": "Điền 2 tiếng: Khi mình vô tình làm bạn buồn, dũng cảm nói lời ________ sẽ giúp giữ gìn tình bạn đẹp.",
@@ -6502,7 +9001,7 @@ window.APP_PACK = {
         },
         {
           "id": "dd3-ex16",
-          "topicKey": "hoc-hoi-ban-than",
+          "topicKey": "dd3-cd6",
           "level": "Vận dụng",
           "type": "Tự luận",
           "isOpenEnded": true,
@@ -6514,7 +9013,7 @@ window.APP_PACK = {
         },
         {
           "id": "dd3-ex17",
-          "topicKey": "tiet-kiem-giao-thong",
+          "topicKey": "dd3-mo-rong",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Vì sao cần tiết kiệm nước sạch và điện ở trường cũng như ở nhà?",
@@ -6532,7 +9031,7 @@ window.APP_PACK = {
         },
         {
           "id": "dd3-ex18",
-          "topicKey": "tiet-kiem-giao-thong",
+          "topicKey": "dd3-cd8",
           "level": "Nhận biết",
           "type": "Trắc nghiệm",
           "question": "Đèn tín hiệu giao thông màu VÀNG báo hiệu điều gì?",
@@ -6550,7 +9049,7 @@ window.APP_PACK = {
         },
         {
           "id": "dd3-ex19",
-          "topicKey": "tiet-kiem-giao-thong",
+          "topicKey": "dd3-mo-rong",
           "level": "Vận dụng",
           "type": "Trắc nghiệm",
           "question": "Khi thấy bạn cùng lớp vứt rác ra sân trường, em nên góp ý thế nào?",
@@ -6568,7 +9067,7 @@ window.APP_PACK = {
         },
         {
           "id": "dd3-ex20",
-          "topicKey": "tiet-kiem-giao-thong",
+          "topicKey": "dd3-cd8",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Hành động nào GÂY NGUY HIỂM khi ngồi trên ô tô hoặc xe buýt?",
@@ -6586,7 +9085,7 @@ window.APP_PACK = {
         },
         {
           "id": "dd3-ex21",
-          "topicKey": "tiet-kiem-giao-thong",
+          "topicKey": "dd3-cd8",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Biển báo giao thông hình tam giác đều, viền đỏ, nền vàng thuộc nhóm biển báo nào?",
@@ -6604,7 +9103,7 @@ window.APP_PACK = {
         },
         {
           "id": "dd3-ex22",
-          "topicKey": "tiet-kiem-giao-thong",
+          "topicKey": "dd3-mo-rong",
           "level": "Nhận biết",
           "type": "Trắc nghiệm",
           "question": "Hành động nào giúp tiết kiệm điện trong lớp học vào ngày trời mát mẻ, đủ ánh sáng?",
@@ -6622,7 +9121,7 @@ window.APP_PACK = {
         },
         {
           "id": "dd3-ex23",
-          "topicKey": "tiet-kiem-giao-thong",
+          "topicKey": "dd3-cd8",
           "level": "Vận dụng",
           "type": "Điền đáp án",
           "question": "Điền 2 tiếng: Khi ngồi sau xe máy, em luôn phải đội mũ ________ và cài quai đúng cách.",
@@ -6636,7 +9135,7 @@ window.APP_PACK = {
         },
         {
           "id": "dd3-ex24",
-          "topicKey": "tiet-kiem-giao-thong",
+          "topicKey": "dd3-cd8",
           "level": "Vận dụng",
           "type": "Điền đáp án",
           "question": "Điền 1 tiếng: Đèn tín hiệu giao thông màu ________ yêu cầu các phương tiện dừng lại trước vạch.",
@@ -6647,6 +9146,44 @@ window.APP_PACK = {
             "Màu đứng trên cùng của cột đèn giao thông 3 màu."
           ],
           "solution": "Đèn đỏ dừng lại."
+        },
+        {
+          "id": "dd3-ex25",
+          "topicKey": "dd3-cd1",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "Quốc ca Việt Nam là bài hát nào?",
+          "options": [
+            "Tiến quân ca",
+            "Kìa con bướm vàng",
+            "Em yêu trường em",
+            "Lớp chúng ta đoàn kết"
+          ],
+          "answer": 0,
+          "hints": [
+            "Bài hát được hát trong lễ chào cờ.",
+            "Do nhạc sĩ Văn Cao sáng tác."
+          ],
+          "solution": "Quốc ca Việt Nam là bài Tiến quân ca."
+        },
+        {
+          "id": "dd3-ex26",
+          "topicKey": "dd3-cd8",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Sang đường an toàn, em nên sang ở đâu?",
+          "options": [
+            "Chỗ khúc cua",
+            "Nơi có vạch kẻ đường dành cho người đi bộ",
+            "Giữa hai ô tô đang đỗ",
+            "Bất cứ chỗ nào"
+          ],
+          "answer": 1,
+          "hints": [
+            "Tìm nơi dành cho người đi bộ qua đường.",
+            "Quan sát trước khi sang."
+          ],
+          "solution": "Sang đường ở vạch kẻ dành cho người đi bộ."
         }
       ],
       "exams": [
@@ -6658,7 +9195,7 @@ window.APP_PACK = {
           "questions": [
             {
               "id": "dd3-q15p-1",
-              "topicKey": "to-quoc-hang-xom",
+              "topicKey": "dd3-cd2",
               "level": "Nhận biết",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -6677,7 +9214,7 @@ window.APP_PACK = {
             },
             {
               "id": "dd3-q15p-2",
-              "topicKey": "to-quoc-hang-xom",
+              "topicKey": "dd3-cd2",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -6696,7 +9233,7 @@ window.APP_PACK = {
             },
             {
               "id": "dd3-q15p-3",
-              "topicKey": "hoc-hoi-ban-than",
+              "topicKey": "dd3-cd3",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -6715,7 +9252,7 @@ window.APP_PACK = {
             },
             {
               "id": "dd3-q15p-4",
-              "topicKey": "hoc-hoi-ban-than",
+              "topicKey": "dd3-cd3",
               "level": "Nhận biết",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -6734,26 +9271,26 @@ window.APP_PACK = {
             },
             {
               "id": "dd3-q15p-5",
-              "topicKey": "tiet-kiem-giao-thong",
+              "topicKey": "dd3-cd8",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "points": 1,
-              "question": "Việc nào giúp tiết kiệm nước sạch trong sinh hoạt hằng ngày?",
+              "question": "Khi sang đường ở nơi có đèn tín hiệu dành cho người đi bộ, em được sang đường khi nào?",
               "options": [
-                "Tận dụng nước vo gạo, nước rửa rau sạch để tưới cây",
-                "Mở vòi xả liên tục khi đánh răng",
-                "Lấy nước sạch để ném nhau",
-                "Quên khóa vòi nước sau khi tắm"
+                "Khi đèn màu đỏ",
+                "Khi đèn dành cho người đi bộ màu xanh",
+                "Khi đèn màu vàng",
+                "Bất cứ lúc nào"
               ],
-              "answer": 0,
+              "answer": 1,
               "hints": [
                 "Tái sử dụng nước sinh hoạt an toàn cho cây."
               ],
-              "solution": "Dùng nước vo gạo hoặc nước rửa rau tưới cây giúp tiết kiệm nước sạch."
+              "solution": "Người đi bộ được sang đường khi đèn dành cho người đi bộ màu xanh."
             },
             {
               "id": "dd3-q15p-6",
-              "topicKey": "tiet-kiem-giao-thong",
+              "topicKey": "dd3-cd8",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -6772,7 +9309,7 @@ window.APP_PACK = {
             },
             {
               "id": "dd3-q15p-7",
-              "topicKey": "to-quoc-hang-xom",
+              "topicKey": "dd3-cd1",
               "level": "Nhận biết",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -6791,7 +9328,7 @@ window.APP_PACK = {
             },
             {
               "id": "dd3-q15p-8",
-              "topicKey": "tiet-kiem-giao-thong",
+              "topicKey": "dd3-cd8",
               "level": "Vận dụng",
               "type": "Điền đáp án",
               "points": 1,
@@ -6814,7 +9351,7 @@ window.APP_PACK = {
           "questions": [
             {
               "id": "dd3-qck-1",
-              "topicKey": "to-quoc-hang-xom",
+              "topicKey": "dd3-cd2",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -6833,7 +9370,7 @@ window.APP_PACK = {
             },
             {
               "id": "dd3-qck-2",
-              "topicKey": "to-quoc-hang-xom",
+              "topicKey": "dd3-cd4",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -6852,7 +9389,7 @@ window.APP_PACK = {
             },
             {
               "id": "dd3-qck-3",
-              "topicKey": "hoc-hoi-ban-than",
+              "topicKey": "dd3-cd3",
               "level": "Nhận biết",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -6871,7 +9408,7 @@ window.APP_PACK = {
             },
             {
               "id": "dd3-qck-4",
-              "topicKey": "hoc-hoi-ban-than",
+              "topicKey": "dd3-cd5",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -6890,7 +9427,7 @@ window.APP_PACK = {
             },
             {
               "id": "dd3-qck-5",
-              "topicKey": "hoc-hoi-ban-than",
+              "topicKey": "dd3-cd6",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -6909,26 +9446,26 @@ window.APP_PACK = {
             },
             {
               "id": "dd3-qck-6",
-              "topicKey": "tiet-kiem-giao-thong",
+              "topicKey": "dd3-cd8",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "points": 1,
-              "question": "Sau khi mở tủ lạnh lấy nước xong, việc cần làm ngay là gì để tiết kiệm điện?",
+              "question": "Khi đi trên ô tô, em cần làm gì để an toàn?",
               "options": [
-                "Mở he hé cho mát bếp",
-                "Đóng chặt cánh cửa tủ lạnh ngay lập tức",
-                "Ngồi ngắm đồ ăn bên trong 5 phút",
-                "Rút dây điện tủ lạnh mỗi lần mở"
+                "Thò đầu ra cửa sổ",
+                "Thắt dây an toàn, ngồi ngay ngắn",
+                "Đứng trên ghế",
+                "Mở cửa xe khi xe đang chạy"
               ],
               "answer": 1,
               "hints": [
                 "Không để hơi lạnh thoát ra ngoài."
               ],
-              "solution": "Đóng kín cửa tủ lạnh ngay sau khi lấy đồ giúp tiết kiệm điện."
+              "solution": "Thắt dây an toàn và ngồi ngay ngắn giúp an toàn khi đi ô tô."
             },
             {
               "id": "dd3-qck-7",
-              "topicKey": "tiet-kiem-giao-thong",
+              "topicKey": "dd3-cd8",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -6947,7 +9484,7 @@ window.APP_PACK = {
             },
             {
               "id": "dd3-qck-8",
-              "topicKey": "tiet-kiem-giao-thong",
+              "topicKey": "dd3-cd8",
               "level": "Vận dụng",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -6966,7 +9503,7 @@ window.APP_PACK = {
             },
             {
               "id": "dd3-qck-9",
-              "topicKey": "hoc-hoi-ban-than",
+              "topicKey": "dd3-cd7",
               "level": "Vận dụng",
               "type": "Điền đáp án",
               "points": 1,
@@ -6982,7 +9519,7 @@ window.APP_PACK = {
             },
             {
               "id": "dd3-qck-10",
-              "topicKey": "tiet-kiem-giao-thong",
+              "topicKey": "dd3-cd8",
               "level": "Vận dụng",
               "type": "Điền đáp án",
               "points": 1,
@@ -7017,7 +9554,7 @@ window.APP_PACK = {
         "exercises": [
           {
             "id": "dd3-adv1",
-            "topicKey": "to-quoc-hang-xom",
+            "topicKey": "dd3-cd2",
             "level": "Vận dụng cao",
             "type": "Trắc nghiệm",
             "question": "Bố mẹ dặn em không mở cửa cho người lạ. Một hôm có người tự xưng là bạn của bác hàng xóm đến gõ cửa nhờ giữ hộ gói đồ. Em làm gì?",
@@ -7035,7 +9572,7 @@ window.APP_PACK = {
           },
           {
             "id": "dd3-adv2",
-            "topicKey": "hoc-hoi-ban-than",
+            "topicKey": "dd3-cd3",
             "level": "Vận dụng cao",
             "type": "Trắc nghiệm",
             "question": "Bạn Minh hát không hay lắm nhưng lại rất khéo tay làm đồ thủ công. Khi lớp chuẩn bị hội thi, Minh nên chọn tham gia phần nào và xử lí ra sao với môn hát?",
@@ -7053,7 +9590,7 @@ window.APP_PACK = {
           },
           {
             "id": "dd3-adv3",
-            "topicKey": "tiet-kiem-giao-thong",
+            "topicKey": "dd3-cd8",
             "level": "Vận dụng cao",
             "type": "Trắc nghiệm",
             "question": "Trên đường đi học về, trời nắng nóng, bạn rủ em đi bộ dưới lòng đường cho gần thay vì lên vỉa hè có cây che nắng. Em nên làm gì?",
@@ -7071,7 +9608,7 @@ window.APP_PACK = {
           },
           {
             "id": "dd3-adv4",
-            "topicKey": "to-quoc-hang-xom",
+            "topicKey": "dd3-cd2",
             "level": "Vận dụng cao",
             "type": "Trắc nghiệm",
             "question": "Ở khu tập thể, bác hàng xóm hay để rác trước cửa chung khiến lối đi có mùi. Em nên góp ý cùng bố mẹ như thế nào?",
@@ -7089,7 +9626,7 @@ window.APP_PACK = {
           },
           {
             "id": "dd3-adv5",
-            "topicKey": "tiet-kiem-giao-thong",
+            "topicKey": "dd3-mo-rong",
             "level": "Vận dụng cao",
             "type": "Điền đáp án",
             "question": "Điền 2 tiếng: Tắt thiết bị điện khi không sử dụng là hành động bảo vệ ________ và tiết kiệm cho gia đình.",
@@ -7104,7 +9641,7 @@ window.APP_PACK = {
           },
           {
             "id": "dd3-adv6",
-            "topicKey": "hoc-hoi-ban-than",
+            "topicKey": "dd3-cd3",
             "level": "Vận dụng cao",
             "type": "Trắc nghiệm",
             "question": "Khi bạn bè chê điểm yếu của em là nói hơi lắp khi đứng trước lớp, em nên làm gì?",
@@ -7132,15 +9669,15 @@ window.APP_PACK = {
       "lang": "vi",
       "curriculum": [
         {
-          "id": "th3-c1",
-          "week": "Tuần 1 – 12",
-          "title": "Chương 1: Thông tin, Quyết định & Khám phá Máy tính",
-          "topicKey": "thong-tin-may-tinh",
-          "description": "Ba dạng thông tin cơ bản, thông tin dẫn tới quyết định, 4 bộ phận máy tính và tư thế ngồi sử dụng an toàn.",
+          "id": "th3-cd1",
+          "week": "Học kì I",
+          "title": "Chủ đề 1: Máy tính và em",
+          "topicKey": "th3-cd1",
+          "description": "SGK Bài 1–5.",
           "lessons": [
             {
               "id": "th3-b1",
-              "title": "Bài 1: Thông tin và Quyết định",
+              "title": "Bài 1: Thông tin và quyết định",
               "objectives": [
                 "Nhận biết được ba dạng thông tin thường gặp: văn bản (chữ, số), âm thanh và hình ảnh.",
                 "Nêu được ví dụ về việc con người tiếp nhận thông tin để đưa ra quyết định đúng."
@@ -7162,11 +9699,47 @@ window.APP_PACK = {
                 ],
                 "answerIndex": 1,
                 "explain": "Tiếng chuông được tai tiếp nhận thuộc thông tin dạng âm thanh."
+              },
+              "sgk": {
+                "bai": [
+                  1
+                ]
+              }
+            },
+            {
+              "id": "th3-l2",
+              "title": "Bài 2: Xử lí thông tin",
+              "sgk": {
+                "bai": [
+                  2
+                ]
+              },
+              "objectives": [
+                "Nhận biết được thông tin được xử lí trong bộ não của con người và trong máy tính.",
+                "Nêu được ví dụ về tiếp nhận – xử lí – kết quả."
+              ],
+              "coreKnowledge": [
+                "<strong>Xử lí thông tin:</strong> con người nhận thông tin bằng các giác quan, bộ não xử lí rồi đưa ra quyết định, hành động.",
+                "<strong>Máy tính:</strong> nhận thông tin (bàn phím, chuột), xử lí (thân máy), đưa ra kết quả (màn hình, loa, máy in)."
+              ],
+              "realLife": "Nghe trống trường (nhận thông tin), não hiểu là hết giờ (xử lí), em xếp hàng vào lớp (kết quả).",
+              "simpleExplain": "Thông tin vào → xử lí → kết quả ra.",
+              "advancedAnalysis": "Máy tính xử lí thông tin rất nhanh nhưng chỉ làm theo chương trình con người tạo ra.",
+              "quickCheck": {
+                "question": "Bộ phận nào của máy tính đưa kết quả xử lí ra cho người dùng xem?",
+                "options": [
+                  "Bàn phím",
+                  "Chuột",
+                  "Màn hình",
+                  "Micro"
+                ],
+                "answerIndex": 2,
+                "explain": "Màn hình hiển thị kết quả."
               }
             },
             {
               "id": "th3-b2",
-              "title": "Bài 2: Các bộ phận của máy tính & Tư thế ngồi đúng",
+              "title": "Bài 3–4: Máy tính và em; Làm việc với máy tính",
               "objectives": [
                 "Nêu đúng tên và chức năng 4 bộ phận cơ bản của máy tính để bàn: màn hình, thân máy, bàn phím, chuột.",
                 "Thực hiện tư thế ngồi thẳng, khoảng cách mắt hợp lí và quy tắc an toàn điện khi dùng máy tính."
@@ -7188,20 +9761,17 @@ window.APP_PACK = {
                 ],
                 "answerIndex": 3,
                 "explain": "Thân máy chứa bộ xử lí CPU, bộ nhớ và các linh kiện trung tâm."
+              },
+              "sgk": {
+                "bai": [
+                  3,
+                  4
+                ]
               }
-            }
-          ]
-        },
-        {
-          "id": "th3-c2",
-          "week": "Tuần 13 – 24",
-          "title": "Chương 2: Gõ bàn phím đúng cách & Quản lí Thư mục",
-          "topicKey": "ban-phim-thu-muc",
-          "description": "Hàng phím cơ sở và hai phím có gai F–J, gõ 10 ngón, phân biệt thư mục với tệp tin và sắp xếp cây thư mục.",
-          "lessons": [
+            },
             {
               "id": "th3-b3",
-              "title": "Bài 3: Làm quen bàn phím & Cách đặt tay gõ 10 ngón",
+              "title": "Bài 5: Sử dụng bàn phím",
               "objectives": [
                 "Nhận biết được khu vực chính của bàn phím (hàng phím số, hàng trên, hàng cơ sở, hàng dưới, hàng chứa Spacebar).",
                 "Đặt đúng vị trí 10 ngón tay lên hàng phím cơ sở dựa vào hai phím có gai F và J."
@@ -7223,11 +9793,65 @@ window.APP_PACK = {
                 ],
                 "answerIndex": 0,
                 "explain": "Ngón trỏ tay trái đặt lên phím F, ngón trỏ tay phải đặt lên phím J."
+              },
+              "sgk": {
+                "bai": [
+                  5
+                ]
               }
-            },
+            }
+          ]
+        },
+        {
+          "id": "th3-cd2",
+          "week": "Học kì I",
+          "title": "Chủ đề 2: Mạng máy tính và Internet",
+          "topicKey": "th3-cd2",
+          "description": "SGK Bài 6.",
+          "lessons": [
+            {
+              "id": "th3-l6",
+              "title": "Bài 6: Khám phá thông tin trên Internet",
+              "sgk": {
+                "bai": [
+                  6
+                ]
+              },
+              "objectives": [
+                "Biết xem tin tức, tìm hiểu thông tin trên Internet với sự hướng dẫn của người lớn.",
+                "Biết có những thông tin không phù hợp với lứa tuổi."
+              ],
+              "coreKnowledge": [
+                "<strong>Internet</strong> có nhiều thông tin: tin tức, bài học, truyện, trò chơi.",
+                "<strong>Sử dụng an toàn:</strong> chỉ truy cập trang web phù hợp lứa tuổi khi có bố mẹ, thầy cô hướng dẫn; tắt ngay và báo người lớn khi gặp nội dung không phù hợp."
+              ],
+              "realLife": "Cùng bố mẹ tìm hiểu trên Internet về loài vật em yêu thích.",
+              "simpleExplain": "Internet giống như thư viện khổng lồ, nhưng cần người lớn dẫn đường.",
+              "advancedAnalysis": "Không phải thông tin nào trên mạng cũng đúng; cần hỏi lại người lớn.",
+              "quickCheck": {
+                "question": "Khi thấy nội dung không phù hợp trên Internet, em nên:",
+                "options": [
+                  "Chia sẻ cho bạn",
+                  "Xem tiếp",
+                  "Bấm vào đường link lạ",
+                  "Tắt đi và báo bố mẹ, thầy cô"
+                ],
+                "answerIndex": 3,
+                "explain": "Tắt ngay và báo người lớn."
+              }
+            }
+          ]
+        },
+        {
+          "id": "th3-cd3",
+          "week": "Học kì I",
+          "title": "Chủ đề 3: Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+          "topicKey": "th3-cd3",
+          "description": "SGK Bài 7–9.",
+          "lessons": [
             {
               "id": "th3-b4",
-              "title": "Bài 4: Thư mục (Folder), Tệp tin (File) & Sắp xếp thông tin",
+              "title": "Bài 7–9: Sắp xếp để dễ tìm; Sơ đồ hình cây, tổ chức thông tin trong máy tính; Thực hành với tệp và thư mục",
               "objectives": [
                 "Phân biệt được thư mục và tệp tin qua biểu tượng và vai trò.",
                 "Thực hiện được thao tác tạo mới thư mục và sắp xếp tệp gọn gàng theo cây thư mục."
@@ -7250,46 +9874,166 @@ window.APP_PACK = {
                 ],
                 "answerIndex": 2,
                 "explain": "Nháy nút phải chuột → New → Folder là thao tác chuẩn để tạo thư mục mới."
+              },
+              "sgk": {
+                "bai": [
+                  7,
+                  9
+                ]
               }
             }
           ]
         },
         {
-          "id": "th3-c3",
-          "week": "Tuần 25 – 35",
-          "title": "Chương 3: Bài trình chiếu, An toàn Internet & Giải quyết vấn đề",
-          "topicKey": "trinh-chieu-thuat-toan",
-          "description": "Tạo trang trình chiếu đơn giản (F5), bảo vệ thông tin cá nhân trên mạng và chia việc lớn thành các việc nhỏ.",
+          "id": "th3-cd4",
+          "week": "Học kì II",
+          "title": "Chủ đề 4: Đạo đức, pháp luật và văn hoá trong môi trường số",
+          "topicKey": "th3-cd4",
+          "description": "SGK Bài 10.",
+          "lessons": [
+            {
+              "id": "th3-l10",
+              "title": "Bài 10: Bảo vệ thông tin khi dùng máy tính",
+              "sgk": {
+                "bai": [
+                  10
+                ]
+              },
+              "objectives": [
+                "Biết bảo vệ thông tin cá nhân, không bấm vào liên kết lạ trên Internet.",
+                "Biết không tự ý xoá, sửa tệp của người khác."
+              ],
+              "coreKnowledge": [
+                "<strong>An toàn Internet:</strong> Giữ bí mật mật khẩu, số điện thoại, địa chỉ nhà; không gửi ảnh thẻ học sinh lên mạng công khai và không nháy vào đường link lạ hứa hẹn tặng quà.",
+                "<strong>Tôn trọng thông tin của người khác:</strong> không tự ý mở, xoá, sửa tệp, thư mục không phải của mình."
+              ],
+              "realLife": "Em đặt mật khẩu cho tài khoản học tập và không cho bạn biết.",
+              "simpleExplain": "Thông tin cá nhân là bí mật, cần được bảo vệ.",
+              "advancedAnalysis": "Đăng xuất tài khoản khi dùng máy tính chung.",
+              "quickCheck": {
+                "question": "Việc làm nào giúp bảo vệ thông tin cá nhân?",
+                "options": [
+                  "Giữ bí mật mật khẩu",
+                  "Cho bạn biết mật khẩu",
+                  "Dán mật khẩu lên màn hình",
+                  "Gửi mật khẩu cho người lạ"
+                ],
+                "answerIndex": 0,
+                "explain": "Giữ bí mật mật khẩu giúp bảo vệ thông tin."
+              }
+            }
+          ]
+        },
+        {
+          "id": "th3-cd5",
+          "week": "Học kì II",
+          "title": "Chủ đề 5: Ứng dụng tin học",
+          "topicKey": "th3-cd5",
+          "description": "SGK Bài 11–13.",
           "lessons": [
             {
               "id": "th3-b5",
-              "title": "Bài 5: Làm quen bài trình chiếu & An toàn thông tin trên mạng",
+              "title": "Bài 11: Bài trình chiếu của em",
               "objectives": [
-                "Biết các bước tạo một bài trình chiếu đơn giản và nhấn phím F5 để trình chiếu.",
-                "Biết bảo vệ thông tin cá nhân, không bấm vào liên kết lạ trên Internet."
+                "Biết các bước tạo một bài trình chiếu đơn giản và nhấn phím F5 để trình chiếu."
               ],
               "coreKnowledge": [
-                "<strong>Tạo bài trình chiếu:</strong> Mở phần mềm trình chiếu (PowerPoint hoặc Impress), gõ tiêu đề ngắn gọn, chèn hình ảnh minh họa phù hợp, lưu tệp vào thư mục cá nhân và nhấn phím F5 để trình chiếu toàn màn hình.",
-                "<strong>An toàn Internet:</strong> Giữ bí mật mật khẩu, số điện thoại, địa chỉ nhà; không gửi ảnh thẻ học sinh lên mạng công khai và không nháy vào đường link lạ hứa hẹn tặng quà."
+                "<strong>Tạo bài trình chiếu:</strong> Mở phần mềm trình chiếu (PowerPoint hoặc Impress), gõ tiêu đề ngắn gọn, chèn hình ảnh minh họa phù hợp, lưu tệp vào thư mục cá nhân và nhấn phím F5 để trình chiếu toàn màn hình."
               ],
               "realLife": "Em tạo 2 trang trình chiếu giới thiệu gia đình mình để thuyết trình trước tổ và luôn hỏi bố mẹ trước khi mở trang web lạ.",
               "simpleExplain": "Trang trình chiếu cần chữ to rõ và hình ảnh minh họa; trên mạng Internet thì tuyệt đối giữ bí mật thông tin riêng của mình.",
               "advancedAnalysis": "Mật khẩu an toàn không nên là ngày sinh hay dãy số đơn giản như \"123456\", và cần thoát tài khoản sau khi dùng máy tính công cộng.",
               "quickCheck": {
-                "question": "Trong phần mềm trình chiếu PowerPoint, phím chức năng nào thường dùng để bắt đầu trình chiếu từ trang đầu?",
+                "question": "Trong phần mềm trình chiếu, phím nào thường dùng để bắt đầu trình chiếu?",
                 "options": [
-                  "F1",
                   "F5",
-                  "Backspace",
-                  "Caps Lock"
+                  "F1",
+                  "Enter",
+                  "Esc"
                 ],
-                "answerIndex": 1,
-                "explain": "Phím F5 bắt đầu trình chiếu toàn màn hình từ trang chiếu đầu tiên."
+                "answerIndex": 0,
+                "explain": "Nhấn F5 để trình chiếu từ trang đầu."
+              },
+              "sgk": {
+                "bai": [
+                  11
+                ]
               }
             },
             {
+              "id": "th3-l12",
+              "title": "Bài 12: Tìm hiểu về thế giới tự nhiên",
+              "sgk": {
+                "bai": [
+                  12
+                ]
+              },
+              "objectives": [
+                "Sử dụng được phần mềm học tập để tìm hiểu thế giới tự nhiên.",
+                "Biết khai thác phần mềm theo hướng dẫn."
+              ],
+              "coreKnowledge": [
+                "<strong>Phần mềm học tập:</strong> giúp em quan sát, tìm hiểu về con vật, cây cối, vũ trụ qua hình ảnh, âm thanh.",
+                "<strong>Cách dùng:</strong> mở phần mềm, chọn chủ đề, quan sát và trả lời câu hỏi."
+              ],
+              "realLife": "Dùng phần mềm tìm hiểu các hành tinh trong hệ Mặt Trời.",
+              "simpleExplain": "Máy tính giúp em học thêm về thế giới xung quanh.",
+              "advancedAnalysis": "Ghi lại điều mới học được để chia sẻ với bạn.",
+              "quickCheck": {
+                "question": "Phần mềm học tập giúp em:",
+                "options": [
+                  "Chỉ để chơi trò chơi bạo lực",
+                  "Tìm hiểu kiến thức qua hình ảnh, âm thanh",
+                  "Xoá dữ liệu máy tính",
+                  "Gửi tin nhắn cho người lạ"
+                ],
+                "answerIndex": 1,
+                "explain": "Phần mềm học tập hỗ trợ tìm hiểu kiến thức."
+              }
+            },
+            {
+              "id": "th3-l13",
+              "title": "Bài 13: Luyện tập sử dụng chuột",
+              "sgk": {
+                "bai": [
+                  13
+                ]
+              },
+              "objectives": [
+                "Thực hiện được các thao tác với chuột: di chuyển, nháy, nháy đúp, kéo thả.",
+                "Cầm chuột đúng cách."
+              ],
+              "coreKnowledge": [
+                "<strong>Cầm chuột:</strong> úp bàn tay lên chuột, ngón trỏ đặt lên nút trái, ngón giữa đặt lên nút phải.",
+                "<strong>Thao tác:</strong> di chuyển chuột; nháy chuột (nhấn nhanh nút trái); nháy đúp (nhấn nhanh 2 lần); kéo thả (nhấn giữ nút trái, di chuyển rồi thả)."
+              ],
+              "realLife": "Dùng phần mềm luyện chuột để kéo thả các mảnh ghép thành bức tranh.",
+              "simpleExplain": "Chuột giúp em chỉ và chọn trên màn hình.",
+              "advancedAnalysis": "Luyện kéo thả giúp tay khéo léo, thao tác nhanh hơn.",
+              "quickCheck": {
+                "question": "Thao tác \"nháy đúp chuột\" là:",
+                "options": [
+                  "Nhấn nút phải chuột",
+                  "Nhấn giữ nút trái và kéo",
+                  "Nhấn nhanh nút trái chuột hai lần",
+                  "Xoay bánh xe chuột"
+                ],
+                "answerIndex": 2,
+                "explain": "Nháy đúp là nhấn nhanh nút trái chuột hai lần liên tiếp."
+              }
+            }
+          ]
+        },
+        {
+          "id": "th3-cd6",
+          "week": "Học kì II",
+          "title": "Chủ đề 6: Giải quyết vấn đề với sự trợ giúp của máy tính",
+          "topicKey": "th3-cd6",
+          "description": "SGK Bài 14–16.",
+          "lessons": [
+            {
               "id": "th3-b6",
-              "title": "Bài 6: Chia việc lớn thành các việc nhỏ để giải quyết vấn đề",
+              "title": "Bài 14 & 16: Em thực hiện công việc như thế nào; Công việc của em và sự trợ giúp của máy tính",
               "objectives": [
                 "Hiểu được lợi ích của việc chia một công việc phức tạp thành các bước nhỏ hơn theo thứ tự.",
                 "Áp dụng chia nhỏ nhiệm vụ trong học tập và sinh hoạt hằng ngày."
@@ -7311,6 +10055,43 @@ window.APP_PACK = {
                 ],
                 "answerIndex": 3,
                 "explain": "Chia việc lớn thành các việc nhỏ theo trình tự giúp làm việc khoa học và không bỏ sót."
+              },
+              "sgk": {
+                "bai": [
+                  14,
+                  16
+                ]
+              }
+            },
+            {
+              "id": "th3-l15",
+              "title": "Bài 15: Công việc được thực hiện theo điều kiện",
+              "sgk": {
+                "bai": [
+                  15
+                ]
+              },
+              "objectives": [
+                "Nhận biết được công việc chỉ được thực hiện khi điều kiện được thoả mãn.",
+                "Nêu được ví dụ \"nếu … thì …\" trong cuộc sống."
+              ],
+              "coreKnowledge": [
+                "<strong>Điều kiện:</strong> có những việc chỉ làm khi một điều kiện đúng; ví dụ: <em>Nếu trời mưa thì em mang áo mưa.</em>",
+                "<strong>Trong máy tính:</strong> chương trình cũng làm việc theo điều kiện, ví dụ nếu nháy vào nút \"Bắt đầu\" thì trò chơi bắt đầu."
+              ],
+              "realLife": "Nếu đèn giao thông màu đỏ thì dừng lại; nếu màu xanh thì được đi.",
+              "simpleExplain": "Nếu … thì …: điều kiện đúng thì làm việc đó.",
+              "advancedAnalysis": "Điều kiện sai thì có thể làm việc khác (nếu không mưa thì không cần mang áo mưa).",
+              "quickCheck": {
+                "question": "Câu nào mô tả công việc thực hiện theo điều kiện?",
+                "options": [
+                  "Em đi học",
+                  "Em ăn sáng",
+                  "Em đọc sách",
+                  "Nếu trời mưa thì em mang áo mưa"
+                ],
+                "answerIndex": 3,
+                "explain": "Câu \"Nếu … thì …\" mô tả công việc thực hiện theo điều kiện."
               }
             }
           ]
@@ -7423,7 +10204,7 @@ window.APP_PACK = {
       "exercises": [
         {
           "id": "th3-ex1",
-          "topicKey": "thong-tin-may-tinh",
+          "topicKey": "th3-cd1",
           "level": "Nhận biết",
           "type": "Trắc nghiệm",
           "question": "Bức tranh vẽ phong cảnh làng quê và biển chỉ dẫn giao thông là thông tin dạng nào?",
@@ -7441,7 +10222,7 @@ window.APP_PACK = {
         },
         {
           "id": "th3-ex2",
-          "topicKey": "thong-tin-may-tinh",
+          "topicKey": "th3-cd1",
           "level": "Nhận biết",
           "type": "Trắc nghiệm",
           "question": "Khoảng cách an toàn từ mắt đến màn hình máy tính khi ngồi học là bao nhiêu?",
@@ -7459,7 +10240,7 @@ window.APP_PACK = {
         },
         {
           "id": "th3-ex3",
-          "topicKey": "thong-tin-may-tinh",
+          "topicKey": "th3-cd1",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Bộ phận nào dùng để điều khiển con trỏ trên màn hình máy tính để bàn?",
@@ -7477,7 +10258,7 @@ window.APP_PACK = {
         },
         {
           "id": "th3-ex4",
-          "topicKey": "thong-tin-may-tinh",
+          "topicKey": "th3-cd1",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Trong tình huống \"Nghe tiếng còi xe cứu hỏa phía sau, người đi đường tấp xe vào lề nhường đường\", đâu là QUYẾT ĐỊNH của người đi đường?",
@@ -7495,7 +10276,7 @@ window.APP_PACK = {
         },
         {
           "id": "th3-ex5",
-          "topicKey": "thong-tin-may-tinh",
+          "topicKey": "th3-cd1",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Thiết bị nào sau đây KHÔNG phải thiết bị ra của máy tính?",
@@ -7513,7 +10294,7 @@ window.APP_PACK = {
         },
         {
           "id": "th3-ex6",
-          "topicKey": "thong-tin-may-tinh",
+          "topicKey": "th3-cd1",
           "level": "Nhận biết",
           "type": "Trắc nghiệm",
           "question": "Trên máy tính xách tay (laptop), bộ phận nào thay thế cho chuột rời khi di chuyển ngoài bàn?",
@@ -7531,7 +10312,7 @@ window.APP_PACK = {
         },
         {
           "id": "th3-ex7",
-          "topicKey": "thong-tin-may-tinh",
+          "topicKey": "th3-cd1",
           "level": "Vận dụng",
           "type": "Điền đáp án",
           "question": "Điền tên 3 chữ cái: Bộ xử lí trung tâm nằm trong thân máy tính thường viết tắt là ________.",
@@ -7545,7 +10326,7 @@ window.APP_PACK = {
         },
         {
           "id": "th3-ex8",
-          "topicKey": "thong-tin-may-tinh",
+          "topicKey": "th3-cd1",
           "level": "Vận dụng",
           "type": "Tự luận",
           "isOpenEnded": true,
@@ -7557,7 +10338,7 @@ window.APP_PACK = {
         },
         {
           "id": "th3-ex9",
-          "topicKey": "ban-phim-thu-muc",
+          "topicKey": "th3-cd1",
           "level": "Nhận biết",
           "type": "Trắc nghiệm",
           "question": "Hai phím có gai (F và J) trên hàng phím cơ sở giúp định vị hai ngón tay nào?",
@@ -7575,7 +10356,7 @@ window.APP_PACK = {
         },
         {
           "id": "th3-ex10",
-          "topicKey": "ban-phim-thu-muc",
+          "topicKey": "th3-cd3",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Thao tác nào tạo một thư mục mới trên màn hình Windows?",
@@ -7593,7 +10374,7 @@ window.APP_PACK = {
         },
         {
           "id": "th3-ex11",
-          "topicKey": "ban-phim-thu-muc",
+          "topicKey": "th3-cd1",
           "level": "Nhận biết",
           "type": "Trắc nghiệm",
           "question": "Ngón tay nào được dùng để gõ phím dài nhất (Spacebar) ở hàng phím dưới cùng?",
@@ -7611,7 +10392,7 @@ window.APP_PACK = {
         },
         {
           "id": "th3-ex12",
-          "topicKey": "ban-phim-thu-muc",
+          "topicKey": "th3-cd1",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Phím nào dùng để xóa kí tự nằm ngay bên TRÁI con trỏ soạn thảo?",
@@ -7629,7 +10410,7 @@ window.APP_PACK = {
         },
         {
           "id": "th3-ex13",
-          "topicKey": "ban-phim-thu-muc",
+          "topicKey": "th3-cd3",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Trong cây thư mục, thư mục \"Lop 3A\" chứa thư mục con \"Toan\" và tệp \"Danh sach lop.docx\". Nhận xét nào ĐÚNG?",
@@ -7647,7 +10428,7 @@ window.APP_PACK = {
         },
         {
           "id": "th3-ex14",
-          "topicKey": "ban-phim-thu-muc",
+          "topicKey": "th3-cd3",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Vì sao khi đặt tên thư mục trên Windows, ta tránh dùng dấu hỏi (?) hoặc dấu hai chấm (:)?",
@@ -7665,7 +10446,7 @@ window.APP_PACK = {
         },
         {
           "id": "th3-ex15",
-          "topicKey": "ban-phim-thu-muc",
+          "topicKey": "th3-cd1",
           "level": "Vận dụng",
           "type": "Điền đáp án",
           "question": "Điền 1 từ tiếng Anh: Trên hàng phím cơ sở, ngón út tay trái đặt lên phím chữ cái ________.",
@@ -7679,7 +10460,7 @@ window.APP_PACK = {
         },
         {
           "id": "th3-ex16",
-          "topicKey": "ban-phim-thu-muc",
+          "topicKey": "th3-cd1",
           "level": "Vận dụng",
           "type": "Điền đáp án",
           "question": "Điền 1 từ tiếng Anh: Nhấn phím ________ khi gõ xong đoạn văn để xuống dòng mới.",
@@ -7693,7 +10474,7 @@ window.APP_PACK = {
         },
         {
           "id": "th3-ex17",
-          "topicKey": "trinh-chieu-thuat-toan",
+          "topicKey": "th3-cd5",
           "level": "Nhận biết",
           "type": "Trắc nghiệm",
           "question": "Trong phần mềm trình chiếu, phím chức năng nào thường dùng để bắt đầu trình chiếu từ trang đầu tiên?",
@@ -7711,7 +10492,7 @@ window.APP_PACK = {
         },
         {
           "id": "th3-ex18",
-          "topicKey": "trinh-chieu-thuat-toan",
+          "topicKey": "th3-cd4",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Việc làm nào giúp bảo vệ thông tin cá nhân an toàn khi sử dụng Internet?",
@@ -7729,7 +10510,7 @@ window.APP_PACK = {
         },
         {
           "id": "th3-ex19",
-          "topicKey": "trinh-chieu-thuat-toan",
+          "topicKey": "th3-cd5",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Khi thiết kế một trang trình chiếu giới thiệu con vật yêu thích, cách làm nào hợp lí nhất?",
@@ -7747,7 +10528,7 @@ window.APP_PACK = {
         },
         {
           "id": "th3-ex20",
-          "topicKey": "trinh-chieu-thuat-toan",
+          "topicKey": "th3-cd6",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Ví dụ nào thể hiện cách giải quyết vấn đề bằng cách CHIA VIỆC LỚN THÀNH VIỆC NHỎ?",
@@ -7765,7 +10546,7 @@ window.APP_PACK = {
         },
         {
           "id": "th3-ex21",
-          "topicKey": "trinh-chieu-thuat-toan",
+          "topicKey": "th3-cd4",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Tại sao sau khi dùng máy tính dùng chung ở thư viện, em nên đăng xuất (thoát) tài khoản học tập của mình?",
@@ -7783,7 +10564,7 @@ window.APP_PACK = {
         },
         {
           "id": "th3-ex22",
-          "topicKey": "trinh-chieu-thuat-toan",
+          "topicKey": "th3-cd6",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Cho các bước pha một cốc nước cam: (a) Rót nước cam ra cốc; (b) Rửa sạch cam và cắt đôi; (c) Vắt cam lấy nước, bỏ hạt. Thứ tự đúng là:",
@@ -7801,7 +10582,7 @@ window.APP_PACK = {
         },
         {
           "id": "th3-ex23",
-          "topicKey": "trinh-chieu-thuat-toan",
+          "topicKey": "th3-cd5",
           "level": "Vận dụng",
           "type": "Điền đáp án",
           "question": "Điền 1 từ: Trước khi thoát phần mềm trình chiếu để không mất bài vừa tạo, em cần thực hiện thao tác ________ tệp.",
@@ -7816,7 +10597,7 @@ window.APP_PACK = {
         },
         {
           "id": "th3-ex24",
-          "topicKey": "trinh-chieu-thuat-toan",
+          "topicKey": "th3-cd6",
           "level": "Vận dụng",
           "type": "Tự luận",
           "isOpenEnded": true,
@@ -7825,6 +10606,82 @@ window.APP_PACK = {
             "Ví dụ: (1) Thu gom rác và giấy vụn bỏ vào sọt; (2) Xếp sách vở lên giá sách; (3) Cất bút thước vào hộp; (4) Lau sạch mặt bàn học."
           ],
           "solution": "Bài mẫu: Bước 1: Thu dọn giấy vụn, rác nhỏ bỏ vào thùng rác. Bước 2: Phân loại và xếp gọn sách giáo khoa, vở ghi lên kệ. Bước 3: Xếp bút, thước, tẩy vào hộp bút. Bước 4: Dùng khăn lau sạch bụi trên mặt bàn."
+        },
+        {
+          "id": "th3-ex25",
+          "topicKey": "th3-cd1",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Em nghe tiếng chuông báo hết giờ và đứng dậy xếp hàng. Bước \"xử lí thông tin\" diễn ra ở đâu?",
+          "options": [
+            "Đôi tai",
+            "Bộ não",
+            "Đôi chân",
+            "Cặp sách"
+          ],
+          "answer": 1,
+          "hints": [
+            "Tai nhận thông tin, não xử lí, chân thực hiện.",
+            "Tìm bộ phận suy nghĩ, quyết định."
+          ],
+          "solution": "Bộ não xử lí thông tin rồi đưa ra quyết định."
+        },
+        {
+          "id": "th3-ex26",
+          "topicKey": "th3-cd2",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "Khi muốn tìm hiểu thông tin trên Internet, em nên:",
+          "options": [
+            "Tự ý vào mọi trang web",
+            "Bấm vào quảng cáo lạ",
+            "Nhờ bố mẹ, thầy cô hướng dẫn",
+            "Cho người lạ biết địa chỉ nhà"
+          ],
+          "answer": 2,
+          "hints": [
+            "Internet có cả thông tin không phù hợp.",
+            "Cần người lớn hướng dẫn."
+          ],
+          "solution": "Em nên dùng Internet khi có người lớn hướng dẫn."
+        },
+        {
+          "id": "th3-ex27",
+          "topicKey": "th3-cd5",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "Muốn mở một biểu tượng phần mềm trên màn hình, em thường thực hiện thao tác nào?",
+          "options": [
+            "Nháy chuột phải",
+            "Xoay bánh xe chuột",
+            "Nhấn phím Space",
+            "Nháy đúp chuột"
+          ],
+          "answer": 3,
+          "hints": [
+            "Nhớ các thao tác với chuột.",
+            "Mở biểu tượng cần nhấn nhanh hai lần."
+          ],
+          "solution": "Nháy đúp chuột vào biểu tượng để mở phần mềm."
+        },
+        {
+          "id": "th3-ex28",
+          "topicKey": "th3-cd6",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "\"Nếu bài tập đã làm xong thì em được xem hoạt hình.\" Việc xem hoạt hình chỉ thực hiện khi nào?",
+          "options": [
+            "Khi bài tập đã làm xong",
+            "Bất cứ lúc nào",
+            "Khi trời mưa",
+            "Khi chưa làm bài tập"
+          ],
+          "answer": 0,
+          "hints": [
+            "Xác định điều kiện sau \"Nếu\".",
+            "Việc sau \"thì\" chỉ làm khi điều kiện đúng."
+          ],
+          "solution": "Xem hoạt hình chỉ thực hiện khi điều kiện \"bài tập đã làm xong\" đúng."
         }
       ],
       "exams": [
@@ -7836,7 +10693,7 @@ window.APP_PACK = {
           "questions": [
             {
               "id": "th3-q15p-1",
-              "topicKey": "thong-tin-may-tinh",
+              "topicKey": "th3-cd1",
               "level": "Nhận biết",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -7855,7 +10712,7 @@ window.APP_PACK = {
             },
             {
               "id": "th3-q15p-2",
-              "topicKey": "thong-tin-may-tinh",
+              "topicKey": "th3-cd1",
               "level": "Nhận biết",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -7874,7 +10731,7 @@ window.APP_PACK = {
             },
             {
               "id": "th3-q15p-3",
-              "topicKey": "ban-phim-thu-muc",
+              "topicKey": "th3-cd1",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -7893,7 +10750,7 @@ window.APP_PACK = {
             },
             {
               "id": "th3-q15p-4",
-              "topicKey": "ban-phim-thu-muc",
+              "topicKey": "th3-cd3",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -7912,7 +10769,7 @@ window.APP_PACK = {
             },
             {
               "id": "th3-q15p-5",
-              "topicKey": "trinh-chieu-thuat-toan",
+              "topicKey": "th3-cd4",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -7931,7 +10788,7 @@ window.APP_PACK = {
             },
             {
               "id": "th3-q15p-6",
-              "topicKey": "trinh-chieu-thuat-toan",
+              "topicKey": "th3-cd5",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -7950,7 +10807,7 @@ window.APP_PACK = {
             },
             {
               "id": "th3-q15p-7",
-              "topicKey": "thong-tin-may-tinh",
+              "topicKey": "th3-cd1",
               "level": "Nhận biết",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -7969,7 +10826,7 @@ window.APP_PACK = {
             },
             {
               "id": "th3-q15p-8",
-              "topicKey": "ban-phim-thu-muc",
+              "topicKey": "th3-cd1",
               "level": "Vận dụng",
               "type": "Điền đáp án",
               "points": 1,
@@ -7992,7 +10849,7 @@ window.APP_PACK = {
           "questions": [
             {
               "id": "th3-qck-1",
-              "topicKey": "thong-tin-may-tinh",
+              "topicKey": "th3-cd1",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -8011,7 +10868,7 @@ window.APP_PACK = {
             },
             {
               "id": "th3-qck-2",
-              "topicKey": "thong-tin-may-tinh",
+              "topicKey": "th3-cd1",
               "level": "Nhận biết",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -8030,7 +10887,7 @@ window.APP_PACK = {
             },
             {
               "id": "th3-qck-3",
-              "topicKey": "ban-phim-thu-muc",
+              "topicKey": "th3-cd1",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -8049,7 +10906,7 @@ window.APP_PACK = {
             },
             {
               "id": "th3-qck-4",
-              "topicKey": "ban-phim-thu-muc",
+              "topicKey": "th3-cd3",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -8068,7 +10925,7 @@ window.APP_PACK = {
             },
             {
               "id": "th3-qck-5",
-              "topicKey": "ban-phim-thu-muc",
+              "topicKey": "th3-cd3",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -8087,7 +10944,7 @@ window.APP_PACK = {
             },
             {
               "id": "th3-qck-6",
-              "topicKey": "trinh-chieu-thuat-toan",
+              "topicKey": "th3-cd5",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -8106,7 +10963,7 @@ window.APP_PACK = {
             },
             {
               "id": "th3-qck-7",
-              "topicKey": "trinh-chieu-thuat-toan",
+              "topicKey": "th3-cd4",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -8125,7 +10982,7 @@ window.APP_PACK = {
             },
             {
               "id": "th3-qck-8",
-              "topicKey": "trinh-chieu-thuat-toan",
+              "topicKey": "th3-cd6",
               "level": "Vận dụng",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -8144,7 +11001,7 @@ window.APP_PACK = {
             },
             {
               "id": "th3-qck-9",
-              "topicKey": "thong-tin-may-tinh",
+              "topicKey": "th3-cd1",
               "level": "Vận dụng",
               "type": "Điền đáp án",
               "points": 1,
@@ -8159,7 +11016,7 @@ window.APP_PACK = {
             },
             {
               "id": "th3-qck-10",
-              "topicKey": "trinh-chieu-thuat-toan",
+              "topicKey": "th3-cd5",
               "level": "Vận dụng",
               "type": "Điền đáp án",
               "points": 1,
@@ -8194,7 +11051,7 @@ window.APP_PACK = {
         "exercises": [
           {
             "id": "th3-adv1",
-            "topicKey": "thong-tin-may-tinh",
+            "topicKey": "th3-cd1",
             "level": "Vận dụng cao",
             "type": "Trắc nghiệm",
             "question": "Bạn Nam muốn gõ 1 đoạn văn tiếng Việt và thu âm giọng đọc của mình vào máy tính. Nam cần dùng những thiết bị VÀO nào?",
@@ -8212,7 +11069,7 @@ window.APP_PACK = {
           },
           {
             "id": "th3-adv2",
-            "topicKey": "ban-phim-thu-muc",
+            "topicKey": "th3-cd1",
             "level": "Vận dụng cao",
             "type": "Trắc nghiệm",
             "question": "An gõ chữ \"Hà Nội\", nhưng gõ nhầm thành \"Hà Nộii\" (dư một chữ i ở cuối). Con trỏ đang đứng ngay sau chữ \"i\" cuối cùng. An nhấn phím nào 1 lần để sửa đúng?",
@@ -8230,7 +11087,7 @@ window.APP_PACK = {
           },
           {
             "id": "th3-adv3",
-            "topicKey": "ban-phim-thu-muc",
+            "topicKey": "th3-cd3",
             "level": "Vận dụng cao",
             "type": "Trắc nghiệm",
             "question": "Cây thư mục nào tổ chức bài học khoa học và dễ tìm kiếm nhất cho học sinh lớp 3?",
@@ -8248,7 +11105,7 @@ window.APP_PACK = {
           },
           {
             "id": "th3-adv4",
-            "topicKey": "trinh-chieu-thuat-toan",
+            "topicKey": "th3-cd5",
             "level": "Vận dụng cao",
             "type": "Trắc nghiệm",
             "question": "Trong lúc trình chiếu PowerPoint đang dừng ở trang 1, làm thế nào để chuyển sang trang chiếu tiếp theo?",
@@ -8266,7 +11123,7 @@ window.APP_PACK = {
           },
           {
             "id": "th3-adv5",
-            "topicKey": "trinh-chieu-thuat-toan",
+            "topicKey": "th3-cd6",
             "level": "Vận dụng cao",
             "type": "Điền đáp án",
             "question": "Điền 1 từ: Việc kiểm tra lần lượt từng bước xem bước nào bị thiếu hoặc sai thứ tự giúp sửa lỗi quy trình, tương tự tìm lỗi trong ________ toán học / tin học.",
@@ -8280,7 +11137,7 @@ window.APP_PACK = {
           },
           {
             "id": "th3-adv6",
-            "topicKey": "thong-tin-may-tinh",
+            "topicKey": "th3-cd1",
             "level": "Vận dụng cao",
             "type": "Trắc nghiệm",
             "question": "Màn hình máy tính bảng (tablet) vừa hiển thị hình ảnh vừa nhận thao tác chạm tay điều khiển của người dùng. Vậy màn hình cảm ứng đóng vai trò gì?",
@@ -8308,15 +11165,15 @@ window.APP_PACK = {
       "lang": "vi",
       "curriculum": [
         {
-          "id": "cn3-c1",
-          "week": "Tuần 1 – 10",
-          "title": "Chương 1: Tự nhiên, Công nghệ & An toàn công nghệ trong nhà",
-          "topicKey": "tu-nhien-cong-nghe",
-          "description": "Phân biệt đối tượng tự nhiên và sản phẩm công nghệ; phòng tránh tai nạn khi sử dụng đồ dùng công nghệ trong gia đình.",
+          "id": "cn3-p1",
+          "week": "Học kì I",
+          "title": "Phần một: Công nghệ và đời sống",
+          "topicKey": "cn3-p1",
+          "description": "SGK Công nghệ 3 KNTT Bài 1–6.",
           "lessons": [
             {
               "id": "cn3-b1",
-              "title": "Bài 1: Tự nhiên và Công nghệ trong đời sống",
+              "title": "Bài 1: Tự nhiên và công nghệ",
               "objectives": [
                 "Phân biệt được đối tượng tự nhiên (cây cối, sông núi, mặt trời) với sản phẩm công nghệ do con người chế tạo.",
                 "Nêu được lợi ích của một số sản phẩm công nghệ quen thuộc trong gia đình."
@@ -8338,11 +11195,138 @@ window.APP_PACK = {
                 ],
                 "answerIndex": 1,
                 "explain": "Đèn học, tủ lạnh, đồng hồ đều là sản phẩm công nghệ."
+              },
+              "sgk": {
+                "bai": [
+                  1
+                ]
+              }
+            },
+            {
+              "id": "cn3-l2",
+              "title": "Bài 2: Sử dụng đèn học",
+              "sgk": {
+                "bai": [
+                  2
+                ]
+              },
+              "objectives": [
+                "Nêu được tác dụng và bộ phận chính của đèn học.",
+                "Sử dụng đèn học đúng cách, an toàn."
+              ],
+              "coreKnowledge": [
+                "<strong>Đèn học:</strong> Gồm chụp đèn, bóng đèn, thân/cần đèn, công tắc và đế đèn; giúp chiếu sáng góc học tập. Với người viết tay phải thì đặt đèn phía bên trái để không bị bóng tay che chữ.",
+                "<strong>An toàn:</strong> không chạm vào bóng đèn đang sáng vì nóng; tắt đèn khi không dùng."
+              ],
+              "realLife": "Khi ngồi vào bàn học buổi tối, em đặt đèn ở bên trái, chỉnh chụp đèn chếch xuống mặt vở vừa tầm mắt.",
+              "simpleExplain": "Đèn học giúp góc học tập đủ sáng, bảo vệ mắt.",
+              "advancedAnalysis": "Đặt đèn ở phía ngược với tay cầm bút để bóng tay không che chữ.",
+              "quickCheck": {
+                "question": "Bạn viết tay phải nên đặt đèn học ở phía nào?",
+                "options": [
+                  "Bên phải",
+                  "Bên trái",
+                  "Phía sau lưng",
+                  "Dưới gầm bàn"
+                ],
+                "answerIndex": 1,
+                "explain": "Đặt đèn bên trái để bóng tay phải không che chữ."
+              }
+            },
+            {
+              "id": "cn3-l3",
+              "title": "Bài 3: Sử dụng quạt điện",
+              "sgk": {
+                "bai": [
+                  3
+                ]
+              },
+              "objectives": [
+                "Nêu được tác dụng và bộ phận chính của quạt điện.",
+                "Sử dụng quạt điện đúng cách, an toàn."
+              ],
+              "coreKnowledge": [
+                "<strong>Quạt điện:</strong> Gồm lồng quạt, cánh quạt, thân, đế và nút điều chỉnh tốc độ. Không thò ngón tay hoặc chọc que vào lồng quạt khi cánh đang quay; tắt quạt khi ra khỏi phòng."
+              ],
+              "realLife": "Em bật quạt ở tốc độ vừa phải và tắt quạt khi ra khỏi phòng.",
+              "simpleExplain": "Quạt điện tạo gió làm mát; lồng quạt bảo vệ tay em.",
+              "advancedAnalysis": "Không để quạt thổi quá mạnh vào người trong thời gian dài.",
+              "quickCheck": {
+                "question": "Vì sao không được thò tay vào lồng quạt khi quạt đang quay?",
+                "options": [
+                  "Vì quạt sẽ chạy nhanh hơn",
+                  "Vì lồng quạt sẽ đổi màu",
+                  "Cánh quạt có thể gây đau, chảy máu tay",
+                  "Không có lí do"
+                ],
+                "answerIndex": 2,
+                "explain": "Cánh quạt đang quay có thể làm đau, chảy máu tay."
+              }
+            },
+            {
+              "id": "cn3-l4",
+              "title": "Bài 4: Sử dụng máy thu thanh",
+              "sgk": {
+                "bai": [
+                  4
+                ]
+              },
+              "objectives": [
+                "Nêu được tác dụng của máy thu thanh.",
+                "Sử dụng máy thu thanh đúng cách: chọn kênh, chỉnh âm lượng vừa nghe."
+              ],
+              "coreKnowledge": [
+                "<strong>Máy thu thanh (Ra-đi-ô):</strong> Tiếp nhận tín hiệu phát thanh phát ra âm thanh (tin tức, âm nhạc, kể chuyện).",
+                "<strong>Sử dụng:</strong> bật máy, chọn kênh phát thanh, chỉnh âm lượng vừa đủ nghe, tắt máy khi không nghe."
+              ],
+              "realLife": "Nghe chương trình kể chuyện thiếu nhi trên ra-đi-ô với âm lượng vừa phải.",
+              "simpleExplain": "Máy thu thanh chỉ phát âm thanh.",
+              "advancedAnalysis": "Chỉnh âm lượng vừa đủ để không ảnh hưởng người xung quanh.",
+              "quickCheck": {
+                "question": "Máy thu thanh (ra-đi-ô) phát ra:",
+                "options": [
+                  "Hình ảnh và âm thanh",
+                  "Chỉ hình ảnh",
+                  "Ánh sáng",
+                  "Âm thanh"
+                ],
+                "answerIndex": 3,
+                "explain": "Máy thu thanh chỉ phát âm thanh."
+              }
+            },
+            {
+              "id": "cn3-l5",
+              "title": "Bài 5: Sử dụng máy thu hình",
+              "sgk": {
+                "bai": [
+                  5
+                ]
+              },
+              "objectives": [
+                "Nêu được tác dụng của máy thu hình (ti vi).",
+                "Xem ti vi đúng cách: chọn kênh phù hợp, khoảng cách hợp lí, thời gian vừa phải."
+              ],
+              "coreKnowledge": [
+                "<strong>Máy thu hình (Ti vi):</strong> Phát cả hình ảnh và âm thanh giúp giải trí, học tập. Ngồi xem cách màn hình khoảng 2 đến 3 mét tùy kích thước trong phòng có đủ ánh sáng, không xem quá lâu liên tục."
+              ],
+              "realLife": "Em chỉ xem các chương trình thiếu nhi phù hợp lứa tuổi khoảng 30 phút buổi tối, ngồi cách ti vi 2–3 mét và bật đèn phòng đủ sáng.",
+              "simpleExplain": "Ti vi phát cả hình ảnh và âm thanh.",
+              "advancedAnalysis": "Xem ti vi quá lâu có hại cho mắt; nên nghỉ giải lao và vận động.",
+              "quickCheck": {
+                "question": "Khi xem ti vi, em nên ngồi:",
+                "options": [
+                  "Cách màn hình khoảng 2–3 mét",
+                  "Sát màn hình",
+                  "Nằm sấp trước màn hình",
+                  "Trong phòng tối"
+                ],
+                "answerIndex": 0,
+                "explain": "Ngồi cách màn hình 2–3 mét, phòng đủ sáng để bảo vệ mắt."
               }
             },
             {
               "id": "cn3-b2",
-              "title": "Bài 2: An toàn với môi trường công nghệ trong gia đình",
+              "title": "Bài 6: An toàn với môi trường công nghệ trong gia đình",
               "objectives": [
                 "Nhận biết được các tình huống mất an toàn phổ biến với đồ dùng công nghệ ở nhà (bỏng, điện giật, cắt vào tay).",
                 "Thực hiện các biện pháp phòng tránh tai nạn cho bản thân và em nhỏ."
@@ -8364,83 +11348,59 @@ window.APP_PACK = {
                 ],
                 "answerIndex": 3,
                 "explain": "Nước dẫn điện nên dùng tay ướt chạm vào ổ cắm rất dễ bị điện giật."
+              },
+              "sgk": {
+                "bai": [
+                  6
+                ]
               }
             }
           ]
         },
         {
-          "id": "cn3-c2",
-          "week": "Tuần 11 – 22",
-          "title": "Chương 2: Sử dụng Đèn học, Quạt điện, Máy thu thanh & Ti vi",
-          "topicKey": "thiet-bi-gia-dinh",
-          "description": "Cấu tạo, tác dụng và cách bật, tắt, điều chỉnh an toàn đèn học, quạt điện, máy thu thanh (ra-đi-ô) và máy thu hình (ti vi).",
+          "id": "cn3-p2",
+          "week": "Học kì II",
+          "title": "Phần hai: Thủ công kĩ thuật",
+          "topicKey": "cn3-p2",
+          "description": "SGK Công nghệ 3 KNTT Bài 7–10.",
           "lessons": [
             {
-              "id": "cn3-b3",
-              "title": "Bài 3: Sử dụng đèn học và quạt điện đúng cách",
+              "id": "cn3-l7",
+              "title": "Bài 7: Dụng cụ và vật liệu làm thủ công",
+              "sgk": {
+                "bai": [
+                  7
+                ]
+              },
               "objectives": [
-                "Nêu được tác dụng và các bộ phận chính của đèn học và quạt điện.",
-                "Biết đặt đèn học đúng phía chống mỏi mắt và sử dụng quạt điện an toàn."
+                "Kể tên và nêu công dụng của một số dụng cụ, vật liệu làm thủ công.",
+                "Sử dụng dụng cụ an toàn."
               ],
               "coreKnowledge": [
-                "<strong>Đèn học:</strong> Gồm chụp đèn, bóng đèn, thân/cần đèn, công tắc và đế đèn; giúp chiếu sáng góc học tập. Với người viết tay phải thì đặt đèn phía bên trái để không bị bóng tay che chữ.",
-                "<strong>Quạt điện:</strong> Gồm lồng quạt, cánh quạt, thân, đế và nút điều chỉnh tốc độ. Không thò ngón tay hoặc chọc que vào lồng quạt khi cánh đang quay; tắt quạt khi ra khỏi phòng."
+                "<strong>Vật liệu:</strong> giấy màu, giấy bìa, vải, lõi giấy, chai nhựa, que gỗ…",
+                "<strong>Dụng cụ:</strong> kéo (cắt), thước (đo, kẻ), bút chì (vẽ), hồ dán, băng dính (dán), com-pa (vẽ hình tròn).",
+                "<strong>An toàn:</strong> dùng kéo đầu tù, đưa kéo cho bạn bằng cách cầm phần lưỡi đã khép; cất dụng cụ gọn gàng sau khi dùng."
               ],
-              "realLife": "Khi ngồi vào bàn học buổi tối, em đặt đèn ở bên trái, chỉnh chụp đèn chếch xuống mặt vở vừa tầm mắt.",
-              "simpleExplain": "Đèn đặt ngược phía tay cầm bút sẽ giúp trang vở luôn sáng rõ; quạt mát thì chọn gió vừa và nhớ tắt khi không ngồi ở đó.",
-              "advancedAnalysis": "Không để quạt thổi thẳng trực tiếp vào mặt hoặc vào người đang ra nhiều mồ hôi khi ngủ vì dễ gây cảm lạnh.",
+              "realLife": "Chuẩn bị giấy bìa, kéo, thước, hồ dán trước giờ thủ công.",
+              "simpleExplain": "Dụng cụ giúp đo, cắt, dán; vật liệu là thứ để làm nên sản phẩm.",
+              "advancedAnalysis": "Tận dụng vật liệu tái chế vừa tiết kiệm vừa bảo vệ môi trường.",
               "quickCheck": {
-                "question": "Với học sinh viết bằng tay phải, nên đặt đèn học ở phía nào trên bàn?",
+                "question": "Dụng cụ nào dùng để cắt giấy?",
                 "options": [
-                  "Dưới gầm bàn",
-                  "Phía bên trái",
-                  "Ngay sau lưng",
-                  "Phía bên phải"
+                  "Thước kẻ",
+                  "Kéo",
+                  "Hồ dán",
+                  "Bút chì"
                 ],
                 "answerIndex": 1,
-                "explain": "Đặt đèn bên trái giúp ánh sáng chiếu chéo sang phải, không tạo bóng bàn tay che chữ."
+                "explain": "Kéo dùng để cắt."
               }
             },
             {
-              "id": "cn3-b4",
-              "title": "Bài 4: Sử dụng Máy thu thanh (Ra-đi-ô) và Máy thu hình (Ti vi)",
-              "objectives": [
-                "Nhận biết tác dụng của máy thu thanh (nghe âm thanh) và máy thu hình (xem hình ảnh kèm âm thanh).",
-                "Biết lựa chọn kênh phù hợp lứa tuổi, điều chỉnh âm lượng vừa nghe và giữ khoảng cách xem ti vi an toàn."
-              ],
-              "coreKnowledge": [
-                "<strong>Máy thu thanh (Ra-đi-ô):</strong> Tiếp nhận tín hiệu phát thanh phát ra âm thanh (tin tức, âm nhạc, kể chuyện).",
-                "<strong>Máy thu hình (Ti vi):</strong> Phát cả hình ảnh và âm thanh giúp giải trí, học tập. Ngồi xem cách màn hình khoảng 2 đến 3 mét tùy kích thước trong phòng có đủ ánh sáng, không xem quá lâu liên tục."
-              ],
-              "realLife": "Em chỉ xem các chương trình thiếu nhi phù hợp lứa tuổi khoảng 30 phút buổi tối, ngồi cách ti vi 2–3 mét và bật đèn phòng đủ sáng.",
-              "simpleExplain": "Xem ti vi ngồi cách xa 2 đến 3 mét và giữ tiếng vừa đủ nghe giúp bảo vệ mắt và tai của cả gia đình.",
-              "advancedAnalysis": "Không dùng khăn ướt lau trực tiếp lên màn hình ti vi khi đang cắm điện; tắt bằng điều khiển từ xa rồi ngắt nguồn khi sấm sét lớn.",
-              "quickCheck": {
-                "question": "Khoảng cách ngồi xem máy thu hình (ti vi) hợp lí nhất để bảo vệ mắt là bao nhiêu?",
-                "options": [
-                  "Cách màn hình khoảng 2 – 3 mét tùy kích thước màn hình",
-                  "Ngồi sát màn hình 30 cm",
-                  "Tắt hết đèn tối om rồi nằm sát ti vi",
-                  "Ngồi cách 20 cm"
-                ],
-                "answerIndex": 0,
-                "explain": "Ngồi cách màn hình 2–3 mét trong phòng đủ sáng giúp giảm mỏi mắt và bảo vệ thị lực."
-              }
-            }
-          ]
-        },
-        {
-          "id": "cn3-c3",
-          "week": "Tuần 23 – 35",
-          "title": "Chương 3: Làm đồ dùng học tập, Biển báo & Đồ chơi thủ công",
-          "topicKey": "thu-cong-bien-bao",
-          "description": "Quy trình 5 bước làm sản phẩm thủ công, nhận biết và làm mô hình 3 nhóm biển báo giao thông, làm đồ chơi an toàn.",
-          "lessons": [
-            {
               "id": "cn3-b5",
-              "title": "Bài 5: Quy trình làm đồ dùng học tập & Đồ chơi an toàn",
+              "title": "Bài 8: Làm đồ dùng học tập",
               "objectives": [
-                "Nêu đúng quy trình 5 bước làm sản phẩm thủ công kĩ thuật từ giấy bìa, lõi giấy.",
+                "Nêu đúng quy trình làm đồ dùng học tập từ giấy bìa, lõi giấy.",
                 "Lựa chọn vật liệu phù hợp và thực hành an toàn với kéo, thước, hồ dán."
               ],
               "coreKnowledge": [
@@ -8460,11 +11420,16 @@ window.APP_PACK = {
                 ],
                 "answerIndex": 0,
                 "explain": "Phải đo và vẽ kích thước chính xác trước khi cắt thì các mảnh mới lắp ghép vừa vặn."
+              },
+              "sgk": {
+                "bai": [
+                  8
+                ]
               }
             },
             {
               "id": "cn3-b6",
-              "title": "Bài 6: Làm mô hình Biển báo giao thông",
+              "title": "Bài 9: Làm biển báo giao thông",
               "objectives": [
                 "Nhận biết đặc điểm hình dạng, màu sắc và ý nghĩa 3 nhóm biển báo giao thông cơ bản: cấm, nguy hiểm, hiệu lệnh.",
                 "Làm được mô hình biển báo giao thông đúng tỉ lệ, màu sắc."
@@ -8487,6 +11452,42 @@ window.APP_PACK = {
                 ],
                 "answerIndex": 2,
                 "explain": "Hình tròn viền đỏ có nét gạch chéo đỏ là biển báo cấm: Cấm người đi bộ."
+              },
+              "sgk": {
+                "bai": [
+                  9
+                ]
+              }
+            },
+            {
+              "id": "cn3-l10",
+              "title": "Bài 10: Làm đồ chơi",
+              "sgk": {
+                "bai": [
+                  10
+                ]
+              },
+              "objectives": [
+                "Nêu được vật liệu, dụng cụ và các bước làm một đồ chơi đơn giản.",
+                "Làm được đồ chơi an toàn từ vật liệu dễ tìm."
+              ],
+              "coreKnowledge": [
+                "<strong>Đồ chơi an toàn:</strong> không có cạnh sắc, chi tiết quá nhỏ; làm từ vật liệu sạch.",
+                "<strong>Các bước:</strong> chuẩn bị vật liệu, dụng cụ → đo, vẽ, cắt các bộ phận → lắp ghép → trang trí → kiểm tra, chơi thử."
+              ],
+              "realLife": "Làm chiếc ô tô đồ chơi từ vỏ hộp sữa và nắp chai.",
+              "simpleExplain": "Tự làm đồ chơi vừa vui vừa khéo tay.",
+              "advancedAnalysis": "Kiểm tra độ chắc chắn, an toàn trước khi chơi.",
+              "quickCheck": {
+                "question": "Đồ chơi tự làm cần đảm bảo điều gì?",
+                "options": [
+                  "Càng nhiều chi tiết nhỏ càng tốt",
+                  "Làm từ vật liệu bẩn",
+                  "An toàn, không có cạnh sắc",
+                  "Không cần kiểm tra"
+                ],
+                "answerIndex": 2,
+                "explain": "Đồ chơi cần an toàn, không có cạnh sắc."
               }
             }
           ]
@@ -8610,7 +11611,7 @@ window.APP_PACK = {
       "exercises": [
         {
           "id": "cn3-ex1",
-          "topicKey": "tu-nhien-cong-nghe",
+          "topicKey": "cn3-p1",
           "level": "Nhận biết",
           "type": "Trắc nghiệm",
           "question": "Đối tượng nào sau đây là đối tượng TỰ NHIÊN (không phải sản phẩm công nghệ)?",
@@ -8628,7 +11629,7 @@ window.APP_PACK = {
         },
         {
           "id": "cn3-ex2",
-          "topicKey": "tu-nhien-cong-nghe",
+          "topicKey": "cn3-p1",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Hành động nào sau đây giúp PHÒNG TRÁNH điện giật trong gia đình?",
@@ -8646,7 +11647,7 @@ window.APP_PACK = {
         },
         {
           "id": "cn3-ex3",
-          "topicKey": "tu-nhien-cong-nghe",
+          "topicKey": "cn3-p1",
           "level": "Nhận biết",
           "type": "Trắc nghiệm",
           "question": "Sản phẩm công nghệ nào giúp giữ thực phẩm tươi lâu nhờ nhiệt độ lạnh?",
@@ -8664,7 +11665,7 @@ window.APP_PACK = {
         },
         {
           "id": "cn3-ex4",
-          "topicKey": "tu-nhien-cong-nghe",
+          "topicKey": "cn3-p1",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Khi thấy em nhỏ chuẩn bị chạm tay vào thân chiếc ấm siêu tốc vừa đun sôi nước xong, em cần làm gì?",
@@ -8682,7 +11683,7 @@ window.APP_PACK = {
         },
         {
           "id": "cn3-ex5",
-          "topicKey": "tu-nhien-cong-nghe",
+          "topicKey": "cn3-p1",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Cách cầm và đưa kéo cho bạn bên cạnh mượn thế nào là AN TOÀN nhất?",
@@ -8700,7 +11701,7 @@ window.APP_PACK = {
         },
         {
           "id": "cn3-ex6",
-          "topicKey": "tu-nhien-cong-nghe",
+          "topicKey": "cn3-p1",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Chiếc bàn học bằng gỗ do bác thợ mộc đóng ra được xếp vào nhóm nào?",
@@ -8718,7 +11719,7 @@ window.APP_PACK = {
         },
         {
           "id": "cn3-ex7",
-          "topicKey": "tu-nhien-cong-nghe",
+          "topicKey": "cn3-p1",
           "level": "Vận dụng",
           "type": "Điền đáp án",
           "question": "Điền 1 tiếng: Tuyệt đối không chạm tay ________ vào công tắc hay ổ cắm điện.",
@@ -8732,7 +11733,7 @@ window.APP_PACK = {
         },
         {
           "id": "cn3-ex8",
-          "topicKey": "tu-nhien-cong-nghe",
+          "topicKey": "cn3-p1",
           "level": "Vận dụng",
           "type": "Tự luận",
           "isOpenEnded": true,
@@ -8744,7 +11745,7 @@ window.APP_PACK = {
         },
         {
           "id": "cn3-ex9",
-          "topicKey": "thiet-bi-gia-dinh",
+          "topicKey": "cn3-p1",
           "level": "Nhận biết",
           "type": "Trắc nghiệm",
           "question": "Khi xem ti vi ở nhà, khoảng cách ngồi xem hợp lí nhất là:",
@@ -8762,7 +11763,7 @@ window.APP_PACK = {
         },
         {
           "id": "cn3-ex10",
-          "topicKey": "thiet-bi-gia-dinh",
+          "topicKey": "cn3-p1",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Bộ phận nào của đèn học giúp tập trung ánh sáng xuống vở và chắn ánh sáng không chiếu thẳng vào mắt?",
@@ -8780,7 +11781,7 @@ window.APP_PACK = {
         },
         {
           "id": "cn3-ex11",
-          "topicKey": "thiet-bi-gia-dinh",
+          "topicKey": "cn3-p1",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Vì sao quạt điện luôn có lồng quạt bọc kín xung quanh cánh quạt?",
@@ -8798,7 +11799,7 @@ window.APP_PACK = {
         },
         {
           "id": "cn3-ex12",
-          "topicKey": "thiet-bi-gia-dinh",
+          "topicKey": "cn3-p1",
           "level": "Nhận biết",
           "type": "Trắc nghiệm",
           "question": "Điểm khác nhau chính giữa Máy thu thanh (Ra-đi-ô) và Máy thu hình (Ti vi) là gì?",
@@ -8816,7 +11817,7 @@ window.APP_PACK = {
         },
         {
           "id": "cn3-ex13",
-          "topicKey": "thiet-bi-gia-dinh",
+          "topicKey": "cn3-p1",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Bạn Lan viết bằng tay TRÁI. Để không bị bóng bàn tay che chữ khi học tối, Lan nên đặt đèn học ở phía nào?",
@@ -8834,7 +11835,7 @@ window.APP_PACK = {
         },
         {
           "id": "cn3-ex14",
-          "topicKey": "thiet-bi-gia-dinh",
+          "topicKey": "cn3-p1",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Khi sử dụng máy thu thanh (ra-đi-ô) vào buổi tối muộn ở khu tập thể, em cần lưu ý điều gì?",
@@ -8852,7 +11853,7 @@ window.APP_PACK = {
         },
         {
           "id": "cn3-ex15",
-          "topicKey": "thiet-bi-gia-dinh",
+          "topicKey": "cn3-p1",
           "level": "Vận dụng",
           "type": "Điền đáp án",
           "question": "Điền 1 tiếng: Với học sinh thuận tay phải, nên đặt đèn học ở phía bên ________.",
@@ -8866,7 +11867,7 @@ window.APP_PACK = {
         },
         {
           "id": "cn3-ex16",
-          "topicKey": "thiet-bi-gia-dinh",
+          "topicKey": "cn3-p1",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Khi phát hiện lồng quạt điện bị long chốt hoặc dây điện quạt bị hở, em nên làm gì?",
@@ -8884,7 +11885,7 @@ window.APP_PACK = {
         },
         {
           "id": "cn3-ex17",
-          "topicKey": "thu-cong-bien-bao",
+          "topicKey": "cn3-p2",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Biển báo giao thông hình tròn, viền đỏ, nền trắng, ở giữa có hình người đi bộ bị gạch chéo màu đỏ có ý nghĩa gì?",
@@ -8902,7 +11903,7 @@ window.APP_PACK = {
         },
         {
           "id": "cn3-ex18",
-          "topicKey": "thu-cong-bien-bao",
+          "topicKey": "cn3-p2",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Biển báo tam giác đều, viền đỏ, nền vàng thuộc nhóm biển báo nào?",
@@ -8920,7 +11921,7 @@ window.APP_PACK = {
         },
         {
           "id": "cn3-ex19",
-          "topicKey": "thu-cong-bien-bao",
+          "topicKey": "cn3-p2",
           "level": "Vận dụng",
           "type": "Trắc nghiệm",
           "question": "Sau khi dùng kéo cắt giấy làm đồ dùng học tập xong, em cần làm gì?",
@@ -8938,7 +11939,7 @@ window.APP_PACK = {
         },
         {
           "id": "cn3-ex20",
-          "topicKey": "thu-cong-bien-bao",
+          "topicKey": "cn3-p2",
           "level": "Nhận biết",
           "type": "Trắc nghiệm",
           "question": "Biển báo giao thông hình tròn, NỀN XANH DƯƠNG, hình vẽ bên trong màu trắng thuộc nhóm biển báo nào?",
@@ -8956,7 +11957,7 @@ window.APP_PACK = {
         },
         {
           "id": "cn3-ex21",
-          "topicKey": "thu-cong-bien-bao",
+          "topicKey": "cn3-p2",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Để đo chính xác chiều dài một miếng bìa hình chữ nhật trước khi cắt làm hộp bút, em dùng dụng cụ nào?",
@@ -8974,7 +11975,7 @@ window.APP_PACK = {
         },
         {
           "id": "cn3-ex22",
-          "topicKey": "thu-cong-bien-bao",
+          "topicKey": "cn3-p2",
           "level": "Thông hiểu",
           "type": "Trắc nghiệm",
           "question": "Khi làm mô hình đồ chơi xe ô tô tái chế từ vỏ hộp sữa, bánh xe xoay được làm từ vật liệu nào là hợp lí nhất?",
@@ -8992,7 +11993,7 @@ window.APP_PACK = {
         },
         {
           "id": "cn3-ex23",
-          "topicKey": "thu-cong-bien-bao",
+          "topicKey": "cn3-p2",
           "level": "Vận dụng",
           "type": "Điền đáp án",
           "question": "Điền 1 tiếng: Biển báo hình tròn, viền đỏ, nền trắng là nhóm biển báo ________.",
@@ -9006,7 +12007,7 @@ window.APP_PACK = {
         },
         {
           "id": "cn3-ex24",
-          "topicKey": "thu-cong-bien-bao",
+          "topicKey": "cn3-p2",
           "level": "Vận dụng",
           "type": "Tự luận",
           "isOpenEnded": true,
@@ -9015,6 +12016,44 @@ window.APP_PACK = {
             "(1) Chuẩn bị vật liệu dụng cụ → (2) Đo, vẽ → (3) Cắt → (4) Lắp ghép, dán → (5) Trang trí & thu dọn."
           ],
           "solution": "Bài mẫu: Bước 1: Chuẩn bị giấy bìa màu, thước kẻ, bút chì, kéo, keo dán. Bước 2: Đo và vẽ hình các bộ phận lên bìa. Bước 3: Cắt cẩn thận theo nét vẽ. Bước 4: Lắp ghép và dán chắc chắn thành sản phẩm. Bước 5: Trang trí hoàn thiện và thu dọn sạch sẽ."
+        },
+        {
+          "id": "cn3-ex25",
+          "topicKey": "cn3-p2",
+          "level": "Nhận biết",
+          "type": "Trắc nghiệm",
+          "question": "Com-pa là dụng cụ dùng để làm gì khi làm thủ công?",
+          "options": [
+            "Cắt giấy",
+            "Dán giấy",
+            "Tô màu",
+            "Vẽ hình tròn"
+          ],
+          "answer": 3,
+          "hints": [
+            "Nhớ công dụng của từng dụng cụ.",
+            "Com-pa có một đầu nhọn và một đầu chì."
+          ],
+          "solution": "Com-pa dùng để vẽ hình tròn."
+        },
+        {
+          "id": "cn3-ex26",
+          "topicKey": "cn3-p2",
+          "level": "Thông hiểu",
+          "type": "Trắc nghiệm",
+          "question": "Bước cuối cùng khi làm đồ chơi là gì?",
+          "options": [
+            "Kiểm tra, chơi thử",
+            "Chuẩn bị vật liệu",
+            "Đo, vẽ",
+            "Cắt các bộ phận"
+          ],
+          "answer": 0,
+          "hints": [
+            "Nhớ thứ tự các bước làm đồ chơi.",
+            "Sau khi lắp ghép, trang trí thì làm gì?"
+          ],
+          "solution": "Kiểm tra độ an toàn và chơi thử là bước cuối cùng."
         }
       ],
       "exams": [
@@ -9026,7 +12065,7 @@ window.APP_PACK = {
           "questions": [
             {
               "id": "cn3-q15p-1",
-              "topicKey": "tu-nhien-cong-nghe",
+              "topicKey": "cn3-p1",
               "level": "Nhận biết",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -9045,7 +12084,7 @@ window.APP_PACK = {
             },
             {
               "id": "cn3-q15p-2",
-              "topicKey": "tu-nhien-cong-nghe",
+              "topicKey": "cn3-p1",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -9064,7 +12103,7 @@ window.APP_PACK = {
             },
             {
               "id": "cn3-q15p-3",
-              "topicKey": "thiet-bi-gia-dinh",
+              "topicKey": "cn3-p1",
               "level": "Nhận biết",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -9083,7 +12122,7 @@ window.APP_PACK = {
             },
             {
               "id": "cn3-q15p-4",
-              "topicKey": "thiet-bi-gia-dinh",
+              "topicKey": "cn3-p1",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -9102,7 +12141,7 @@ window.APP_PACK = {
             },
             {
               "id": "cn3-q15p-5",
-              "topicKey": "thu-cong-bien-bao",
+              "topicKey": "cn3-p2",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -9121,7 +12160,7 @@ window.APP_PACK = {
             },
             {
               "id": "cn3-q15p-6",
-              "topicKey": "thu-cong-bien-bao",
+              "topicKey": "cn3-p2",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -9140,7 +12179,7 @@ window.APP_PACK = {
             },
             {
               "id": "cn3-q15p-7",
-              "topicKey": "tu-nhien-cong-nghe",
+              "topicKey": "cn3-p1",
               "level": "Nhận biết",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -9159,7 +12198,7 @@ window.APP_PACK = {
             },
             {
               "id": "cn3-q15p-8",
-              "topicKey": "thu-cong-bien-bao",
+              "topicKey": "cn3-p2",
               "level": "Vận dụng",
               "type": "Điền đáp án",
               "points": 1,
@@ -9182,7 +12221,7 @@ window.APP_PACK = {
           "questions": [
             {
               "id": "cn3-qck-1",
-              "topicKey": "tu-nhien-cong-nghe",
+              "topicKey": "cn3-p1",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -9201,7 +12240,7 @@ window.APP_PACK = {
             },
             {
               "id": "cn3-qck-2",
-              "topicKey": "tu-nhien-cong-nghe",
+              "topicKey": "cn3-p1",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -9220,7 +12259,7 @@ window.APP_PACK = {
             },
             {
               "id": "cn3-qck-3",
-              "topicKey": "thiet-bi-gia-dinh",
+              "topicKey": "cn3-p1",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -9239,7 +12278,7 @@ window.APP_PACK = {
             },
             {
               "id": "cn3-qck-4",
-              "topicKey": "thiet-bi-gia-dinh",
+              "topicKey": "cn3-p1",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -9258,7 +12297,7 @@ window.APP_PACK = {
             },
             {
               "id": "cn3-qck-5",
-              "topicKey": "thiet-bi-gia-dinh",
+              "topicKey": "cn3-p1",
               "level": "Nhận biết",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -9277,7 +12316,7 @@ window.APP_PACK = {
             },
             {
               "id": "cn3-qck-6",
-              "topicKey": "thu-cong-bien-bao",
+              "topicKey": "cn3-p2",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -9296,7 +12335,7 @@ window.APP_PACK = {
             },
             {
               "id": "cn3-qck-7",
-              "topicKey": "thu-cong-bien-bao",
+              "topicKey": "cn3-p2",
               "level": "Thông hiểu",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -9315,7 +12354,7 @@ window.APP_PACK = {
             },
             {
               "id": "cn3-qck-8",
-              "topicKey": "thu-cong-bien-bao",
+              "topicKey": "cn3-p2",
               "level": "Vận dụng",
               "type": "Trắc nghiệm",
               "points": 1,
@@ -9334,7 +12373,7 @@ window.APP_PACK = {
             },
             {
               "id": "cn3-qck-9",
-              "topicKey": "thiet-bi-gia-dinh",
+              "topicKey": "cn3-p1",
               "level": "Vận dụng",
               "type": "Điền đáp án",
               "points": 1,
@@ -9350,7 +12389,7 @@ window.APP_PACK = {
             },
             {
               "id": "cn3-qck-10",
-              "topicKey": "thu-cong-bien-bao",
+              "topicKey": "cn3-p2",
               "level": "Vận dụng",
               "type": "Điền đáp án",
               "points": 1,
@@ -9385,7 +12424,7 @@ window.APP_PACK = {
         "exercises": [
           {
             "id": "cn3-adv1",
-            "topicKey": "tu-nhien-cong-nghe",
+            "topicKey": "cn3-p1",
             "level": "Vận dụng cao",
             "type": "Trắc nghiệm",
             "question": "Vì sao chiếc bát sành/gốm làm từ đất sét tự nhiên vẫn được xếp là SẢN PHẨM CÔNG NGHỆ?",
@@ -9403,7 +12442,7 @@ window.APP_PACK = {
           },
           {
             "id": "cn3-adv2",
-            "topicKey": "thiet-bi-gia-dinh",
+            "topicKey": "cn3-p1",
             "level": "Vận dụng cao",
             "type": "Trắc nghiệm",
             "question": "Bạn Hùng thấy bố cắm ti vi qua một bộ ổn áp, còn bạn Minh thì đặt ti vi ở góc tường ẩm ướt hay bị nước mưa hắt vào. Trường hợp nào DỄ làm hỏng ti vi và gây chập điện?",
@@ -9421,7 +12460,7 @@ window.APP_PACK = {
           },
           {
             "id": "cn3-adv3",
-            "topicKey": "thu-cong-bien-bao",
+            "topicKey": "cn3-p2",
             "level": "Vận dụng cao",
             "type": "Trắc nghiệm",
             "question": "Bạn An làm mô hình biển báo \"Cấm đi ngược chiều\" gồm mặt biển tròn và chân đế, nhưng khi đặt lên bàn biển bị ngã đổ về phía trước. Nguyên nhân có thể là gì?",
@@ -9439,7 +12478,7 @@ window.APP_PACK = {
           },
           {
             "id": "cn3-adv4",
-            "topicKey": "thiet-bi-gia-dinh",
+            "topicKey": "cn3-p1",
             "level": "Vận dụng cao",
             "type": "Trắc nghiệm",
             "question": "Trong phòng chỉ có bóng đèn học nhỏ mà lại tắt hết đèn trần, bạn Mai ngồi học suốt 2 giờ liền. Điều này có hại gì cho mắt?",
@@ -9457,7 +12496,7 @@ window.APP_PACK = {
           },
           {
             "id": "cn3-adv5",
-            "topicKey": "thu-cong-bien-bao",
+            "topicKey": "cn3-p2",
             "level": "Vận dụng cao",
             "type": "Điền đáp án",
             "question": "Điền 1 tiếng: Chu vi hình vuông cạnh 6 cm của một tấm bìa đế biển báo là ________ cm (nhập số).",
@@ -9471,7 +12510,7 @@ window.APP_PACK = {
           },
           {
             "id": "cn3-adv6",
-            "topicKey": "tu-nhien-cong-nghe",
+            "topicKey": "cn3-p1",
             "level": "Vận dụng cao",
             "type": "Trắc nghiệm",
             "question": "Nếu trong nhà có mùi khí ga nồng nặc nghi bị rò rỉ từ bếp, hành động nào CẤM TUYỆT ĐỐI?",
